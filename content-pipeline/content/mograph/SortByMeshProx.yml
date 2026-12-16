@@ -67,8 +67,8 @@ curated:
       Face Centroid use triangles when connected; Vertex stays on the vertices.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3258cecef415
   prompt_version: '1'
   note: >-
     Surface and Vertex measure to the same point, the closest mesh vertex. Face Centroid measures to

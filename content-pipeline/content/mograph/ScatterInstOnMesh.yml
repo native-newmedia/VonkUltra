@@ -80,8 +80,8 @@ curated:
       instance per triangle center instead of one per vertex. Only used together with Mesh Points.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: f53c05568b01
   prompt_version: '1'
   note: >-
     If Mesh Points is connected and not empty, it is used and the Surface Positions and Surface

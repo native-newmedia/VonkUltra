@@ -74,8 +74,8 @@ curated:
     ScriptValtext: Array of text items that Pick from input array chooses from.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: dacb1d65e20f
   connections_source: docsify
   prompt_version: '1'
   note: >-

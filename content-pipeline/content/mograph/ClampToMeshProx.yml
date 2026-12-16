@@ -78,8 +78,8 @@ curated:
       neighbor averages.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ae4dfdfcac29
   prompt_version: '1'
   note: >-
     The decision to clamp uses Max Distance only, while the target distance is Max Distance plus

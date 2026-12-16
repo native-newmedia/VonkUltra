@@ -88,8 +88,8 @@ curated:
       distances are measured to the vertices. Connected: to the triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ae778aaf91b4
   prompt_version: '1'
   note: >-
     The old Min Distance text says points below it are kept. The code removes them: points are kept

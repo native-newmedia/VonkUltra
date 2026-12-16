@@ -74,8 +74,8 @@ curated:
       triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 97efd7d57b0b
   prompt_version: '1'
   note: >-
     Random values come from a local hash of the point index and Seed since fix batch F5, no longer

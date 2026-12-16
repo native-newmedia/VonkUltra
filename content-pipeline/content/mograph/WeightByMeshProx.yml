@@ -60,8 +60,8 @@ curated:
       distances go to the closest vertex. Connected: to the closest point on the triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2792e9538d50
   prompt_version: '1'
   note: >-
     The weight is 0 on the mesh and grows to 1 at Max Distance (not the other way around); Invert

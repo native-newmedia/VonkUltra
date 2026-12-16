@@ -36,20 +36,21 @@ vScriptValSortByMeshProx takes an array of XYZ points and a mesh, and outputs th
 | Points | DATATYPE | `—` | Point positions. |
 
 <details>
-<summary>+1 more parameters</summary>
+<summary>+2 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Mesh Points | DATATYPE | `—` | Mesh vertices that distances are measured to. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vScriptValFromOBJ. Surface and Face Centroid use triangles when connected; Vertex stays on the vertices. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each point the node finds the reference on the mesh: the closest Mesh Points vertex (Surface and Vertex) or the closest patch point (Face Centroid). The points are sorted by the distance to it, nearest first for Ascending (default) or farthest first for Descending. Equal distances keep their input order.
+For each point the node finds the reference on the mesh by Proximity To. Surface uses the closest vertex, or with Mesh Faces connected the closest point on the triangles. Vertex uses the closest vertex. Face Centroid uses the closest patch point: a neighbor average, or a triangle center with Mesh Faces. The points are sorted by the distance to it, nearest first for Ascending (default) or farthest first for Descending.
 
-The written points can also move: Blend To Target (0 to 1, default 0) mixes each point toward its reference, and Target Offset (default 0) adds an offset along the normal or along the line from the reference. Only the vertex list of the mesh is used. With no mesh data, the points are output in their original order.
+Equal distances keep their input order. Blend To Target (0 to 1, default 0) mixes each written point toward its reference, and Target Offset (default 0) adds an offset along the normal in Surface mode, or along the line from the reference otherwise. With no mesh data, the points are output in their original order.
 
 </details>
 
@@ -87,5 +88,5 @@ vScriptValSortByMeshProx.Output -> vScriptValTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

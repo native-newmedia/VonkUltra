@@ -65,8 +65,8 @@ curated:
       triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b6438cd3ff9d
   prompt_version: '1'
   note: >-
     The default direction 0, 0, 0 has no length, and the code turns it into 0, 0, 1, so the default

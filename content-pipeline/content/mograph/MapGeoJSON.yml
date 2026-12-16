@@ -66,8 +66,8 @@ curated:
     InArray: GeoJSON text to project.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: a6f4998220bd
   connections_source: docsify
   prompt_version: '1'
   note: >-

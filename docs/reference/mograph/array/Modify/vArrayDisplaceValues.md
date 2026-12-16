@@ -30,7 +30,7 @@ vArrayDisplaceValues takes an array of XYZ points and adds a noise offset to eac
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Noise Scale | Float | `0` | Multiplies the point position before the noise lookup. Slider -1 to 1, default 0. |
-| Noise Rate | Float | `0.001` | Length of the modulo applied to each coordinate in the noise lookup. Slider 0 to 1, default 0.001. Values below about 0.005 give the same noise for every point. |
+| Noise Rate | Float | `0.001` | Length of the modulo applied to each coordinate in the noise lookup. Slider 0 to 1, default 0.001. Below 0.0053 the coordinates are stretched to 0 to 1000 before the hash. |
 | Animation Speed | Float | `0` | Added to the noise lookup as this value times the render time. Slider 0 to 5, default 0. |
 | Amplitude | Float | `0` | Size of the displacement. Slider -1 to 1, default 0. |
 | FallOff Sphere X | Float | `0` | X of the falloff sphere center. Slider -1 to 1, default 0. |
@@ -54,9 +54,9 @@ vArrayDisplaceValues takes an array of XYZ points and adds a noise offset to eac
 
 Each point moves by noise * Amplitude * falloff on X, Y and Z. The noise is a hash of the point position times Noise Scale plus Animation Speed times the render time, with each coordinate wrapped by a modulo of Noise Rate. Its value lies between 0 and 1, so a positive Amplitude moves points toward positive values.
 
-At the default Noise Rate of 0.001 the wrapped coordinates stay so small that every point gets the same noise value (about 0.72). Larger rates give variation between points. Amplitude and Noise Scale default to 0, so nothing moves until they are set.
+The default Noise Rate is 0.001. Below 0.0053 the wrapped coordinates are stretched to a range of 0 to 1000 before the hash, so points differ. Larger rates run the plain hash, which gives few distinct values until the rate reaches about 0.05. Amplitude and Noise Scale default to 0, so nothing moves until they are set.
 
-The falloff is max(0, 1 - (distance / radius) ^ tightness), measured from the FallOff Sphere position. Invert falloff uses 1 minus that value. All three families displace X, Y and Z.
+The falloff is max(0, 1 - (distance / radius) ^ tightness), measured from the FallOff Sphere position. Invert falloff uses 1 minus that value.
 
 </details>
 

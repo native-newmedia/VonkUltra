@@ -36,7 +36,7 @@ vJSONSlideOnMesh takes an array of XYZ points and a mesh. Each point is moved by
 | Surface Offset | Float | `0` | Distance from the vertex along its estimated normal. Slider -1 to 1, default 0. |
 
 <details>
-<summary>+5 more parameters</summary>
+<summary>+6 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -45,15 +45,16 @@ vJSONSlideOnMesh takes an array of XYZ points and a mesh. Each point is moved by
 | Affect Z | Float | `1` | Z comes from the result when checked (default), otherwise it keeps the input value. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: the moved position snaps to the closest vertex. Connected: to the closest point on the triangles. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-The direction is made unit length. A direction of 0, 0, 0, the default, becomes 0, 0, 1. Each point is moved by Slide Distance (default 0.1, slider -10 to 10) along it, and the node then finds the closest Mesh Points vertex to the moved position. The output is that vertex plus Surface Offset along the normal estimated there.
+The direction is made unit length. A direction of 0, 0, 0, the default, becomes 0, 0, 1. Each point is moved by Slide Distance (default 0.1, slider -10 to 10) along it, and the node then finds the closest mesh point to the moved position. The output is that mesh point plus Surface Offset along the normal there.
 
-The output points are therefore always mesh vertices. Affect X, Y and Z keep unchecked axes at the input value. If the mesh or the points are empty, the points are output unchanged.
+Without Mesh Faces the mesh points are the vertices, so the output points are always mesh vertices. With Mesh Faces connected the closest point is on the triangles and the normal is the face normal, so the result can lie inside a face. Affect X, Y and Z keep unchecked axes at their input value. If the mesh or the points are empty, the points are output unchanged.
 
 </details>
 
@@ -91,5 +92,5 @@ vJSONSlideOnMesh.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -69,8 +69,8 @@ curated:
       the three Projection Modes differ: not connected, they all give the closest vertex.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: eca9d7ef5dd5
   prompt_version: '1'
   note: >-
     All three Projection Modes give the same result, because the mesh samples are single vertices:

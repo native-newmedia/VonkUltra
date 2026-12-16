@@ -33,31 +33,27 @@ vArrayPointsOnRectangle has no input and outputs an array of XY points along the
 | Width | Float | `0.5` | Width of the rectangle, used as an absolute value. Default 0.5. |
 | Height | Float | `0.5` | Height of the rectangle, used as an absolute value. Default 0.5. |
 | Border Radius | Float | `0.5` | Corner radius as a fraction of half the shorter side. 0 gives sharp corners and 1 gives a fully rounded short side. Default 0.5. |
-| Line Strip | Integer | `0.0` | Hidden control. No effect, because the code treats any value as on and always writes segment pairs. Default off. |
+| Line Strip | Integer | `0.0` | Hidden control. When on, every pair of neighboring points is written as two points. Default off. |
 
 <details>
 <summary>+5 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Loop | Integer | `0.0` | Hidden control. No effect, because the code treats any value as on and always closes the outline. Default off. |
-| TopLeft Corner  | Integer | `1.0` | Hidden control. No effect, because the code treats any value as on and always rounds this corner. Default on. |
-| TopRight Corner  | Integer | `1.0` | Hidden control. No effect, because the code treats any value as on and always rounds this corner. Default on. |
-| BottomLeft Corner  | Integer | `1.0` | Hidden control. No effect, because the code treats any value as on and always rounds this corner. Default on. |
-| BottomRight Corner  | Integer | `1.0` | Hidden control. No effect, because the code treats any value as on and always rounds this corner. Default on. |
+| Loop | Integer | `0.0` | Hidden control. When on, the first point is added at the end of the outline. Default off. |
+| TopLeft Corner  | Integer | `1.0` | Hidden control. When on, this corner is an arc of Segments points, when off one sharp corner point. Default on. |
+| TopRight Corner  | Integer | `1.0` | Hidden control. When on, this corner is an arc of Segments points, when off one sharp corner point. Default on. |
+| BottomLeft Corner  | Integer | `1.0` | Hidden control. When on, this corner is an arc of Segments points, when off one sharp corner point. Default on. |
+| BottomRight Corner  | Integer | `1.0` | Hidden control. When on, this corner is an arc of Segments points, when off one sharp corner point. Default on. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-The corner radius is Border Radius * min(Width, Height) / 2, so a Border Radius of 0 gives sharp corners and 1 rounds the shorter side completely. Each corner contributes Segments points along a quarter circle, starting on the side edge and stopping one step before the top or bottom edge. The straight edges are not sampled. They appear as the jump from the end of one corner arc to the start of the next.
+The corner radius is Border Radius * min(Width, Height) / 2, so 0 gives sharp corners and 1 rounds the shorter side fully. Each rounded corner contributes Segments points along a quarter circle. Straight edges are not sampled, they appear as the jump between the end of one arc and the start of the next. Width and Height are absolute values and the rectangle is centered on the origin.
 
-The output is a list of line segments. The first point of the outline is appended at the end to close it, and then every pair of neighboring points is written out as two points, so each outline point appears twice. With the defaults (Segments 24, Width 0.5, Height 0.5, Border Radius 0.5) the outline has 96 points and the output has 192.
-
-Width and Height are used as absolute values, and the rectangle is centered on the origin. With a Border Radius of 0 the 24 points in each corner are identical, so the corner positions repeat.
-
-The fuse also has the hidden controls Line Strip, Loop and the four corner checkboxes. The code tests them as boolean values, and a Lua number, including 0, counts as true, so changing them has no effect. The outline is always closed, always written as segment pairs, and all four corners are always rounded.
+The four corner checkboxes (default on) are hidden. A corner that is off gives one sharp corner point instead of an arc. Loop (default off) adds the first point at the end. Line Strip (default off) writes every pair of neighboring points as two points, so each point appears twice. With the defaults (Segments 24) the output has 96 points.
 
 </details>
 
@@ -92,5 +88,5 @@ vArrayTranslate.Output -> vArrayCameraProjection.ArrayA
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

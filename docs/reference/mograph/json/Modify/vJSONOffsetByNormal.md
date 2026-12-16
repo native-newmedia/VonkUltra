@@ -36,22 +36,21 @@ vJSONOffsetByNormal takes an array of XYZ points and a mesh, and adds the normal
 | Points | DATATYPE | `—` | Point positions. |
 
 <details>
-<summary>+1 more parameters</summary>
+<summary>+2 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: normals are estimated at the vertices. Connected: face normals. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For every point the node finds the closest Mesh Points vertex and reads the normal estimated there, which is fitted to the 8 nearest vertices and points away from the center of the mesh. The output point is the input point plus that normal times Offset Distance, so the point moves along the normal from where it is, not from the mesh.
+For every point the node finds the closest mesh point and reads the normal there. Without Mesh Faces that is the closest vertex, and the normal is fitted to the 8 nearest vertices and points away from the center of the mesh. With Mesh Faces connected it is the closest point on the triangles and the face normal in OBJ winding order. The output is the input point plus the normal times Offset Distance.
 
-Offset Distance has a slider from -1 to 1 and defaults to 0, which leaves the points where they are. A negative value moves the points against the normal. Affect X, Y and Z are checked by default, and an unchecked axis keeps its input value.
-
-If the points or the mesh are empty, the output is empty.
+Offset Distance has a slider from -1 to 1 and defaults to 0, which leaves the points where they are. A negative value moves the points against the normal. Affect X, Y and Z are checked by default; an unchecked axis keeps its input value. If the points or the mesh are empty, the output is empty.
 
 </details>
 
@@ -89,5 +88,5 @@ vJSONOffsetByNormal.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

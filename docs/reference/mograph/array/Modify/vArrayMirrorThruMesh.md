@@ -36,21 +36,22 @@ vArrayMirrorThruMesh takes an array of XYZ points and a mesh, finds the referenc
 | Affect Z | Float | `1` | Z is reflected when checked (default), otherwise it keeps the input value. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vArrayFromOBJ. Surface uses triangle points and Face Centroid uses triangle centers when connected. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each input point the node finds a reference point R: the closest Mesh Points vertex (Surface and Vertex give the same result) or the closest patch point (Face Centroid), the average of a vertex and its 7 nearest neighbors. The reflected position is 2 * R - P, and the output is P plus the difference to that position times Blend.
+For each input point the node finds a reference point R by Mirror Through. Surface uses the closest vertex, or with Mesh Faces connected the closest point on the triangles. Vertex always uses the closest vertex. Face Centroid uses the closest patch point: the average of a vertex and its 7 nearest neighbors, or a triangle center with Mesh Faces. Without Mesh Faces, Surface and Vertex give the same result.
 
-Blend runs from 0 to 1 and defaults to 1, which gives the full reflection. Affect X, Y and Z are checked by default, and an unchecked axis keeps the input value.
+The reflected position is 2 * R - P, and the output is P plus the difference to that position times Blend. Blend runs from 0 to 1 and defaults to 1, which gives the full reflection. Affect X, Y and Z are checked by default, and an unchecked axis keeps the input value.
 
 With no mesh vertices, no points are written and the output is empty.
 
@@ -90,5 +91,5 @@ vArrayMirrorThruMesh.Output -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

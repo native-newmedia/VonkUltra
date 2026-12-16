@@ -76,8 +76,8 @@ curated:
     pointData: Hidden control. JSON list of points that is used when no spline is stored.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d3dea128ec24
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F3 (branch fix/findings-f3 of vonk-ultra-mograph).

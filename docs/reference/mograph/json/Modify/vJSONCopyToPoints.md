@@ -55,9 +55,7 @@ vJSONCopyToPoints takes a Template array and a Points array, and outputs one cop
 
 For each Points entry the template is scaled by Template Scale and Scale X, Y and Z, rotated around Z, and placed at that point. The output has one point for each pair of target point and template point. Without a Template, a single point at 0, 0, 0 is used, so the output has one point per target point.
 
-The Z angle in degrees is Base Rotate Z plus a random value between minus and plus Random Rotate Z, chosen per target point. Random Offset X, Y and Z move each copy by a random value between minus and plus the setting. All random values come from Seed and the point index.
-
-The scale is applied before the rotation. All template points of one copy share one angle and one offset.
+The Z angle in degrees is Base Rotate Z plus a random value between minus and plus Random Rotate Z, chosen per target point. Random Offset X, Y and Z move each copy by a random value between minus and plus the setting. The random values are a hash of Seed and the point index, so the same Seed gives the same values on every render, and the node does not change the global random generator. The scale is applied before the rotation. All template points of one copy share one angle and one offset.
 
 </details>
 
@@ -95,5 +93,5 @@ vJSONCopyToPoints.Output -> vJSONCameraProjection.ArrayA
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -62,8 +62,8 @@ curated:
       normals are estimated at the vertices. Connected: face normals.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 43279d04d4ce
   prompt_version: '1'
   note: >-
     The offset is applied to the original point, not to the closest vertex: the result is the input

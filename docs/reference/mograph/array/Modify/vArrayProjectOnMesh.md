@@ -36,7 +36,7 @@ vArrayProjectOnMesh takes an array of XYZ points and a mesh, and moves each poin
 | Distance Mode | Dropdown | `No Limit` | No Limit (default), Hard Cutoff or Clamp. How Max Distance is used. |
 
 <details>
-<summary>+6 more parameters</summary>
+<summary>+7 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -46,15 +46,16 @@ vArrayProjectOnMesh takes an array of XYZ points and a mesh, and moves each poin
 | Affect Z | Float | `1` | Z comes from the result when checked (default), otherwise it keeps the input value. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vArrayFromOBJ. Needed to make the three Projection Modes differ: not connected, they all give the closest vertex. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each point the node finds the closest Mesh Points vertex. The target is that vertex plus Surface Offset along the estimated normal (Surface Normal) or along +Y (World +Y). Projection Blend (0 to 1, default 1) mixes between the point and the target. The three Projection Modes give the same result with this mesh data.
+For each point the node finds a target by Projection Mode. Closest Surface uses the closest point on the triangles, Nearest Vertex the closest vertex, Face Center the closest triangle center (quads are split into triangles). Without Mesh Faces every sample is a single vertex, so the three modes give the same result. The target plus Surface Offset along the normal (Surface Normal) or along +Y (World +Y) is the projected position.
 
-With Max Distance above 0, Hard Cutoff leaves a point where it is if the target is farther away than Max Distance, and Clamp moves it only up to that distance toward the target. No Limit ignores Max Distance. Affect X, Y and Z keep unchecked axes at the input value. Only the vertex list is used. If Points or Mesh Points is empty, the output is empty.
+Projection Blend (0 to 1, default 1) mixes between the point and the result. With Max Distance above 0, Hard Cutoff leaves a point where it is if the target is farther away than Max Distance, and Clamp moves it only up to that distance. No Limit ignores Max Distance. Affect X, Y and Z keep unchecked axes. If Points or Mesh Points is empty, the output is empty.
 
 </details>
 
@@ -92,5 +93,5 @@ vArrayProjectOnMesh.Output -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

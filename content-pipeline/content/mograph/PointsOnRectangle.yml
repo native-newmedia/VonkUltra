@@ -76,8 +76,8 @@ curated:
       point. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7627e8d3c182
   connections_source: docsify
   prompt_version: '1'
   note: >-

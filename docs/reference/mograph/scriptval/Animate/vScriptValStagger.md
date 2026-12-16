@@ -43,7 +43,7 @@ vScriptValStagger takes an array of XYZ points and adds an animated offset to ea
 | Stagger Amount Y | Float | `0.0` | Size of the Y offset, multiplied by Stagger Y. Range -10 to 10, default 0. |
 | Stagger Amount Z | Float | `0.0` | Size of the Z offset, multiplied by Stagger Z. Range -10 to 10, default 0. |
 | Stagger Delay | Float | `0.0` | Time shift per point index. Minimum 0, default 0. Exponential applies it at one tenth of the value. |
-| Wave Frequency | Float | `0.01` | Frequency of the curve in Wave, Pulse Wave, Triangle Wave and Sawtooth Wave. Hidden unless one of these modes is selected. Minimum 0, default 0.01. |
+| Wave Frequency | Float | `0.01` | Frequency of the curve in Wave, Pulse Wave, Triangle Wave and Sawtooth Wave. Hidden unless one of these modes is selected. Minimum 0, default 0.01. With 0, Sawtooth Wave offsets every point by minus the amount. |
 | Clamp Output | Float | `0.0` | Hidden control. Not read by the code. |
 | Min Value | Float | `0` | Hidden control. Not read by the code. Default 0. |
 | Max Value | Float | `1` | Hidden control. Not read by the code. Default 1. |
@@ -62,7 +62,7 @@ For each point the node adds Stagger Amount * Stagger * curve to each axis. The 
 
 Stagger, Stagger Amount and Stagger Delay all default to 0. Points pass through unchanged until Stagger and Stagger Amount are set, and a delay of 0 gives every point the same curve value. A larger delay shifts each point in time by its index times the delay.
 
-Linear is 0.1 times the shifted time, a straight ramp. Exponential is 1 - exp(-0.1 * t), with t the shifted time and not below 0, so it rises toward 1. Neither reads Wave Frequency, which the other four modes use and which defaults to 0.01. Six hidden controls are not read by the code.
+Linear is 0.1 times the shifted time. Exponential is 1 - exp(-0.1 * t), with t the shifted time and not below 0. Neither reads Wave Frequency, which the other four modes use and which defaults to 0.01. With Wave Frequency 0, Sawtooth Wave gives -1 for every point. Six hidden controls are not read.
 
 </details>
 

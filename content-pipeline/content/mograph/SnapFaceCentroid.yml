@@ -66,8 +66,8 @@ curated:
       real face centers: not connected, the targets are neighbor averages of the vertices.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: fedb75dcc0ad
   prompt_version: '1'
   note: >-
     The name says face centroid. Without Mesh Faces the targets are averages of a vertex and its 7

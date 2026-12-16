@@ -29,30 +29,31 @@ vJSONAttractToMesh takes an array of XYZ points and a mesh, and outputs each poi
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Points | DATATYPE | `—` | Point positions. |
+| Points | DATATYPE | `—` | Input of the JSON fuse that Process() does not read. The points to move come from the JSON Points input. |
 | Blend | Float | `1` | Mix between the input point (0) and the closest vertex (1). Clamped to 0 to 1 in the code, default 1. |
 | Affect X | Float | `1` | X moves toward the vertex when checked (default), otherwise it keeps the input value. |
 | Affect Y | Float | `1` | Y moves toward the vertex when checked (default), otherwise it keeps the input value. |
 | Affect Z | Float | `1` | Z moves toward the vertex when checked (default), otherwise it keeps the input value. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | JSON Points | DATATYPE | `—` | JSON family only. The points input that the node reads. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: points move toward the closest vertex. Connected: toward the closest point on the triangles. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For every input point the node finds the closest vertex of Mesh Points. The output is the input point plus (vertex - input point) * Blend, so Blend 0 keeps the input and Blend 1 puts the point on the vertex.
+For every input point the node finds the closest point of Mesh Points: the closest vertex, or with Mesh Faces connected the closest point on the triangles. The output is the input point plus (target - input point) * Blend, so Blend 0 keeps the input and Blend 1 puts the point on the target.
 
 Blend is clamped to 0 to 1 even though the control accepts other values, and its default is 1. Affect X, Y and Z are checked by default. An unchecked axis keeps the input value, so the point moves only within the checked axes.
 
-The search compares every point with every vertex. Only the vertex list is used, not edges or faces. If Points or Mesh Points is empty, the output is empty.
+The search compares every point with every vertex or triangle. If Points or Mesh Points is empty, the output is empty.
 
 </details>
 
@@ -90,5 +91,5 @@ vJSONAttractToMesh.Output -> vJSONCameraProjection.ArrayA
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

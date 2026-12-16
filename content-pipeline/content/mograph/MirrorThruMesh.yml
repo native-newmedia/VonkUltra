@@ -65,8 +65,8 @@ curated:
       triangle points and Face Centroid uses triangle centers when connected.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ff893e712a2d
   prompt_version: '1'
   note: >-
     Surface and Vertex find the same reference point. It makes one sample per vertex with all three

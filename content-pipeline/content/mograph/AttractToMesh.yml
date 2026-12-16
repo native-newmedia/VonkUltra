@@ -68,8 +68,8 @@ curated:
       Points input.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c80d9e881c2e
   prompt_version: '1'
   note: >-
     Blend is clamped to 0 to 1 in the code although the control accepts any value. The Array and

@@ -36,22 +36,23 @@ vScriptValRelaxOnMesh takes an array of XYZ points and a mesh, and repeats a smo
 | Affect Y | Float | `1` | Y comes from the result when checked (default), otherwise it keeps the input value. |
 
 <details>
-<summary>+3 more parameters</summary>
+<summary>+4 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Affect Z | Float | `1` | Z comes from the result when checked (default), otherwise it keeps the input value. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vScriptValFromOBJ. Not connected: each pass ends on the closest vertex. Connected: on the closest point of the triangles. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-In each pass every point finds its 6 nearest other points and moves toward their average by Relax Strength (0 to 1, default 0.5). The moved point is then replaced by the closest Mesh Points vertex, plus Surface Offset along the normal estimated there. Relax Iterations (default 10) is the number of passes.
+In each pass every point finds its 6 nearest other points and moves toward their average by Relax Strength (0 to 1, default 0.5). The moved point is then replaced by the closest mesh point, plus Surface Offset along the normal there. Relax Iterations (default 10) is the number of passes. The mesh point is the closest vertex, or with Mesh Faces connected the closest point on the triangles.
 
-This pulls points toward their neighbors and does not push them apart. After the last pass the points lie on mesh vertices, so points can share a vertex. Affect X, Y and Z keep unchecked axes at the input value. Only the vertex list of the mesh is used. If Points or Mesh Points is empty, the output is empty.
+This pulls points toward their neighbors and does not push them apart. Without Mesh Faces the points lie on mesh vertices after the last pass, so points can share a vertex. Affect X, Y and Z keep unchecked axes. If Points or Mesh Points is empty, the output is empty.
 
 </details>
 
@@ -89,5 +90,5 @@ vScriptValRelaxOnMesh.Output -> vScriptValTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

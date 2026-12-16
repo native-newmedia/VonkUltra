@@ -63,8 +63,8 @@ curated:
       Centroid use triangle points and centers when connected; Vertex stays on the vertices.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b8ff8edeb90d
   prompt_version: '1'
   note: >-
     Vertex and Surface give the same result, since the mesh samples are single vertices. Centroid

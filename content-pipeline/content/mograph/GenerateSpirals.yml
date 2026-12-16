@@ -73,8 +73,8 @@ curated:
     mode: Hidden control. It is read by the node but has no effect on the output.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: eb65bcfe2e9e
   connections_source: docsify
   prompt_version: '1'
   note: >-

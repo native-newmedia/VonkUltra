@@ -36,7 +36,7 @@ vJSONNoiseOnMesh takes an array of XYZ points and a mesh, and adds a 3D gradient
 | Octaves | Integer | `4` | Number of noise layers in Fractal mode. Range 1 to 16, default 4. Hidden for Perlin. |
 
 <details>
-<summary>+10 more parameters</summary>
+<summary>+11 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -50,17 +50,18 @@ vJSONNoiseOnMesh takes an array of XYZ points and a mesh, and adds a 3D gradient
 | Affect Z | Float | `1` | Z comes from the result when checked (default), otherwise it keeps the input value. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: points snap to vertices. Connected: to the closest point on the triangles, with face normals. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-The noise is sampled at the point position times Frequency plus Animation Speed times the render time, and scaled by Amplitude. Perlin gives one 3D gradient noise value. Fractal adds Octaves of it, each with its frequency times Lacunarity and its weight times Gain, divided by the total weight. Random Seed changes the noise pattern.
+The noise is sampled at the point position times Frequency plus Animation Speed times the render time, and scaled by Amplitude. Perlin gives one 3D gradient noise value. Fractal adds Octaves of it, each with its frequency times Lacunarity and its weight times Gain. Random Seed shuffles the permutation table with a local hash, not the global random generator.
 
-Normal Only moves each point to its closest mesh vertex and then along the normal estimated there by noise + Surface Offset. 3D Reproject moves the point by three noise values, one for each axis, replaces the result with the closest mesh vertex and adds Surface Offset along that normal.
+Normal Only moves each point to the closest mesh point and then along the normal there by noise + Surface Offset. 3D Reproject moves the point by three noise values, one per axis, replaces the result with the closest mesh point and adds Surface Offset along its normal. The mesh point is the closest vertex, or with Mesh Faces connected the closest point on the triangles.
 
-Affect X, Y and Z keep unchecked axes at their input value. With no input points the output is empty.
+Affect X, Y and Z keep unchecked axes. With no input points the output is empty.
 
 </details>
 
@@ -98,5 +99,5 @@ vJSONNoiseOnMesh.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -61,14 +61,14 @@ curated:
       R is the closest vertex. Connected: the closest point on the triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: f72c757e538e
   prompt_version: '1'
   note: >-
     The Array fuse has two point inputs: it reads only Array Points (the one that holds the points
     to scale), and the input named Points (ID Points) is not read by Process(). Since fix batch F5
-    the unused one no longer takes the main link. The ScriptVal and JSON fuses have a single
-    Points input. The distance is measured to the closest mesh point, so the result depends on how
-    densely the mesh is sampled. With no mesh or no points the output is empty. Since fix batch F5
-    the node has an optional Mesh Faces input (Edges output of vArrayFromOBJ); the text describes
-    the node with and without it.
+    the unused one no longer takes the main link. The ScriptVal and JSON fuses have a single Points
+    input. The distance is measured to the closest mesh point, so the result depends on how densely
+    the mesh is sampled. With no mesh or no points the output is empty. Since fix batch F5 the node
+    has an optional Mesh Faces input (Edges output of vArrayFromOBJ); the text describes the node
+    with and without it.

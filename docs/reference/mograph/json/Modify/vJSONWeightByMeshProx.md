@@ -36,20 +36,21 @@ vJSONWeightByMeshProx takes an array of XYZ points and a mesh, and outputs one w
 | Points | DATATYPE | `—` | Point positions. |
 
 <details>
-<summary>+1 more parameters</summary>
+<summary>+2 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Mesh Points | DATATYPE | `—` | Mesh vertices that distances are measured to. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: distances go to the closest vertex. Connected: to the closest point on the triangles. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each point the node finds the closest Mesh Points vertex and takes the distance d. The raw weight is min(1, d / Max Distance), which is 0 at the mesh and 1 at Max Distance or farther. Falloff shapes it: Linear uses it as it is, Squared squares it, Root takes the square root. Invert Weight turns the weight into 1 minus it. Max Distance defaults to 0.5 and has a minimum of 0.0001.
+For each point the node finds the closest mesh point (a vertex, or with Mesh Faces connected a point on the triangles) and takes the distance d. The raw weight is min(1, d / Max Distance), which is 0 at the mesh and 1 at Max Distance or farther. Falloff shapes it: Linear uses it as it is, Squared squares it, Root takes the square root. Invert Weight turns the weight into 1 minus it. Max Distance defaults to 0.5 and has a minimum of 0.0001.
 
-The Points output holds each point moved toward its closest vertex by Project Amount (0 to 1, default 1), so by default it holds the vertices. Both outputs have the array and size wrapper. With an empty mesh both outputs are empty.
+The Points output holds each point moved toward its closest mesh point by Project Amount (0 to 1, default 1). Both outputs have the array and size wrapper. With an empty mesh both outputs are empty.
 
 </details>
 
@@ -85,5 +86,5 @@ vJSONWeightByMeshProx.Output -> vJSONRampMap.Scalars
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

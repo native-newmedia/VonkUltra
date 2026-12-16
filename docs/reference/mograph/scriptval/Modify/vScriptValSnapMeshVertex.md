@@ -36,21 +36,22 @@ vScriptValSnapMeshVertex takes an array of XYZ points and a mesh, and moves each
 | Blend | Float | `1` | Mix between the point (0) and the target (1). Range 0 to 1, default 1. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Mesh vertices that the points snap to. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vScriptValFromOBJ. Surface and Centroid use triangle points and centers when connected; Vertex stays on the vertices. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-Vertex (the default) and Surface both find the closest Mesh Points vertex. Centroid finds the closest patch point, the average of a vertex and its 7 nearest neighbors. The output is the point plus (target - point) * Blend, so Blend 1 (the default) puts the point on the target.
+Vertex (the default) always finds the closest Mesh Points vertex. Surface finds the closest vertex too, or with Mesh Faces connected the closest point on the triangles. Centroid finds the closest patch point: the average of a vertex and its 7 nearest neighbors, or a triangle center with Mesh Faces. Without Mesh Faces, Vertex and Surface give the same result.
 
-Blend runs from 0 to 1, and the output has 3 values per point. Affect X, Y and Z keep unchecked axes at the input value. Only the vertex list of Mesh Points is used, not edges or faces. If the points or the mesh are empty, the output is empty.
+The output is the point plus (target - point) * Blend, so Blend 1 (the default) puts the point on the target. Blend runs from 0 to 1, and the output has 3 values per point. Affect X, Y and Z keep unchecked axes at the input value. If the points or the mesh are empty, the output is empty.
 
 </details>
 
@@ -88,5 +89,5 @@ vScriptValSnapMeshVertex.Output -> vScriptValTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

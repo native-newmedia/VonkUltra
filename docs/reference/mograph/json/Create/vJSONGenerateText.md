@@ -29,7 +29,7 @@ vJSONGenerateText outputs an array of text strings. Generate Random picks the ki
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Generate Random →  | Dropdown | `Lorem ipsum` | Kind of text to generate. Default Lorem ipsum. |
+| Generate Random →  | Dropdown | `Lorem ipsum` | Kind of text to generate. Male name, Male name w/last and Name w/last give a male first name, a male first and last name, and a first and last name. Default Lorem ipsum. |
 | Array length | Integer | `1` | Number of items to generate. Hidden in Lorem ipsum mode. Minimum 0, default 1. |
 | Seed | Float | `0` | Seed of the random generator. Hidden in Lorem ipsum mode. Default 0. |
 | Select Mode →  | Dropdown | `none` | Used by Lorem ipsum. Chooses characters, words, sentences or paragraphs, or none. Default none. |
@@ -51,13 +51,9 @@ vJSONGenerateText outputs an array of text strings. Generate Random picks the ki
 <details>
 <summary>Read the full description</summary>
 
-The node seeds a random generator with Seed and writes Array length items of the chosen kind. The kinds are None, Pick from the input array, Lorem ipsum, Bool, Character, Word, Letter, Vowel, several name types, Hash, three integer types, rgb, rgba, hsl and hsla values, ip, ipv4 and ipv6 addresses, Phone, Address, Street, String, Syllable and Shuffle. Color values are written as numbers separated by commas. Bool gives True or False, and Word is capitalized. Shuffle returns one item from a fixed list of letters and digits. None gives an empty array.
+The node seeds a random generator with Seed and writes Array length items of the chosen kind. The kinds are None, Pick from input array, Lorem ipsum, Bool, Character, Word, Letter, Vowel, Hash, three integer types, rgb, rgba, hsl and hsla colors, ip, ipv4 and ipv6 addresses, Phone, Address, Street, String, Syllable, Shuffle and six name types: Name, Male name, Male name w/last, Name w/last, Female name and Female name w/last. Pick from input array chooses an item of the connected array for each output item.
 
-Pick from input array chooses a random item from the array connected to the Text socket, once for each output item.
-
-Lorem ipsum, the default, ignores Array length and Seed and shows Select Mode with four count controls instead. Characters writes Character Count items with 1, 2, 3 and so on up to that many characters. Words, Sentences and Paragraphs do the same with Word Count, Sentence Count and Paragraph Count. Select Mode none, the default, gives an empty array.
-
-Letter Case then changes every item to upper case or lower case, or leaves it unchanged. With the defaults the output is empty, so choose a Select Mode or another kind of text first.
+Lorem ipsum, the default, ignores Array length and Seed and uses Select Mode: characters, words, sentences or paragraphs, with the matching count control. Item n has n units, up to that count. Select Mode none, the default, gives an empty array. Letter Case then converts every item to upper or lower case.
 
 </details>
 
@@ -89,5 +85,5 @@ vJSONGenerateText.OutputValData -> vJSONToXYZ.ArrayA
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

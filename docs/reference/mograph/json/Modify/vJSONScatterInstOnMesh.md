@@ -36,7 +36,7 @@ vJSONScatterInstOnMesh takes a Template point cloud and places a copy at each me
 | Random Yaw | Float | `0` | Random extra yaw in degrees, between minus and plus this value. Minimum 0, slider 0 to 180, default 0. |
 
 <details>
-<summary>+9 more parameters</summary>
+<summary>+10 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -49,15 +49,18 @@ vJSONScatterInstOnMesh takes a Template point cloud and places a copy at each me
 | Template | Text | `—` | The point cloud to copy, with Y as its up axis. |
 | Surface Normals | Text | `—` | Normals for the positions. Used when Mesh Points is empty. Optional. |
 | Mesh Points | DATATYPE | `—` | Mesh vertices. When connected, they give the positions and the estimated normals. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Connected: one instance per triangle center instead of one per vertex. Only used together with Mesh Points. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-With Mesh Points connected, the positions are the mesh vertices and the normals are estimated at them. Otherwise the positions come from Surface Positions and the normals from Surface Normals. For each position the template is turned around its Y axis by Yaw Offset (degrees) plus a random amount up to Random Yaw, rotated so that its Y axis follows the normal, scaled by Scale (times a random factor up to Scale Randomness), and moved to the position.
+With Mesh Points connected, the positions are the mesh vertices and the normals are estimated at them. With Mesh Faces also connected there is one position per triangle, at its center, with the face normal. Otherwise the positions come from Surface Positions and the normals from Surface Normals.
 
-Align To Normals (on) and Normal Blend (0 to 1, default 1) decide how far the Y axis follows the normal; with Align off it stays at 0, 1, 0. Preview Decimate keeps every Decimate Step position, and Max Output Points stops the output at that number of points (0 means no limit). The random values come from Seed and the position number. Without positions or template the output is empty.
+For each position the template is turned around its Y axis by Yaw Offset (degrees) plus a random amount up to Random Yaw, rotated so that its Y axis follows the normal, scaled by Scale (times a random factor up to Scale Randomness), and moved to the position. Align To Normals (on) and Normal Blend (0 to 1, default 1) decide how far the Y axis follows the normal.
+
+Preview Decimate keeps every Decimate Step position, and Max Output Points stops the output at that number of points (0 means no limit). Without positions or template the output is empty.
 
 </details>
 
@@ -95,5 +98,5 @@ vJSONScatterInstOnMesh.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

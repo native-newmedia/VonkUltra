@@ -61,8 +61,8 @@ curated:
     NewMax: Value that the largest input number becomes. Allowed -50 to 50, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c7c3e97a2e19
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F4 (branch fix/findings-f4 of vonk-ultra-mograph).

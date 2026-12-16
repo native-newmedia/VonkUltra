@@ -62,7 +62,7 @@ curated:
     Multiply: Hidden control. It is read by the node but has no effect on the output. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2406584fc651
   prompt_version: '1'
   note: The hidden Multiply control is read into mul and never used. Fuse logic was not changed.

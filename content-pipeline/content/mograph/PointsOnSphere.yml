@@ -86,8 +86,8 @@ curated:
     rotFactor: Hidden control. It is not used in the calculation. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 0397f43e6b9a
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F3 (branch fix/findings-f3 of vonk-ultra-mograph).

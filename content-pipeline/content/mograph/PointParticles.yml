@@ -110,8 +110,8 @@ curated:
     flockingEnable: Hidden control. Turns flocking on or off. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3ec4998abd31
   connections_source: docsify
   prompt_version: '1'
   note: >-

@@ -84,8 +84,8 @@ curated:
       the closest vertex is used. Connected: the closest point on the triangles and the face normal.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c514aedf3702
   prompt_version: '1'
   note: >-
     The registered description says "nearest mesh vertex" and matches the code. The old overview

@@ -36,21 +36,22 @@ vArrayScaleFromMesh takes an array of XYZ points and a mesh. For each point it f
 | Affect Z | Float | `1` | Z comes from the result when checked (default), otherwise it keeps the input value. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Array Points | DATATYPE | `—` | The points to scale. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vArrayFromOBJ. Not connected: R is the closest vertex. Connected: the closest point on the triangles. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-Each point P becomes R + (P - R) * Distance Multiplier, where R is the closest Mesh Points vertex. A multiplier of 1 (the default) leaves the points where they are, 0 puts every point on its vertex, and a value above 1 pushes the points away from the vertex along the same line. A negative value would put the point on the opposite side.
+Each point P becomes R + (P - R) * Distance Multiplier, where R is the closest mesh point: the closest vertex, or with Mesh Faces connected the closest point on the triangles. A multiplier of 1 (the default) leaves the points where they are, 0 puts every point on R, and a value above 1 pushes the points away from R along the same line.
 
-Affect X, Y and Z are checked by default, and an unchecked axis keeps its input value. The slider runs from 0 to 2. Only the vertex list of the mesh is used. If the points or the mesh are empty, the output is empty.
+A negative value would put the point on the opposite side, but the slider runs from 0 to 2. Affect X, Y and Z are checked by default, and an unchecked axis keeps its input value. If the points or the mesh are empty, the output is empty.
 
 </details>
 
@@ -88,5 +89,5 @@ vArrayScaleFromMesh.Output -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

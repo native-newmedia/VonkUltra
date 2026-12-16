@@ -76,8 +76,8 @@ curated:
       points snap to vertices. Connected: to the closest point on the triangles, with face normals.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7c561fe87646
   prompt_version: '1'
   note: >-
     The Seed shuffles the permutation table with a local hash since fix batch F5, no longer with

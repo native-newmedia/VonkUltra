@@ -36,21 +36,22 @@ vArraySnapFaceCentroid takes an array of XYZ points and a mesh. For each point i
 | Affect Z | Float | `1` | Z moves when checked (default), otherwise it keeps the input value. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vArrayFromOBJ. Needed for real face centers: not connected, the targets are neighbor averages of the vertices. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each point the node finds the closest of the patch points, one per mesh vertex. If Max Distance is above 0 and the point is farther away than that, it stays where it is. Otherwise the output is the point plus (patch point - point) * Blend. Blend defaults to 1, which puts the point on the patch point.
+For each point the node finds the closest patch point. Without Mesh Faces there is one per vertex: the average of the vertex and its 7 nearest neighbors. With Mesh Faces connected there is one per triangle, at its center (quads are split into triangles). If Max Distance is above 0 and the point is farther away than that, it stays where it is.
 
-Affect X, Y and Z keep unchecked axes at the input value. Only the vertex list of Mesh Points is used, not faces. Blend is not limited in the code, so values outside 0 to 1 extrapolate. If the points or the mesh are empty, the output is empty.
+Otherwise the output is the point plus (patch point - point) * Blend. Blend defaults to 1, which puts the point on the patch point, and it is not limited in the code, so values outside 0 to 1 extrapolate. Affect X, Y and Z keep unchecked axes at the input value. If the points or the mesh are empty, the output is empty.
 
 </details>
 
@@ -88,5 +89,5 @@ vArraySnapFaceCentroid.Output -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

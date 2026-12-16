@@ -70,8 +70,8 @@ curated:
     animspeed: Added to the noise lookup as this value times the render time. Slider 0 to 5, default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7fe139b78a20
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F4 (branch fix/findings-f4 of vonk-ultra-mograph).

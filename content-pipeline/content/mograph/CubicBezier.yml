@@ -67,8 +67,8 @@ curated:
       Bezier.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 150c9f61dd01
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F3 (branch fix/findings-f3 of vonk-ultra-mograph).

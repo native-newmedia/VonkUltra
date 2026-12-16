@@ -66,8 +66,8 @@ curated:
       each pass ends on the closest vertex. Connected: on the closest point of the triangles.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 69190c72dd89
   prompt_version: '1'
   note: >-
     Each pass moves a point toward the average of its 6 nearest points, which pulls neighbors

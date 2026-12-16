@@ -31,7 +31,7 @@ vScriptValWave takes an array of XYZ points and adds (X, Y, Z Amount) * wave * F
 |---|---|---|---|
 | Wave | FuID | `—` | Shape of the wave. One of 13 shapes. |
 | Start At Frame | Integer | `0` | Frame at which the wave starts. The wave is 0 before it. Minimum 0, slider to 2500, default 0. |
-| Period | Float | `5.0` | Length of one cycle in frames. Minimum 0, slider 0 to 50, default 5. |
+| Period | Float | `5.0` | Length of one cycle in frames. Minimum 0, slider 0 to 50, default 5. A value of 0 holds the wave at phase 0. |
 | Strength | Float | `1.0` | Multiplies the wave. Slider to 10, default 1. |
 | Delay | Float | `0.0` | Hidden control. Not read by the code. Default 0. |
 
@@ -59,7 +59,7 @@ vScriptValWave takes an array of XYZ points and adds (X, Y, Z Amount) * wave * F
 
 The wave value is computed from the frame time minus Point Delay times the point number, so the wave travels along the array. It is 0 until the frame passes Start At Frame (default 0). The shape comes from Wave and runs mostly between 0 and 1. It is multiplied by Strength (default 1), negated by Reverse, and multiplied by Falloff (default 0). The point moves by that times X, Y and Z Amount.
 
-Period (default 5) is the length of one cycle in frames. With Limit on, the wave stops after Repeat Limit cycles. The 13 shapes are Line, Saw, Tri, Square, Sine, Noise, Pulse, ExpDecay, AbsSine, Stair, Bounce, Cosine and Spike. With the default Falloff of 0 and Amounts of 0, nothing moves.
+Period (default 5) is the length of one cycle in frames. A Period of 0 holds the wave at phase 0. With Limit on, the wave stops after Repeat Limit cycles. The 13 shapes are Line, Saw, Tri, Square, Sine, Noise, Pulse, ExpDecay, AbsSine, Stair, Bounce, Cosine and Spike. With the default Falloff of 0 and Amounts of 0, nothing moves.
 
 </details>
 

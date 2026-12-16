@@ -76,8 +76,8 @@ curated:
       also works for concave closed meshes.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e967ea811cb3
   prompt_version: '1'
   note: >-
     The old overview says the node outputs 1 for inside points and 0 for outside points, and the old

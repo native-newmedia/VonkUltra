@@ -78,8 +78,8 @@ curated:
       exactly.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 23e11a0210c1
   prompt_version: '1'
   note: >-
     The ray does not test faces. It tests the mesh vertices: a vertex counts as hit if it lies ahead

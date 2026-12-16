@@ -82,8 +82,8 @@ curated:
     Steps: Hidden control. Not read by the code. Range 1 to 100, default 5.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d02ede10fb7d
   prompt_version: '1'
   note: >-
     Sawtooth Wave with Wave Frequency 0 was guarded in fix batch F4 (branch fix/findings-f4 of

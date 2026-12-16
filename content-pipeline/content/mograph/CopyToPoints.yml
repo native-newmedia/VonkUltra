@@ -76,8 +76,8 @@ curated:
     Points: Target points that receive a copy of the template.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: beb4862b1231
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F4 (branch fix/findings-f4 of vonk-ultra-mograph).

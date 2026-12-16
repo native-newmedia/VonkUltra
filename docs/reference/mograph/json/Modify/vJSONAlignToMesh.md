@@ -36,7 +36,7 @@ vJSONAlignToMesh takes an array of XYZ points and a mesh, and finds the closest 
 | Blend To Surface | Float | `1` | Mix between the input point (0) and the closest vertex (1). Range 0 to 1, default 1. Hidden unless Output Mode is Blend. |
 
 <details>
-<summary>+5 more parameters</summary>
+<summary>+6 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -45,17 +45,18 @@ vJSONAlignToMesh takes an array of XYZ points and a mesh, and finds the closest 
 | Affect Z | Float | `1` | Checked (default): Z comes from the result. Unchecked: Z keeps the input value. Surface and Blend only. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vJSONFromOBJ. Not connected: the closest vertex is used. Connected: the closest point on the triangles and the face normal. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For every input point the node finds the closest vertex of Mesh Points. Output Mode then writes the normal estimated at that vertex (Normals), the vertex position (Surface), or a point between the input and the vertex (Blend). The normal is fitted to the 8 nearest vertices and points away from the center of the mesh.
+For every input point the node finds the closest point of Mesh Points. Output Mode then writes the normal there (Normals), the position (Surface), or a point between the input and that position (Blend). Without Mesh Faces the closest point is the closest vertex and the normal is fitted to the 8 nearest vertices, pointing away from the center of the mesh.
 
-In Normals mode the normal is scaled by Normal Length (default 1) and Flip Normals reverses it. Normal Anchor outputs it alone, adds it to the input point or adds it to the vertex. Affect X, Y and Z apply to Surface and Blend only: an unchecked axis keeps the input value. Blend To Surface (0 to 1, default 1) is used in Blend mode.
+With Mesh Faces connected the closest point is on the triangles and the normal is the face normal in OBJ winding order, not flipped. In Normals mode the normal is scaled by Normal Length (default 1) and Flip Normals reverses it. Normal Anchor outputs it alone, adds it to the input point or to the surface point.
 
-Only the vertex list of Mesh Points is used, not its edges or faces. If either input is empty, the output is empty.
+Affect X, Y and Z apply to Surface and Blend only. Blend To Surface (0 to 1, default 1) is used in Blend mode. If either input is empty, the output is empty.
 
 </details>
 
@@ -93,5 +94,5 @@ vJSONAlignToMesh.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

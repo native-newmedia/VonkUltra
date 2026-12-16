@@ -36,7 +36,7 @@ vArrayClampToMeshProx takes an array of XYZ points and a mesh, and keeps each po
 | Distance Offset | Float | `0` | Added to Max Distance for the target distance. Slider -2 to 2, default 0. |
 
 <details>
-<summary>+7 more parameters</summary>
+<summary>+8 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -47,17 +47,18 @@ vArrayClampToMeshProx takes an array of XYZ points and a mesh, and keeps each po
 | Pass Through If No Mesh | Float | `1` | Outputs the points unchanged when there is no mesh data, if on (default). When off, the output is empty. |
 | Points | DATATYPE | `—` | Point positions. |
 | Mesh Points | DATATYPE | `—` | Points of the mesh that the input is compared with. |
+| Mesh Faces | DATATYPE | `—` | Optional. Face index lists of the mesh, from the Edges output of vArrayFromOBJ. Surface uses triangle points and Centroid uses triangle centers when connected. Not connected: vertices and neighbor averages. |
 
 </details>
 
 <details>
 <summary>Read the full description</summary>
 
-For each point the node finds the reference: the closest Mesh Points vertex (Surface and Vertex give the same result) or the closest patch point (Centroid), the average of a vertex and its 7 nearest neighbors. Outside > Max moves points whose distance is above Max Distance. Inside &lt; Max moves points whose distance is below it. They are put on the line from the reference through the point at Max Distance + Distance Offset.
+For each point the node finds a reference on the mesh by Reference. Surface uses the closest vertex, or with Mesh Faces connected the closest point on the triangles. Vertex always uses the closest vertex. Centroid uses the closest patch point: the average of a vertex and its 7 nearest neighbors, or a triangle center with Mesh Faces.
 
-Clamp Blend (0 to 1) mixes between the original and the clamped position, and Affect X, Y and Z keep unchecked axes at their input value. Preserve Extra Values (on) copies values after the third. A point on its reference moves along the estimated normal in Surface mode and along +Z otherwise.
+Outside > Max moves points whose distance is above Max Distance, Inside &lt; Max moves points below it. They are put on the line from the reference through the point at Max Distance + Distance Offset. Clamp Blend (0 to 1) mixes the original and the clamped position. Affect X, Y and Z keep unchecked axes.
 
-With no mesh data, Pass Through If No Mesh (on) outputs the points unchanged, otherwise the output is empty.
+A point on its reference moves along the normal in Surface mode and along +Z otherwise. Preserve Extra Values (on) copies values after the third. With no mesh, Pass Through If No Mesh (on) outputs the points unchanged, otherwise the output is empty.
 
 </details>
 
@@ -95,5 +96,5 @@ vArrayClampToMeshProx.Output -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -65,8 +65,8 @@ curated:
       circles are written. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 4a1388975dee
   connections_source: docsify
   prompt_version: '1'
   note: >-
