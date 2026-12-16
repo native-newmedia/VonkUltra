@@ -3,21 +3,69 @@ tools:
   Matrix: vMatrixFromMOVE
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Reads a matrix per frame from Maya MOVE ASCII text.
+  overview: >-
+    Reads one line of a MOVE file per frame, or the line chosen with Index, and turns its translate,
+    rotate and scale values into a matrix.
+  description:
+    - >-
+      MatrixFromMOVE reads text from a file, a URL or the Input socket, chosen with Input Source
+      (File, URL or Text). Each line holds groups of three numbers. Channel 1, Channel 2 and Channel
+      3 say what each group means: Translate, Rotate or Scale. Defaults are Translate, Rotate and
+      Scale.
+    - >-
+      Timing Mode Timecode uses the current frame plus Sequence Offset as the line number, counting
+      from 0. Index uses the Index control (default 1) as the line number, counting from 0. Scale
+      File Units By (default 1) multiplies the file values and Rotation Order sets how the rotations
+      combine.
+    - >-
+      The output is the matrix as text. If no line matches, the output is whatever the last match
+      produced.
+  features:
+    - title: Three sources
+      desc: File, URL or text input.
+    - title: Channel mapping
+      desc: Each group of three is translate, rotate or scale.
+    - title: Timecode or Index
+      desc: Line per frame, or a fixed line.
+    - title: Unit scale
+      desc: Scales the file values.
   connections:
-    - label: Example 1
+    - label: Read a camera move
       lines:
-        - vTextCreateMultilineCode.Output -> vMatrixFromMOVE.Input
-        - vMatrixFromMOVE.Output -> vMatrixViewer.Matrix1
-  difficulty: null
-  related: []
-  params: {}
+        - vMatrixFromMOVE.Output -> vMatrixToMOVE.Matrix1
+    - label: Convert a move
+      lines:
+        - vMatrixFromMOVE.Output -> vMatrixToMOVE.Matrix1
+  difficulty: Intermediate
+  related:
+    - name: vMatrixToMOVE
+      desc: Writes MOVE text.
+    - name: vMatrixCreateTRS
+      desc: Builds a matrix by hand.
+    - name: vArrayMergeOBJ
+      desc: Applies a matrix to mesh points.
+  params:
+    InputSource: 'Where the MOVE text comes from: File (default), URL or Text.'
+    Filename: Path of the MOVE file, used with File.
+    URL: Address of the MOVE text, used with URL.
+    channel1: 'What the first group of three numbers is: Translate (default), Rotate or Scale.'
+    channel2: 'What the second group is: None, Translate, Rotate or Scale. Default Rotate.'
+    channel3: 'What the third group is: None, Translate, Rotate or Scale. Default Scale.'
+    RotOrder: 'Order in which the rotations are combined: XYZ (default), XZY, YXZ, YZX, ZXY or ZYX.'
+    Scale: Multiplier for the values from the file. Default 1.
+    TimingMode: Timecode (default) uses the frame as line number, Index uses the Index control.
+    SequenceStartFrame: Added to the frame in Timecode mode. Default 0.
+    Index: Line used in Index mode. Minimum 1, default 1.
+    ShowInput: Shows or hides the timing controls. Default on.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Line numbers start at 0, so the first line of a file is Index 0, which the Index slider (minimum
+    1) cannot reach. Lines with no match leave an old or empty value. Connection examples not run in
+    Fusion.
 legacy_text: Import translation matrix content from the Maya MOVE ASCII format

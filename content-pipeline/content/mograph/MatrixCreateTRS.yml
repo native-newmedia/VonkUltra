@@ -3,23 +3,66 @@ tools:
   Matrix: vMatrixCreateTRS
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Creates a 4x4 matrix from translation, rotation and scale controls.
+  overview: >-
+    Builds a transform matrix as text from X, Y, Z offsets, rotation in degrees with a chosen order,
+    and a scale that can be locked.
+  description:
+    - >-
+      MatrixCreateTRS multiplies a translation matrix, a rotation matrix and a scale matrix, in that
+      order, and writes the 4x4 result as text. Translation sits in the last row. Rotations are in
+      degrees about X, Y and Z, combined in the order set by Rotation Order: XYZ (default), XZY,
+      YXZ, YZX, ZXY or ZYX.
+    - >-
+      Lock X/Y/Z (default on) uses X Scale for all three axes. With it off, X, Y and Z Scale are
+      used separately. Scale defaults to 1.
+    - >-
+      Show Translation, Rotation and Scale Input make the matching controls connectable. The output
+      feeds matrix nodes such as MatrixToMOVE or tools that read a Matrix input.
+  features:
+    - title: Translate, rotate, scale
+      desc: Combined in one matrix.
+    - title: Six rotation orders
+      desc: XYZ, XZY, YXZ, YZX, ZXY and ZYX.
+    - title: Scale lock
+      desc: One scale for all axes, or three.
+    - title: Text output
+      desc: The matrix is written as text.
   connections:
-    - label: Example 1
+    - label: Export a built matrix
       lines:
-        - vMatrixCreateTRS.Output -> vScriptValLocatorAsset.Matrix
-        - vScriptValLocatorAsset.Output -> vScriptValMergeAsset.ScriptVal
-        - vScriptValMergeAsset.Output -> vScriptValRenderAsset.vGeometry
-        - Background.Output -> vScriptValRenderAsset.Input
-  difficulty: null
-  related: []
-  params: {}
+        - vMatrixCreateTRS.Output -> vMatrixToMOVE.Matrix1
+    - label: Export one matrix
+      lines:
+        - vMatrixCreateTRS.Output -> vMatrixToMOVE.Matrix1
+  difficulty: Intermediate
+  related:
+    - name: vMatrixToMOVE
+      desc: Exports matrices to Maya MOVE text.
+    - name: vMatrixFromMOVE
+      desc: Imports matrices from Maya MOVE text.
+    - name: vArrayMergeOBJ
+      desc: Applies a matrix to mesh points.
+  params:
+    Translate.X: Offset along X. Slider -100 to 100.
+    Translate.Y: Offset along Y. Slider -100 to 100.
+    Translate.Z: Offset along Z. Slider -100 to 100, default 0.
+    RotOrder: 'Order in which the rotations are combined: XYZ (default), XZY, YXZ, YZX, ZXY or ZYX.'
+    Rotate.X: Rotation about X in degrees.
+    Rotate.Y: Rotation about Y in degrees.
+    Rotate.Z: Rotation about Z in degrees.
+    LockXYZ: Uses X Scale for all three axes when on. Default on.
+    Scale.X: Scale in X. Default 1.
+    Scale.Y: Scale in Y when Lock X/Y/Z is off. Default 1.
+    Scale.Z: Scale in Z when Lock X/Y/Z is off. Default 1.
+    ShowTranslationInput: Shows or hides the translation connection points. Default off.
+    ShowRotationInput: Shows or hides the rotation connection points. Default off.
+    ShowScaleInput: Shows or hides the scale connection points. Default off.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: Connection example with Matrix 1 uses a socket id that contains a space.
 legacy_text: Creates a 4x4 matrix using traditional XYZ translation, rotation, and scale controls

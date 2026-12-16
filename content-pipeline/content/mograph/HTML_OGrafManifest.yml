@@ -3,15 +3,53 @@ tools:
   HTML: vHTML_OGrafManifest
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Shows an OGraf v1 Action Bar manifest and compatibility panel in the Inspector.
+  overview: >-
+    Passes the image through unchanged and draws an HTML panel that explains the OGraf v1 action bar
+    timing. Four frame numbers set the steps shown.
+  description:
+    - >-
+      HTML_OGrafManifest is an Inspector reference panel. It describes the OGraf v1 action bar:
+      steps are paused on-air states, the first play enters Step 1, and later plays run to the next
+      one. The panel text is rebuilt from four frame controls.
+    - >-
+      IN / Step 1 ends defaults to 35, Final HOLD ends to 98, Data swaps to 123 and UPDATE ends to
+      130. Values are rounded to whole frames. These numbers only change the panel text.
+    - >-
+      The Input image is passed to Output unchanged. With no input image, the output is an empty
+      image of the same format.
+  features:
+    - title: Reference panel
+      desc: Explains the OGraf v1 action bar.
+    - title: Four frame controls
+      desc: Set the timing shown in the panel.
+    - title: Image passthrough
+      desc: Input goes to Output unchanged.
+    - title: No processing
+      desc: Does not change the image.
+  connections:
+    - label: Keep the panel in a comp
+      lines:
+        - Background.Output -> vHTML_OGrafManifest.Input
+        - vHTML_OGrafManifest.Output -> MediaOut1.Input
+    - label: Beside the loader
+      lines:
+        - vHTML_OGrafManifest.Output -> MediaOut1.Input
+  difficulty: Beginner
+  related:
+    - name: vHTML_UIControl_Hero
+      desc: Another Inspector panel.
+    - name: vHTML_UIControl_Color
+      desc: A color palette panel.
+    - name: vArrayInfo
+      desc: Shows array statistics.
+  params:
+    StepEnd: Frame at which Step 1 ends in the panel text. Default 35.
+    HoldEnd: Frame at which the final HOLD ends. Default 98.
+    DataSwap: Frame at which data swaps. Default 123.
+    UpdateEnd: Frame at which UPDATE ends. Default 130.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

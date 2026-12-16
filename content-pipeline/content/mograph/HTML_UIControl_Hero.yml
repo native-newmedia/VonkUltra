@@ -3,15 +3,52 @@ tools:
   HTML: vHTML_UIControl_Hero
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Inspector panel with a row of scrolling preview images.
+  overview: >-
+    Draws an image strip in the Inspector. Scroll Images moves the strip along. The Input image is
+    passed through.
+  description:
+    - >-
+      HTML_UIControl_Hero builds an HTML table of preview images in the Inspector. Scroll Images
+      (default 0) rotates the list of images, so a higher value moves the strip along and brings
+      other images to the front.
+    - >-
+      The first image in the rotated list is shown large and the others as a row of smaller
+      thumbnails. The images are fixed in the fuse, so the control only changes which are shown and
+      in what order.
+    - >-
+      The Input image is passed to Output without changes. The node is a panel for the Inspector,
+      not an image tool.
+  features:
+    - title: Scroll Images
+      desc: Rotates the list of previews.
+    - title: Large preview
+      desc: First image of the rotated list.
+    - title: Image passthrough
+      desc: Input goes to Output unchanged.
+    - title: Inspector only
+      desc: Does not process the image.
+  connections:
+    - label: Panel in a comp
+      lines:
+        - Background.Output -> vHTML_UIControl_Hero.Input
+        - vHTML_UIControl_Hero.Output -> MediaOut1.Input
+    - label: Beside the manifest
+      lines:
+        - vHTML_UIControl_Hero.Output -> vHTML_OGrafManifest.Input
+  difficulty: Beginner
+  related:
+    - name: vHTML_UIControl_Color
+      desc: A color palette panel.
+    - name: vHTML_OGrafManifest
+      desc: A reference panel.
+    - name: vArrayInfo
+      desc: Shows array statistics.
+  params:
+    Scroll: Rotates the list of preview images. Minimum 0, default 0.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: Layout (one large and several small images) read from the code only; not seen in Fusion.

@@ -3,15 +3,56 @@ tools:
   HTML: vHTML_UIControl_Color
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Inspector color palette panel that outputs its colors as hex text.
+  overview: >-
+    Draws a color palette in the Inspector with hue, saturation and brightness bars and outputs the
+    palette colors as hex text.
+  description:
+    - >-
+      HTML_UIControl_Color shows a palette of colors as an HTML panel. Hue Color, Saturation and
+      Brightness each draw a bar and a marker, and Cycle Colors steps through the palettes stored in
+      the fuse.
+    - >-
+      The node creates a 512 by 512 black image on Output and writes the palette colors as hex text
+      on OutputColor_1 to OutputColor_6. Use the hex text to drive text color or other color
+      controls.
+    - >-
+      The panel is a visual aid only. Hue runs over 0 to 360 degrees; Saturation and Brightness run
+      from -1 to 1 and default to 0.
+  features:
+    - title: Palette panel
+      desc: Hue, saturation and brightness bars.
+    - title: Hex outputs
+      desc: Six text outputs.
+    - title: Cycle Colors
+      desc: Steps through stored palettes.
+    - title: Black image output
+      desc: 512 by 512.
+  connections:
+    - label: Hex color into a text tool
+      lines:
+        - vHTML_UIControl_Color.OutputColor_1 -> vArrayShapeText.text
+    - label: Image output
+      lines:
+        - vHTML_UIControl_Color.Output -> MediaOut1.Input
+  difficulty: Beginner
+  related:
+    - name: vHTML_UIControl_Hero
+      desc: Another Inspector panel.
+    - name: vHTML_OGrafManifest
+      desc: A reference panel.
+    - name: vArrayShapeText
+      desc: Uses text as shapes.
+  params:
+    ColorCycle: Steps through the stored palettes. Minimum 1, default 1.
+    hue: Hue position of the marker, 0 to 1 over the hue bar. Default 0.
+    saturation: Saturation position of the marker, -1 to 1. Default 0.
+    brightness: Brightness position of the marker, -1 to 1. Default 0.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The palette loop reads 5 colors while 6 outputs are written, so OutputColor_6 may be empty.
+    Check in Fusion. Hue, saturation and brightness effects on the palette were not traced.

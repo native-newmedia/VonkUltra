@@ -3,22 +3,61 @@ tools:
   Matrix: vMatrixToMOVE
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Writes matrices over a frame range as Maya MOVE ASCII text.
+  overview: >-
+    Samples Matrix1 at each frame from Start Frame to End Frame and writes one text line of
+    translate, rotate and scale values per frame.
+  description:
+    - >-
+      MatrixToMOVE reads the matrix at each frame in the range, Start Frame to End Frame in steps of
+      Step (defaults 0, 0 and 1). From each matrix it reads translation from the last row, rotation
+      angles in degrees and scale from the row lengths.
+    - >-
+      Export Translation (default on), Export Rotation (default on) and Export Scale (default off)
+      choose which groups of three numbers are written, with four decimals. Transpose Matrix swaps
+      rows and columns first, for matrices stored the other way.
+    - >-
+      The output is text that can be saved to a file or fed to MatrixFromMOVE. Show Input shows the
+      range controls.
+  features:
+    - title: Frame range
+      desc: Start, End and Step.
+    - title: Choose channels
+      desc: Translation, rotation and scale can be switched.
+    - title: Transpose
+      desc: Reads transposed matrices.
+    - title: Text output
+      desc: One line per frame.
   connections:
-    - label: Example 1
+    - label: Export a built matrix
       lines:
-        - vMatrixCreateTRS.Output -> vMatrixToMOVE.Input
-        - vMatrixToMOVE.Output -> vTextViewer.Input
-        - vTextViewer.Input -> vTextToFile.Input
-  difficulty: null
-  related: []
-  params: {}
+        - vMatrixCreateTRS.Output -> vMatrixToMOVE.Matrix1
+    - label: Round trip
+      lines:
+        - vMatrixFromMOVE.Output -> vMatrixToMOVE.Matrix1
+  difficulty: Intermediate
+  related:
+    - name: vMatrixFromMOVE
+      desc: Reads MOVE text.
+    - name: vMatrixCreateTRS
+      desc: Builds a matrix by hand.
+    - name: vArrayAccumulatorXform
+      desc: Another frame-range tool.
+  params:
+    ExportTranslation: Writes the translation values. Default on.
+    'ExportRotation ': Writes the rotation values. Default on.
+    ExportScale: Writes the scale values. Default off.
+    StartFrame: First frame sampled. Minimum 0, default 0.
+    EndFrame: Last frame sampled. Minimum 0, default 0.
+    Step: Frame step. Minimum 1, default 1.
+    Transpose: Transposes each matrix before reading it. Default off.
+    ShowInput: Shows or hides the range controls. Default off.
+    Matrix1: Matrix sampled at each frame.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: Control ID "ExportRotation " has a trailing space in the fuse.
 legacy_text: Export translation matrix content to the Maya MOVE ASCII format
