@@ -3,22 +3,69 @@ tools:
   Number: vNumberTween
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Tweens a number from a start to an end value with named easing functions.
+  overview: >-
+    Animates between NumberStart and NumberEnd with one of 30 ease functions, starting at a chosen
+    frame, with optional hold, return and loops.
+  description:
+    - >-
+      NumberTween moves a value from NumberStart to NumberEnd over Duration (default 50) after START
+      AT FRAME (default 0). Ease Function picks the curve: linear, quad, cubic, quart, quint, expo,
+      sine, circ, back, elastic in, out and in-out forms, plus Custom BackOut and Jitter. The
+      default entry is the 16th (ExpoInOut).
+    - >-
+      Activate BACK TO continues from NumberEnd to NumberAfter after a hold of BACK TO DELAY TIME
+      (default 20). Do Loops and Number of Loops repeat the sequence. SPEED scales the time step,
+      default 1. The animation is replayed from the start for every requested frame.
+    - >-
+      The output is one number. Custom BackOut Strength sets the overshoot of that curve. Jitter
+      adds random noise, so it changes between renders.
+  features:
+    - title: 30 ease functions
+      desc: Standard curves plus Custom BackOut and Jitter.
+    - title: Back to
+      desc: Hold and return to NumberAfter.
+    - title: Loops
+      desc: Repeat the sequence.
+    - title: Replays per frame
+      desc: The animation is rebuilt up to the current frame.
   connections:
-    - label: Example 1
+    - label: Animate a point coordinate
       lines:
-        - NumberCreate1.Output -> vNumberTween.NumberStart
-        - NumberCreate1.Output -> vNumberTween.NumberEnd
-        - vNumberTween.Number -> vNumberViewer.Number1
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberTween.Number -> vNumberCircleCoordinates.Position
+    - label: Return to a rest value
+      lines:
+        - vNumberTween.Number -> vNumberSmootherStep.Weight
+  difficulty: Intermediate
+  related:
+    - name: vNumberMaterialEasing
+      desc: Material easing curves.
+    - name: vNumberWave
+      desc: Repeating waves.
+    - name: vNumberSchlickBias
+      desc: A bias and gain curve.
+  params:
+    DelayTime: Frame at which the tween starts. Default 0.
+    Operator: Ease function. Default ExpoInOut.
+    custom_backout_strength: Overshoot of Custom BackOut. Default 1.
+    Duration: Length of one move in frames. Default 50.
+    speed: Time scale. Default 1.
+    activate_back_to: Moves on to NumberAfter after a hold. Default off.
+    Back_To_DelayTime: Hold time before the return. Default 20.
+    NumberStart: Start value. Default 0.
+    NumberEnd: End value. Default 0.
+    NumberAfter: Value after the return. Default 0.
+    DoLoop: Repeats the sequence. Default on.
+    NumberLoops: Number of loops. Default 1.
+    ShowInput: Shows or hides the inputs. Default on.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Uses the flux library and replays the animation from frame 0 to the current time on every
+    render. The default ease index 15 maps to ExpoInOut in the list order. Number of Loops 1 may
+    give no animation, as the sequence ends when its count reaches 0; this was not tested.
 legacy_text: Tween numbers

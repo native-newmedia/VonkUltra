@@ -3,20 +3,52 @@ tools:
   Number: vNumberSchlickBias
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Applies a Schlick gain curve to a value between 0 and 1.
+  overview: Remaps Value with the Schlick gain function. Only Gain and Value are used in the calculation.
+  description:
+    - >-
+      NumberSchlickBias splits the range at 0.5. Below 0.5 it applies the Schlick bias function to
+      Value times 2 with the Gain control and halves the result. Above it applies the function to
+      the upper half with 1 minus Gain and adds 0.5.
+    - >-
+      A Gain of 0.5, the default, gives a straight line. Values below 0.5 slow the start and speed
+      up the end, and values above 0.5 do the opposite. Value runs from 0 to 1 for a full curve; the
+      slider shows -1 to 1 but the formula is built for 0 to 1.
+    - The Bias control is shown, but it is not read in the calculation. Its ID is spelled "bais".
+  features:
+    - title: Gain curve
+      desc: Symmetric ease around 0.5.
+    - title: Gain 0.5
+      desc: Straight line.
+    - title: Bias unused
+      desc: The Bias control has no effect.
+    - title: Number output
+      desc: One number out.
   connections:
-    - label: Example 1
+    - label: Shape an animated value
       lines:
-        - vNumberSchlickBias.Output -> vJSONInterpolate.Progress
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberWave.Number -> vNumberSchlickBias.value
+    - label: Curve into a tween
+      lines:
+        - vNumberSchlickBias.Output -> vNumberTween.NumberEnd
+  difficulty: Beginner
+  related:
+    - name: vNumberMaterialEasing
+      desc: Fixed Material curves.
+    - name: vNumberSmootherStep
+      desc: Smooth step between limits.
+    - name: vNumberTween
+      desc: Named ease functions.
+  params:
+    value: Input value, meant for 0 to 1. Slider -1 to 1, default 0.
+    gain: Shape of the curve. 0.5 is a straight line. Slider -1 to 1, default 0.5.
+    bais: Not used by the calculation. Default 0.5.
+    ShowInput: Shows or hides the connection points of the controls. Default off.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: The Bias control (ID "bais") is not used in Process.
 legacy_text: Custom easing curve via schlick bias and gain

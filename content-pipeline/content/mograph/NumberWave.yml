@@ -3,20 +3,67 @@ tools:
   Number: vNumberWave
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Generates a repeating wave value over time.
+  overview: >-
+    Outputs a number that follows a wave chosen with the Wave control: line, saw, triangle, square,
+    sine or noise. It starts at a chosen frame.
+  description:
+    - >-
+      NumberWave computes the wave from the time since Start at Frame (default 0). Period (default
+      5) is the length of one cycle in frames. The wave value is multiplied by Strength (default 1)
+      and Offset is added.
+    - >-
+      Wave chooses Line, Saw, Triangle, Square, Sine or Noise. Limit on stops the time at Period
+      times Repeat, so the wave ends after Repeat cycles. Reverse flips the sign of the result. The
+      Delay control is shown but not read.
+    - >-
+      Before the start frame the wave is not calculated, so the output is whatever the last
+      calculation left; on a first render before the start frame this can be empty. Strength and
+      Offset are applied twice in the code.
+  features:
+    - title: Six waves
+      desc: Line, saw, triangle, square, sine and noise.
+    - title: Period
+      desc: Cycle length in frames, default 5.
+    - title: Limit and Repeat
+      desc: Ends the wave after a number of cycles.
+    - title: Reverse
+      desc: Flips the sign.
   connections:
-    - label: Example 1
+    - label: Animate a coordinate
       lines:
-        - vNumberWave.Number -> vNumberViewer.Number1
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberWave.Number -> vNumberCircleCoordinates.Position
+    - label: Shape the wave
+      lines:
+        - vNumberWave.Number -> vNumberSchlickBias.value
+  difficulty: Beginner
+  related:
+    - name: vNumberTween
+      desc: Tweens with ease functions.
+    - name: vNumberMaterialEasing
+      desc: Material easing curves.
+    - name: vNumberSmootherStep
+      desc: Smooth step between limits.
+  params:
+    Wave: 'Wave type: Line, Saw, Triangle, Square, Sine or Noise.'
+    DelayTime: Frame at which the wave starts. Default 0.
+    Period: Length of one cycle in frames. Default 5.
+    Strength: Multiplier of the wave. Default 1.
+    Delay: Not read by the calculation. Default 0.
+    Offset: Added to the wave.
+    Limit: Stops the wave after Repeat cycles when on. Default off.
+    Repeat: Number of cycles used by Limit. Default 1.
+    Reverse: Flips the sign of the result when on. Default off.
+    ShowInput: Shows or hides the inputs. Default on.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Strength and Offset are applied twice (inside each wave branch and again in the reverse step),
+    so Strength acts as its square and Offset is added twice; check in Fusion. The Delay control is
+    unused. The registered description ("Creates a Delay while passing a Fusion Number object") does
+    not describe the node.
 legacy_text: Creates a Delay while passing a Fusion Number object

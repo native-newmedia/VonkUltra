@@ -3,23 +3,56 @@ tools:
   Number: vNumberSmootherStep
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Smoothly interpolates a Weight between Min and Max.
+  overview: >-
+    Applies the 6x^5 - 15x^4 + 10x^3 smoother step to (Weight - Min) / (Max - Min), clamped to 0 to
+    1, and multiplies by (Max - Min).
+  description:
+    - >-
+      NumberSmootherStep clamps (Weight - Min) / (Max - Min) to the range 0 to 1 and applies the
+      smoother step polynomial, which has zero slope and curvature at both ends. The result is
+      multiplied by Max minus Min.
+    - >-
+      The output therefore runs from 0 to Max minus Min, not from Min to Max. With Min of 0 the two
+      are the same. Min, Max and Weight all default to 0, and Min equal to Max divides by zero, so
+      set Max above Min (the defaults are equal).
+    - Show Input makes the controls connectable. The result is returned as a single Fusion number.
+  features:
+    - title: Smoother step
+      desc: Zero slope and curvature at both ends.
+    - title: Clamped
+      desc: Weight outside Min and Max holds the end value.
+    - title: Output scaled by the range
+      desc: Result spans 0 to Max minus Min.
+    - title: Needs Max above Min
+      desc: Equal limits divide by zero.
   connections:
-    - label: Example 1
+    - label: Smooth a ramp
       lines:
-        - vNumberSmootherStep.Output -> vNumberDegreeToVector.Degree
-        - vNumberDegreeToVector.Output -> vJSONViewer.Text
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberWave.Number -> vNumberSmootherStep.Weight
+    - label: Smooth to a tween
+      lines:
+        - vNumberSmootherStep.Output -> vNumberTween.NumberEnd
+  difficulty: Beginner
+  related:
+    - name: vNumberSchlickBias
+      desc: A bias and gain curve.
+    - name: vNumberMaterialEasing
+      desc: Material easing curves.
+    - name: vNumberTween
+      desc: Named ease functions.
+  params:
+    min: Lower limit. Slider -1 to 1, default 0.
+    max: Upper limit. Slider -1 to 1, default 0.
+    Weight: Value to interpolate. Slider -1 to 1, default 0.
+    ShowInput: Shows or hides the connection points of the controls. Default off.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: Output spans 0 to (Max - Min) instead of Min to Max.
 legacy_text: >-
   Performs a interpolate smoothly between two input values, ensuring smooth acceleration and
   deceleration

@@ -3,21 +3,52 @@ tools:
   Number: vNumberDegreeToVector
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Returns a direction vector (x, y) for an angle.
+  overview: >-
+    Outputs one vector as text, [[x, y]], where x is the negative sine and y the cosine of the
+    converted angle. See the note about the angle.
+  description:
+    - >-
+      NumberDegreeToVector converts Degree with math.deg and then uses the result as the angle in x
+      = -sin(a) and y = cos(a). The vector is written as a one-point list, [[x, y]], and has a
+      length of 1.
+    - >-
+      math.deg multiplies by about 57.2958, and sin and cos expect radians, so the angle is not
+      turned into radians first. Degree 0 gives (0, 1), pointing up. The registered description says
+      the vector is based on an angle in degrees, which suggests math.rad was intended.
+    - Degree has a slider from -360 to 360 and accepts any number. Show Input makes it connectable.
+  features:
+    - title: Unit vector
+      desc: Length 1.
+    - title: Zero points up
+      desc: Degree 0 gives (0, 1).
+    - title: One-point output
+      desc: The result is [[x, y]].
+    - title: Angle note
+      desc: The angle is multiplied by 57.2958 before sin and cos.
   connections:
-    - label: Example 1
+    - label: Direction as a point
       lines:
-        - vNumberCompCurrentTime.Output -> vNumberDegreeToVector.Degree
-        - vNumberDegreeToVector.Output -> vJSONViewer.Text
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberDegreeToVector.Output -> vArrayShapeRender.ArrayPoint
+    - label: Direction into a list
+      lines:
+        - vNumberDegreeToVector.Output -> vArrayAppend.in_array
+  difficulty: Beginner
+  related:
+    - name: vNumberCircleCoordinates
+      desc: Point on a circle.
+    - name: vNumberWave
+      desc: Animates a number.
+    - name: vNumberTween
+      desc: Tweens between numbers.
+  params:
+    degree: Angle input. Slider -360 to 360, default 0.
+    ShowInput: Shows or hides the connection point of Degree. Default off.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: 'Likely bug: math.deg is used where math.rad looks intended. Text follows the code. Not changed.'
 legacy_text: Calculates a vector (x and y) based on an angle in degrees

@@ -3,15 +3,57 @@ tools:
   Number: vNumberMaterialEasing
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Eases a number with a Material Design 3 curve, forward and reverse.
+  overview: >-
+    Maps Time to a value between Start Value and End Value using one of 20 Material Design easing
+    curves.
+  description:
+    - >-
+      NumberMaterialEasing normalizes Time to 0 to 1 using Start Offset and Duration (defaults 0 and
+      1), eases it with the chosen curve and returns Start Value plus (End Value minus Start Value)
+      times the eased value. Defaults are 0 and 1.
+    - >-
+      Two outputs are written: Forward Value follows the curve from start to end, and Reverse Value
+      runs from end to start along the same curve. Easing Type picks the curve, from Emphasized
+      Accelerate (default) through Standard, Legacy and the Expressive and Standard spatial and
+      effects sets.
+    - >-
+      Time is clamped to the duration, so values hold at the ends. A preview of the curve is drawn
+      on the node.
+  features:
+    - title: 20 curves
+      desc: Emphasized, Standard, Legacy and spatial and effects sets.
+    - title: Forward and reverse
+      desc: Two outputs from one curve.
+    - title: Clamped
+      desc: Holds the start and end values outside the duration.
+    - title: Curve preview
+      desc: Shown on the node.
+  connections:
+    - label: Animate a value
+      lines:
+        - vNumberMaterialEasing.ForwardValue -> vNumberWave.Wave
+    - label: Reverse run
+      lines:
+        - vNumberMaterialEasing.ReverseValue -> vNumberTween.NumberEnd
+  difficulty: Beginner
+  related:
+    - name: vNumberTween
+      desc: Tweens with named ease functions.
+    - name: vNumberSchlickBias
+      desc: A bias and gain curve.
+    - name: vNumberSmootherStep
+      desc: Smooth step between limits.
+  params:
+    Time: Input time. Slider 0 to 1, default 0.
+    StartOffset: Time at which the curve starts. Default 0.
+    Duration: Length of the curve in time units. Default 1.
+    StartValue: Value at the start. Default 0.
+    EndValue: Value at the end. Default 1.
+    EaseType: Curve to use. Default Emphasized Accelerate.
+    TimeSpline: Preview of the curve. Read only.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

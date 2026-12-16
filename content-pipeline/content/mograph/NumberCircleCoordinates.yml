@@ -3,23 +3,54 @@ tools:
   Number: vNumberCircleCoordinates
 legacy_names: []
 curated:
-  tagline: null
-  overview: null
-  description: []
-  features: []
+  tagline: Returns the X and Y position on a circle for a Position value.
+  overview: Outputs one point as text, [[x, y]], from Position and Radius. See the note about the angle.
+  description:
+    - >-
+      NumberCircleCoordinates calculates x = sin(a) x Radius and y = cos(a) x Radius, where the
+      angle a is Position times 360 times math.deg(1), about 20626 per unit of Position. The result
+      is written as a one-point list, [[x, y]].
+    - >-
+      The angle is passed straight to sin and cos, which expect radians. The registered description
+      says the node gives circle coordinates, and Position runs from 0 to 1 on the slider, so a turn
+      per unit was probably intended. With the current code a Position of 0 gives (0, Radius), and
+      any other Position gives a point on the circle at a very large angle.
+    - Radius defaults to 0, so set it to see a result. Show Input makes the controls connectable.
+  features:
+    - title: Circle point
+      desc: Sine for X and cosine for Y, scaled by Radius.
+    - title: One-point output
+      desc: The result is [[x, y]].
+    - title: Radius default 0
+      desc: Set Radius to see movement.
+    - title: Angle note
+      desc: The angle is not one turn per unit of Position.
   connections:
-    - label: Example 1
+    - label: Position a point on a circle
       lines:
-        - vNumberCircleCoordinates.Output -> vJSONConvert2D_3D1.ArrayA
-        - vJSONConvert2D_3D1.Output -> vJSONCameraProjection1.ArrayA
-        - vJSONCameraProjection1.Output -> vJSONShapeRender.JSONPoint
-        - Background.Output -> vJSONShapeRender.Input
-  difficulty: null
-  related: []
-  params: {}
+        - vNumberCircleCoordinates.Output -> vArrayShapeRender.ArrayPoint
+    - label: Drive a point list
+      lines:
+        - vNumberCircleCoordinates.Output -> vArrayAppend.in_array
+  difficulty: Beginner
+  related:
+    - name: vNumberDegreeToVector
+      desc: Direction from an angle.
+    - name: vArrayPointsOnCircle
+      desc: Many points on a circle.
+    - name: vNumberWave
+      desc: Animates a number.
+  params:
+    Position: Position value that sets the angle. Slider 0 to 1, default 0.
+    Radius: Radius of the circle. Slider -360 to 360, default 0.
+    ShowInput: Shows or hides the connection points of the controls. Default off.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Likely bug: the code uses math.deg where math.rad or a plain turn fraction looks intended. Text
+    follows the code. Not changed.
 legacy_text: Calculates a vector (x and y) coordinates of a circle
