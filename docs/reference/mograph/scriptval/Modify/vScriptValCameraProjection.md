@@ -31,7 +31,7 @@ vScriptValCameraProjection takes an array of XYZ points and outputs 2D points. I
 |---|---|---|---|
 | X Offset | Float | `—` | Added to the X value of every point before projection. Default 0. |
 | Y Offset | Float | `—` | Added to the Y value of every point before projection. Default 0. |
-| Z Offset | Float | `1.0` | Added to the Z value of every point before the divide by Z. Default 1. |
+| Z Offset | Float | `1.0` | Added to the Z value of every point before the divide by Z. Default 1. The projection divides by the negative Z, so with Z at or above 0 the points are behind the camera and the result is mirrored in X and Y. Set a negative value such as -0.5 to get an upright image that lines up with the centered image coordinates of the Point Attractor tools. |
 | Rotation Order | Dropdown | ` XYZ ` | Hidden control, not read by the code. The rotation order is always X, Y, Z. |
 | X Rotation | Float | `—` | Rotation around X in degrees, slider to 360. Default 0. |
 
