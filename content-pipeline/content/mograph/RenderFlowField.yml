@@ -5,15 +5,48 @@ tools:
   JSON: vJSONRenderFlowField
 legacy_names: []
 curated:
-  tagline: Render a noise-driven flow field.
+  tagline: Draws a grid of short line segments rotated by animated noise.
   overview: >-
-    Draws a grid of short line segments whose angles follow a noise field. Noise offset and
-    animation speed move the field.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Renders Rows by Columns line segments over the input image. Each segment is rotated by smooth 3D
+    value noise that can animate over time.
+  description:
+    - >-
+      RenderFlowField places Rows (default 20) by Columns (default 35) segments on an even grid with
+      a 5 percent margin. The angle of each segment comes from 3D value noise times a full turn,
+      sampled at the grid position times Noise Scale (default 3), plus Noise Offset X and Y.
+    - >-
+      Animation Speed (default 0) moves the noise along its third axis with the render time, so
+      segments turn over time. Line Length (default 0.025) is the full length of a segment. Line
+      Width (default 0.002), color and Alpha are set in the line group.
+    - >-
+      The result is merged onto a copy of the Input image. Positions use image-relative coordinates
+      from 0 to 1. The ScriptVal and JSON versions give the same image; only the data socket type
+      differs.
+  features:
+    - title: Noise-driven angles
+      desc: Smooth value noise sets each direction.
+    - title: Animation Speed
+      desc: Turns the field over time.
+    - title: Grid size
+      desc: Rows and Columns up to 100 on the slider.
+    - title: Merged onto the input
+      desc: Draws on a copy of the image.
+  connections:
+    - label: Flow field over a background
+      lines:
+        - Background.Output -> vArrayRenderFlowField.Input
+        - vArrayRenderFlowField.Output -> MediaOut1.Input
+    - label: Layer with a grid
+      lines:
+        - vArrayRenderGrid.Output -> vArrayRenderFlowField.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderGrid
+      desc: Draws a reference grid.
+    - name: vArrayRenderRadialBurst
+      desc: Draws radiating lines.
+    - name: vArrayPerlin3Noise
+      desc: Noise for point arrays.
   params:
     Rows: Rows of line segments.
     Columns: Columns of line segments.
@@ -28,6 +61,7 @@ curated:
     LineBlue: Color for the line.
     LineAlpha: Color for the line.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vArrayRenderLineGraph
-description: "Render a line graph from an array of scalar values."
+description: "Draws a line graph from a list of numbers, with optional filled area."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderLineGraph
 
-Render a line graph from an array of scalar values.
+Draws a line graph from a list of numbers, with optional filled area.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Render a line graph from an array of scalar values.
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderLineGraph.png" alt="vArrayRenderLineGraph node" />
 </div>
+
+Renders the Data values as a connected line over the input image. Fill Area adds a filled shape below the line.
 
 ## Parameters
 
@@ -52,16 +55,46 @@ Render a line graph from an array of scalar values.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderLineGraph connects one point per entry of Data from Margin Left to the right margin (default 0.05 each). Normalize (default on) scales the values to the largest absolute value. The line sits above Baseline Y (default 0.1) and rises up to Chart Height (default 0.8). A point entry is read by its first value.
+
+Line Width defaults to 0.003. Fill Area (default off) fills the area under the line with its own color and Alpha (default 0.3).
+
+The graph is merged onto a copy of the Input image. Empty data returns the image unchanged. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="plot-a-list" label="Plot a list" default>
+
+```
+vArrayList.Output -> vArrayRenderLineGraph.Array
+Background.Output -> vArrayRenderLineGraph.Input
+vArrayRenderLineGraph.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="plot-a-smoothed-signal" label="Plot a smoothed signal">
+
+```
+vArrayTemporalSmooth.Output -> vArrayRenderLineGraph.Array
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
+  <a className="node-chip" href="./vArrayRenderHistogram">vArrayRenderHistogram</a>
+  <a className="node-chip" href="./vArrayRenderScatterPlot">vArrayRenderScatterPlot</a>
+  <a className="node-chip" href="../Utility/vArrayInfo">vArrayInfo</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderLineGraph (Array/ShapeRender).
-Source: fuse vArrayRenderLineGraph.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

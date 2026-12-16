@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vJSONRenderGrid
-description: "Render a reference grid overlay with optional axis lines."
+description: "Draws a reference grid with optional axis lines."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONRenderGrid
 
-Render a reference grid overlay with optional axis lines.
+Draws a reference grid with optional axis lines.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONRenderGrid.png" alt="vJSONRenderGrid node" />
 </div>
+
+Draws H Divisions horizontal and V Divisions vertical lines over the input image, plus two optional axis lines.
 
 ## Parameters
 
@@ -51,16 +54,45 @@ Render a reference grid overlay with optional axis lines.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderGrid divides the image into H Divisions by V Divisions cells (default 10 by 10) and draws the grid lines with Line Width (default 0.001), color and Alpha (default 0.4).
+
+Show Axes (default on) adds a vertical and a horizontal axis line at Axis X and Axis Y (default 0.5, the image center) with their own width, color and Alpha. Grid positions are fractions of the image width and height.
+
+The grid is merged onto a copy of the Input image. Use it as an overlay while building point layouts. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="grid-over-a-render" label="Grid over a render" default>
+
+```
+vJSONShapeRender.Output -> vJSONRenderGrid.Input
+vJSONRenderGrid.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="grid-on-a-background" label="Grid on a background">
+
+```
+Background.Output -> vJSONRenderGrid.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
-  <a className="node-chip" href="./vJSONRenderAsset">vJSONRenderAsset</a>
+  <a className="node-chip" href="./vJSONRenderFlowField">vJSONRenderFlowField</a>
+  <a className="node-chip" href="./vJSONRenderRadialBurst">vJSONRenderRadialBurst</a>
+  <a className="node-chip" href="./vJSONShapeRender">vJSONShapeRender</a>
 </div>
 
 {/*
-Generated page — node: vJSONRenderGrid (JSON/ShapeRender).
-Source: fuse vJSONRenderGrid.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

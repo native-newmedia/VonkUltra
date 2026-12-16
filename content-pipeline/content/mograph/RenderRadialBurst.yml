@@ -5,13 +5,44 @@ tools:
   JSON: vJSONRenderRadialBurst
 legacy_names: []
 curated:
-  tagline: Render lines radiating from a center.
-  overview: Draws evenly spaced lines between an inner and an outer radius around a center point.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws lines that radiate from a center point.
+  overview: Draws Count lines from Inner Radius to Outer Radius around Center X and Center Y.
+  description:
+    - >-
+      RenderRadialBurst draws Count lines (default 24) evenly spaced around a full circle. Each line
+      starts at Inner Radius (default 0.05) and ends at Outer Radius (default 0.35) from the center,
+      which defaults to the middle of the image.
+    - >-
+      Angle Offset is added to every angle and is in radians, not degrees. The vertical radius is
+      corrected by the image aspect so the burst stays round. Line Width defaults to 0.002.
+    - >-
+      The lines are merged onto a copy of the Input image with the chosen color and Alpha. The
+      ScriptVal and JSON versions give the same image; only the data socket type differs.
+  features:
+    - title: Evenly spaced rays
+      desc: Count lines around a full turn.
+    - title: Inner and outer radius
+      desc: A ring-shaped burst.
+    - title: Aspect corrected
+      desc: Stays round on any image shape.
+    - title: Angle Offset
+      desc: Rotates the pattern, in radians.
+  connections:
+    - label: Burst on a background
+      lines:
+        - Background.Output -> vArrayRenderRadialBurst.Input
+        - vArrayRenderRadialBurst.Output -> MediaOut1.Input
+    - label: Burst under a render
+      lines:
+        - vArrayRenderRadialBurst.Output -> vArrayShapeRender.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderGrid
+      desc: Draws a reference grid.
+    - name: vArrayRenderFlowField
+      desc: Draws a noise line field.
+    - name: vArrayPointsOnCircle
+      desc: Points on a circle.
   params:
     Count: Number of lines.
     CenterX: Horizontal center.
@@ -25,6 +56,7 @@ curated:
     LineBlue: Color for the line.
     LineAlpha: Color for the line.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

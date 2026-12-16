@@ -5,13 +5,45 @@ tools:
   JSON: vJSONRenderScatterPlot
 legacy_names: []
 curated:
-  tagline: Render scatter plot points.
-  overview: Draws a dot for each [x, y] or [x, y, r] pair in the array.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws dots from a list of X, Y or X, Y, radius pairs.
+  overview: Renders one polygon dot for each entry of Data that has an X and a Y value.
+  description:
+    - >-
+      RenderScatterPlot draws a dot at each [x, y] entry of Data, in image-relative coordinates from
+      0 to 1. A third value scales the radius: the dot radius is Point Radius (default 0.01) times
+      that value, or times 1 when it is missing. Entries with fewer than two values are skipped.
+    - >-
+      Point Sides (default 16, minimum 3) sets the polygon used for each dot. Color and Alpha are
+      set in the point group.
+    - >-
+      The dots are merged onto a copy of the Input image. Empty data returns the image unchanged.
+      The ScriptVal and JSON versions give the same image; only the data socket type differs.
+  features:
+    - title: X, Y or X, Y, radius
+      desc: The third value scales the dot.
+    - title: Point Sides
+      desc: Minimum 3, default 16.
+    - title: Image-relative
+      desc: Positions are 0 to 1.
+    - title: Empty data
+      desc: Image passes through.
+  connections:
+    - label: Plot points
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayRenderScatterPlot.Array
+        - Background.Output -> vArrayRenderScatterPlot.Input
+        - vArrayRenderScatterPlot.Output -> MediaOut1.Input
+    - label: Plot a circle
+      lines:
+        - vArrayPointsOnCircle.Output -> vArrayRenderScatterPlot.Array
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderLineGraph
+      desc: Plots values as a line.
+    - name: vArrayRenderHistogram
+      desc: Plots values as bars.
+    - name: vArrayShapeRender
+      desc: Draws any shape at points.
   params:
     PointRed: Color for the point.
     PointGreen: Color for the point.
@@ -20,6 +52,7 @@ curated:
     PointRadius: Radius of each point.
     PointSides: Sides of each point.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

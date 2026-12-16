@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vScriptValRenderGrid
-description: "Render a reference grid overlay with optional axis lines."
+description: "Draws a reference grid with optional axis lines."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValRenderGrid
 
-Render a reference grid overlay with optional axis lines.
+Draws a reference grid with optional axis lines.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -21,6 +22,8 @@ Render a reference grid overlay with optional axis lines.
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValRenderGrid.png" alt="vScriptValRenderGrid node" />
 </div>
+
+Draws H Divisions horizontal and V Divisions vertical lines over the input image, plus two optional axis lines.
 
 ## Parameters
 
@@ -51,16 +54,45 @@ Render a reference grid overlay with optional axis lines.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderGrid divides the image into H Divisions by V Divisions cells (default 10 by 10) and draws the grid lines with Line Width (default 0.001), color and Alpha (default 0.4).
+
+Show Axes (default on) adds a vertical and a horizontal axis line at Axis X and Axis Y (default 0.5, the image center) with their own width, color and Alpha. Grid positions are fractions of the image width and height.
+
+The grid is merged onto a copy of the Input image. Use it as an overlay while building point layouts. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="grid-over-a-render" label="Grid over a render" default>
+
+```
+vScriptValShapeRender.Output -> vScriptValRenderGrid.Input
+vScriptValRenderGrid.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="grid-on-a-background" label="Grid on a background">
+
+```
+Background.Output -> vScriptValRenderGrid.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vScriptValCircuitAbstract">vScriptValCircuitAbstract</a>
-  <a className="node-chip" href="./vScriptValCircuitPattern">vScriptValCircuitPattern</a>
-  <a className="node-chip" href="./vScriptValColor">vScriptValColor</a>
-  <a className="node-chip" href="./vScriptValRenderAsset">vScriptValRenderAsset</a>
+  <a className="node-chip" href="./vScriptValRenderFlowField">vScriptValRenderFlowField</a>
+  <a className="node-chip" href="./vScriptValRenderRadialBurst">vScriptValRenderRadialBurst</a>
+  <a className="node-chip" href="./vScriptValShapeRender">vScriptValShapeRender</a>
 </div>
 
 {/*
-Generated page — node: vScriptValRenderGrid (ScriptVal/ShapeRender).
-Source: fuse vScriptValRenderGrid.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

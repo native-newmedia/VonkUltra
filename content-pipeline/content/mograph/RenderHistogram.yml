@@ -5,13 +5,46 @@ tools:
   JSON: vJSONRenderHistogram
 legacy_names: []
 curated:
-  tagline: Render a bar chart from an array of values.
-  overview: Draws one bar per value in the array, with optional normalization to the chart height.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws a bar chart from a list of numbers.
+  overview: Renders one bar per value of the Data array over the input image.
+  description:
+    - >-
+      RenderHistogram draws one bar for every entry of Data, spread across the width between Margin
+      Left and Margin Right (default 0.05 each). Bar Width (default 0.8) is the fraction of each
+      slot that the bar fills. A point entry is read by its first value.
+    - >-
+      Normalize (default on) divides the values by the largest absolute value. The bars rise from
+      Baseline Y (default 0.1) up to Chart Height (default 0.8) times the normalized value. Negative
+      values give no bar. With Normalize off, values are used as they are.
+    - >-
+      An empty Data array returns the image unchanged. Bars are merged onto a copy of the Input
+      image. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+  features:
+    - title: One bar per value
+      desc: Spread evenly across the chart width.
+    - title: Normalize
+      desc: Scales to the largest value by default.
+    - title: Chart box
+      desc: Baseline, height and left and right margins.
+    - title: Empty data
+      desc: Image passes through.
+  connections:
+    - label: Chart a list of values
+      lines:
+        - vArrayList.Output -> vArrayRenderHistogram.Array
+        - Background.Output -> vArrayRenderHistogram.Input
+        - vArrayRenderHistogram.Output -> MediaOut1.Input
+    - label: Chart the values of a mask
+      lines:
+        - vArrayInfo.Output -> vArrayRenderHistogram.Array
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderLineGraph
+      desc: Same data as a line.
+    - name: vArrayRenderScatterPlot
+      desc: Plots pairs as dots.
+    - name: vArrayInfo
+      desc: Reports the range of the data.
   params:
     BarRed: Color for the bar.
     BarGreen: Color for the bar.
@@ -24,6 +57,7 @@ curated:
     MarginLeft: Space left of the chart.
     MarginRight: Space right of the chart.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -5,13 +5,48 @@ tools:
   JSON: vJSONRenderLineGraph
 legacy_names: []
 curated:
-  tagline: Render a line graph from an array of values.
-  overview: Draws the values as a line, with an optional filled area below it.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws a line graph from a list of numbers, with optional filled area.
+  overview: >-
+    Renders the Data values as a connected line over the input image. Fill Area adds a filled shape
+    below the line.
+  description:
+    - >-
+      RenderLineGraph connects one point per entry of Data from Margin Left to the right margin
+      (default 0.05 each). Normalize (default on) scales the values to the largest absolute value.
+      The line sits above Baseline Y (default 0.1) and rises up to Chart Height (default 0.8). A
+      point entry is read by its first value.
+    - >-
+      Line Width defaults to 0.003. Fill Area (default off) fills the area under the line with its
+      own color and Alpha (default 0.3).
+    - >-
+      The graph is merged onto a copy of the Input image. Empty data returns the image unchanged.
+      The ScriptVal and JSON versions give the same image; only the data socket type differs.
+  features:
+    - title: Line from values
+      desc: One point per entry.
+    - title: Fill Area
+      desc: Optional filled shape under the line.
+    - title: Normalize
+      desc: Scales to the largest value by default.
+    - title: Chart box
+      desc: Baseline, height and margins.
+  connections:
+    - label: Plot a list
+      lines:
+        - vArrayList.Output -> vArrayRenderLineGraph.Array
+        - Background.Output -> vArrayRenderLineGraph.Input
+        - vArrayRenderLineGraph.Output -> MediaOut1.Input
+    - label: Plot a smoothed signal
+      lines:
+        - vArrayTemporalSmooth.Output -> vArrayRenderLineGraph.Array
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderHistogram
+      desc: Same data as bars.
+    - name: vArrayRenderScatterPlot
+      desc: Plots pairs as dots.
+    - name: vArrayInfo
+      desc: Reports the range of the data.
   params:
     LineRed: Color for the line.
     LineGreen: Color for the line.
@@ -29,6 +64,7 @@ curated:
     MarginLeft: Space left of the chart.
     MarginRight: Space right of the chart.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -5,13 +5,47 @@ tools:
   JSON: vJSONRenderGrid
 legacy_names: []
 curated:
-  tagline: Render a reference grid with axes.
-  overview: Draws a grid of horizontal and vertical lines, and optionally two axis lines in a second color.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws a reference grid with optional axis lines.
+  overview: >-
+    Draws H Divisions horizontal and V Divisions vertical lines over the input image, plus two
+    optional axis lines.
+  description:
+    - >-
+      RenderGrid divides the image into H Divisions by V Divisions cells (default 10 by 10) and
+      draws the grid lines with Line Width (default 0.001), color and Alpha (default 0.4).
+    - >-
+      Show Axes (default on) adds a vertical and a horizontal axis line at Axis X and Axis Y
+      (default 0.5, the image center) with their own width, color and Alpha. Grid positions are
+      fractions of the image width and height.
+    - >-
+      The grid is merged onto a copy of the Input image. Use it as an overlay while building point
+      layouts. The ScriptVal and JSON versions give the same image; only the data socket type
+      differs.
+  features:
+    - title: Division counts
+      desc: Horizontal and vertical divisions up to 50 on the slider.
+    - title: Axis lines
+      desc: Optional, with their own position and color.
+    - title: Overlay
+      desc: Draws on a copy of the input image.
+    - title: Image-relative
+      desc: Positions are fractions of the image.
+  connections:
+    - label: Grid over a render
+      lines:
+        - vArrayShapeRender.Output -> vArrayRenderGrid.Input
+        - vArrayRenderGrid.Output -> MediaOut1.Input
+    - label: Grid on a background
+      lines:
+        - Background.Output -> vArrayRenderGrid.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayRenderFlowField
+      desc: Draws a noise line field.
+    - name: vArrayRenderRadialBurst
+      desc: Draws radiating lines.
+    - name: vArrayShapeRender
+      desc: Draws shapes at points.
   params:
     HDivisions: Number of horizontal divisions.
     VDivisions: Number of vertical divisions.
@@ -29,6 +63,7 @@ curated:
     AxisBlue: Color for the grid.
     AxisAlpha: Color for the grid.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

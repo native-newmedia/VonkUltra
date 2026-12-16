@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vScriptValRenderHistogram
-description: "Render a bar chart from an array of scalar values."
+description: "Draws a bar chart from a list of numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValRenderHistogram
 
-Render a bar chart from an array of scalar values.
+Draws a bar chart from a list of numbers.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -21,6 +22,8 @@ Render a bar chart from an array of scalar values.
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValRenderHistogram.png" alt="vScriptValRenderHistogram node" />
 </div>
+
+Renders one bar per value of the Data array over the input image.
 
 ## Parameters
 
@@ -47,16 +50,46 @@ Render a bar chart from an array of scalar values.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderHistogram draws one bar for every entry of Data, spread across the width between Margin Left and Margin Right (default 0.05 each). Bar Width (default 0.8) is the fraction of each slot that the bar fills. A point entry is read by its first value.
+
+Normalize (default on) divides the values by the largest absolute value. The bars rise from Baseline Y (default 0.1) up to Chart Height (default 0.8) times the normalized value. Negative values give no bar. With Normalize off, values are used as they are.
+
+An empty Data array returns the image unchanged. Bars are merged onto a copy of the Input image. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="chart-a-list-of-values" label="Chart a list of values" default>
+
+```
+vScriptValList.Output -> vScriptValRenderHistogram.Array
+Background.Output -> vScriptValRenderHistogram.Input
+vScriptValRenderHistogram.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="chart-the-values-of-a-mask" label="Chart the values of a mask">
+
+```
+vScriptValInfo.Output -> vScriptValRenderHistogram.Array
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vScriptValCircuitAbstract">vScriptValCircuitAbstract</a>
-  <a className="node-chip" href="./vScriptValCircuitPattern">vScriptValCircuitPattern</a>
-  <a className="node-chip" href="./vScriptValColor">vScriptValColor</a>
-  <a className="node-chip" href="./vScriptValRenderAsset">vScriptValRenderAsset</a>
+  <a className="node-chip" href="./vScriptValRenderLineGraph">vScriptValRenderLineGraph</a>
+  <a className="node-chip" href="./vScriptValRenderScatterPlot">vScriptValRenderScatterPlot</a>
+  <a className="node-chip" href="../Utility/vScriptValInfo">vScriptValInfo</a>
 </div>
 
 {/*
-Generated page — node: vScriptValRenderHistogram (ScriptVal/ShapeRender).
-Source: fuse vScriptValRenderHistogram.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

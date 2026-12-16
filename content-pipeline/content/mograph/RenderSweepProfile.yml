@@ -5,19 +5,66 @@ tools:
   JSON: vJSONRenderSweepProfile
 legacy_names: []
 curated:
-  tagline: Sweep a profile along a path into mesh data.
-  overview: Sweeps a profile along a path with an optional width input and outputs ribbon or tube mesh data.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Sweeps a 2D profile along a path and outputs ribbon or tube mesh data.
+  overview: >-
+    Builds vertices and triangle faces by placing the Profile at every path point. Width scales the
+    profile along the path.
+  description:
+    - >-
+      RenderSweepProfile reads a path and a profile. At each path point the profile is placed in a
+      frame built from the path (tangent, normal, binormal) and scaled by the width at that point.
+      Neighboring rings are joined by faces.
+    - >-
+      Close Profile (default on) joins the last profile point to the first. Closed Path (default
+      off) joins the end of the path to its start, and is also on when the path packet says it is
+      closed. Caps (default on) fills the two ends with fans around the first and last path point.
+      Default Width (default 1) is used when no widths are given.
+    - >-
+      With fewer than 2 path points or 2 profile points, the vertex and face lists are empty. The
+      output is mesh data that holds the vertices, faces and counts, not an image. The ScriptVal and
+      JSON versions give the same image; only the data socket type differs.
+  features:
+    - title: Path and profile
+      desc: Any 2D profile along any path.
+    - title: Width
+      desc: Per-point scale, or Default Width.
+    - title: Close Profile and Closed Path
+      desc: Make tubes and loops.
+    - title: Caps
+      desc: Fills the two ends.
+  connections:
+    - label: Sweep a profile along a path
+      lines:
+        - vArrayFromSpline.Output -> vArrayRenderSweepProfile.PathPacket
+        - vArrayPointsOnCircle.Output -> vArrayRenderSweepProfile.Profile
+    - label: Pass the mesh on
+      lines:
+        - vArrayRenderSweepProfile.Output -> vArrayRenderMesh.MeshPacket
+  difficulty: Advanced
+  related:
+    - name: vArrayRenderPathSweep
+      desc: Renders a sweep to an image.
+    - name: vArrayRenderMesh
+      desc: Renders mesh data.
+    - name: vArrayFromSpline
+      desc: Creates a path.
   params:
     CloseProfile: Connects the last profile point to the first.
     ClosedPath: Connects the last path point to the first.
     Caps: Closes the ends of the swept mesh.
     DefaultWidth: Width used when no Width input is connected.
+    PathPacket: >-
+      Path to sweep along. Points, or a packet with tangent, normal, binormal, width and a closed
+      flag.
+    Profile: 2D points of the profile that is swept along the path.
+    Width: >-
+      Optional width per path point. Missing values repeat the last value; Default Width is used
+      when empty.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Connection examples were not run in Fusion. RenderMesh may expect a different packet than the
+    vertices and faces written here.

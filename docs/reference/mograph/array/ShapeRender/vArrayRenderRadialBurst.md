@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: vArrayRenderRadialBurst
-description: "Render lines radiating from a center point."
+description: "Draws lines that radiate from a center point."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderRadialBurst
 
-Render lines radiating from a center point.
+Draws lines that radiate from a center point.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Render lines radiating from a center point.
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderRadialBurst.png" alt="vArrayRenderRadialBurst node" />
 </div>
+
+Draws Count lines from Inner Radius to Outer Radius around Center X and Center Y.
 
 ## Parameters
 
@@ -47,16 +50,45 @@ Render lines radiating from a center point.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderRadialBurst draws Count lines (default 24) evenly spaced around a full circle. Each line starts at Inner Radius (default 0.05) and ends at Outer Radius (default 0.35) from the center, which defaults to the middle of the image.
+
+Angle Offset is added to every angle and is in radians, not degrees. The vertical radius is corrected by the image aspect so the burst stays round. Line Width defaults to 0.002.
+
+The lines are merged onto a copy of the Input image with the chosen color and Alpha. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="burst-on-a-background" label="Burst on a background" default>
+
+```
+Background.Output -> vArrayRenderRadialBurst.Input
+vArrayRenderRadialBurst.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="burst-under-a-render" label="Burst under a render">
+
+```
+vArrayRenderRadialBurst.Output -> vArrayShapeRender.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
+  <a className="node-chip" href="./vArrayRenderGrid">vArrayRenderGrid</a>
+  <a className="node-chip" href="./vArrayRenderFlowField">vArrayRenderFlowField</a>
+  <a className="node-chip" href="../Create/vArrayPointsOnCircle">vArrayPointsOnCircle</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderRadialBurst (Array/ShapeRender).
-Source: fuse vArrayRenderRadialBurst.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

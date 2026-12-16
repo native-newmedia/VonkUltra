@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vArrayRenderFlowField
-description: "Render a noise-driven flow field of line segments."
+description: "Draws a grid of short line segments rotated by animated noise."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderFlowField
 
-Render a noise-driven flow field of line segments.
+Draws a grid of short line segments rotated by animated noise.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Render a noise-driven flow field of line segments.
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderFlowField.png" alt="vArrayRenderFlowField node" />
 </div>
+
+Renders Rows by Columns line segments over the input image. Each segment is rotated by smooth 3D value noise that can animate over time.
 
 ## Parameters
 
@@ -48,16 +51,45 @@ Render a noise-driven flow field of line segments.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderFlowField places Rows (default 20) by Columns (default 35) segments on an even grid with a 5 percent margin. The angle of each segment comes from 3D value noise times a full turn, sampled at the grid position times Noise Scale (default 3), plus Noise Offset X and Y.
+
+Animation Speed (default 0) moves the noise along its third axis with the render time, so segments turn over time. Line Length (default 0.025) is the full length of a segment. Line Width (default 0.002), color and Alpha are set in the line group.
+
+The result is merged onto a copy of the Input image. Positions use image-relative coordinates from 0 to 1. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="flow-field-over-a-background" label="Flow field over a background" default>
+
+```
+Background.Output -> vArrayRenderFlowField.Input
+vArrayRenderFlowField.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="layer-with-a-grid" label="Layer with a grid">
+
+```
+vArrayRenderGrid.Output -> vArrayRenderFlowField.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
+  <a className="node-chip" href="./vArrayRenderGrid">vArrayRenderGrid</a>
+  <a className="node-chip" href="./vArrayRenderRadialBurst">vArrayRenderRadialBurst</a>
+  <a className="node-chip" href="../Modify/vArrayPerlin3Noise">vArrayPerlin3Noise</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderFlowField (Array/ShapeRender).
-Source: fuse vArrayRenderFlowField.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

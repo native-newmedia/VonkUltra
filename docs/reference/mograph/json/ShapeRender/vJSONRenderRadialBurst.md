@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: vJSONRenderRadialBurst
-description: "Render lines radiating from a center point."
+description: "Draws lines that radiate from a center point."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONRenderRadialBurst
 
-Render lines radiating from a center point.
+Draws lines that radiate from a center point.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONRenderRadialBurst.png" alt="vJSONRenderRadialBurst node" />
 </div>
+
+Draws Count lines from Inner Radius to Outer Radius around Center X and Center Y.
 
 ## Parameters
 
@@ -47,16 +50,45 @@ Render lines radiating from a center point.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderRadialBurst draws Count lines (default 24) evenly spaced around a full circle. Each line starts at Inner Radius (default 0.05) and ends at Outer Radius (default 0.35) from the center, which defaults to the middle of the image.
+
+Angle Offset is added to every angle and is in radians, not degrees. The vertical radius is corrected by the image aspect so the burst stays round. Line Width defaults to 0.002.
+
+The lines are merged onto a copy of the Input image with the chosen color and Alpha. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="burst-on-a-background" label="Burst on a background" default>
+
+```
+Background.Output -> vJSONRenderRadialBurst.Input
+vJSONRenderRadialBurst.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="burst-under-a-render" label="Burst under a render">
+
+```
+vJSONRenderRadialBurst.Output -> vJSONShapeRender.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
-  <a className="node-chip" href="./vJSONRenderAsset">vJSONRenderAsset</a>
+  <a className="node-chip" href="./vJSONRenderGrid">vJSONRenderGrid</a>
+  <a className="node-chip" href="./vJSONRenderFlowField">vJSONRenderFlowField</a>
+  <a className="node-chip" href="../Create/vJSONPointsOnCircle">vJSONPointsOnCircle</a>
 </div>
 
 {/*
-Generated page — node: vJSONRenderRadialBurst (JSON/ShapeRender).
-Source: fuse vJSONRenderRadialBurst.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

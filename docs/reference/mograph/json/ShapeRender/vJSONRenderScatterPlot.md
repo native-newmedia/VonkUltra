@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: vJSONRenderScatterPlot
-description: "Render scatter plot points from an array of [x,y] or [x,y,r] pairs."
+description: "Draws dots from a list of X, Y or X, Y, radius pairs."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONRenderScatterPlot
 
-Render scatter plot points from an array of [x,y] or [x,y,r] pairs.
+Draws dots from a list of X, Y or X, Y, radius pairs.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONRenderScatterPlot.png" alt="vJSONRenderScatterPlot node" />
 </div>
+
+Renders one polygon dot for each entry of Data that has an X and a Y value.
 
 ## Parameters
 
@@ -43,16 +46,46 @@ Render scatter plot points from an array of [x,y] or [x,y,r] pairs.
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+RenderScatterPlot draws a dot at each [x, y] entry of Data, in image-relative coordinates from 0 to 1. A third value scales the radius: the dot radius is Point Radius (default 0.01) times that value, or times 1 when it is missing. Entries with fewer than two values are skipped.
+
+Point Sides (default 16, minimum 3) sets the polygon used for each dot. Color and Alpha are set in the point group.
+
+The dots are merged onto a copy of the Input image. Empty data returns the image unchanged. The ScriptVal and JSON versions give the same image; only the data socket type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="plot-points" label="Plot points" default>
+
+```
+vJSONPointsOnGrid.Output -> vJSONRenderScatterPlot.Array
+Background.Output -> vJSONRenderScatterPlot.Input
+vJSONRenderScatterPlot.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="plot-a-circle" label="Plot a circle">
+
+```
+vJSONPointsOnCircle.Output -> vJSONRenderScatterPlot.Array
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
-  <a className="node-chip" href="./vJSONRenderAsset">vJSONRenderAsset</a>
+  <a className="node-chip" href="./vJSONRenderLineGraph">vJSONRenderLineGraph</a>
+  <a className="node-chip" href="./vJSONRenderHistogram">vJSONRenderHistogram</a>
+  <a className="node-chip" href="./vJSONShapeRender">vJSONShapeRender</a>
 </div>
 
 {/*
-Generated page — node: vJSONRenderScatterPlot (JSON/ShapeRender).
-Source: fuse vJSONRenderScatterPlot.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}
