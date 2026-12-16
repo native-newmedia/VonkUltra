@@ -5,15 +5,49 @@ tools:
   JSON: vJSONRenderShapePacker
 legacy_names: []
 curated:
-  tagline: Fill letter shapes with packed shapes.
+  tagline: Fills letter outlines with packed rectangles, polygons or custom shapes and renders them.
   overview: >-
-    Fills the outline of the input text groups with shapes, using a simple, ultra simple or
-    multi-size grid fill.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Takes outline points grouped per letter, fills each outline using one of three grid packing
+    methods and draws the packed shapes on the Input image.
+  description:
+    - >-
+      RenderShapePacker reads outline points from Data and splits them into letters with Text
+      Groups, a list of point counts, one per letter. Each outline is fitted to a Grid Size grid
+      (default 100) and filled by Algorithm: Simple Grid Fill, Ultra Simple Grid Fill or Multi Size
+      Grid Fill. Resolution (default 5) and Spacing control the cell size and gaps.
+    - >-
+      Select Shape picks what is drawn in each packed cell: Default (a rectangle), Polygon (Sides
+      default 6, Radius default 0.03, Angle) or Custom (shapes from the Custom Shape input). Select
+      Fill chooses Outline or Fill, with Thickness (default 0.02) for outlines.
+    - >-
+      Character Spacing (default 0.05) separates letters and Global Scale (default 0.1) sizes the
+      result. Output is the image; OutputData is not set. The ScriptVal and JSON versions give the
+      same results; only the socket data type differs.
+  features:
+    - title: Three packing methods
+      desc: Simple, ultra simple and multi size grids.
+    - title: Three cell shapes
+      desc: Rectangles, polygons or custom shapes.
+    - title: Per letter groups
+      desc: Text Groups splits the points into letters.
+    - title: Outline or fill
+      desc: Select Fill and Thickness.
+  connections:
+    - label: Pack a word with polygons
+      lines:
+        - vArrayFromPolylineMulti.Output -> vArrayRenderShapePacker.ArrayA
+        - vArrayRenderShapePacker.Output -> MediaOut1.Input
+    - label: Custom cell shapes
+      lines:
+        - vArrayCustom2DShapes.Output -> vArrayRenderShapePacker.CustomShape
+  difficulty: Advanced
+  related:
+    - name: vArrayRenderWordPacker
+      desc: Packs words into a shape.
+    - name: vArrayRenderGrid
+      desc: Draws a grid of shapes.
+    - name: vArrayCustom2DShapes
+      desc: Custom shapes for cells.
   params:
     Algorithm: Simple Grid Fill, Ultra Simple Grid Fill, or Multi Size Grid Fill.
     globalScale: Overall size.
@@ -32,7 +66,13 @@ curated:
     'Red_bg ': Color for the shape.
     Green_bg: Color for the shape.
     Blue_bg: Color for the shape.
+    JSONTextGroups: List with the number of outline points in each letter.
+    CustomShape: Shapes used when Select Shape is Custom. Cells use them in order.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The OutputData socket is registered but never set in Process. Select Fill = Fill draws nothing
+    special: the branch is empty. The Data format and the connection example were not run in Fusion.

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: vArrayRenderShapePacker
-description: "Fills a letter-shaped area with tightly packed shapes using multiple algorithms"
+description: "Fills letter outlines with packed rectangles, polygons or custom shapes and renders them."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderShapePacker
 
-Fills a letter-shaped area with tightly packed shapes using multiple algorithms
+Fills letter outlines with packed rectangles, polygons or custom shapes and renders them.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--advanced">Advanced</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Fills a letter-shaped area with tightly packed shapes using multiple algorithms
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderShapePacker.png" alt="vArrayRenderShapePacker node" />
 </div>
+
+Takes outline points grouped per letter, fills each outline using one of three grid packing methods and draws the packed shapes on the Input image.
 
 ## Parameters
 
@@ -51,21 +54,50 @@ Fills a letter-shaped area with tightly packed shapes using multiple algorithms
 | Blue | Float | `0.6` | Color for the shape. |
 | Input | Image | `—` | Image that the result is drawn onto. |
 | Data | Text | `—` | Data to process. |
-| Text Groups | ScriptVal | `—` | — |
-| Custom Shape | ScriptVal | `—` | — |
+| Text Groups | ScriptVal | `—` | List with the number of outline points in each letter. |
+| Custom Shape | ScriptVal | `—` | Shapes used when Select Shape is Custom. Cells use them in order. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderShapePacker reads outline points from Data and splits them into letters with Text Groups, a list of point counts, one per letter. Each outline is fitted to a Grid Size grid (default 100) and filled by Algorithm: Simple Grid Fill, Ultra Simple Grid Fill or Multi Size Grid Fill. Resolution (default 5) and Spacing control the cell size and gaps.
+
+Select Shape picks what is drawn in each packed cell: Default (a rectangle), Polygon (Sides default 6, Radius default 0.03, Angle) or Custom (shapes from the Custom Shape input). Select Fill chooses Outline or Fill, with Thickness (default 0.02) for outlines.
+
+Character Spacing (default 0.05) separates letters and Global Scale (default 0.1) sizes the result. Output is the image; OutputData is not set. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="pack-a-word-with-polygons" label="Pack a word with polygons" default>
+
+```
+vArrayFromPolylineMulti.Output -> vArrayRenderShapePacker.ArrayA
+vArrayRenderShapePacker.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="custom-cell-shapes" label="Custom cell shapes">
+
+```
+vArrayCustom2DShapes.Output -> vArrayRenderShapePacker.CustomShape
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
+  <a className="node-chip" href="./vArrayRenderWordPacker">vArrayRenderWordPacker</a>
+  <a className="node-chip" href="./vArrayRenderGrid">vArrayRenderGrid</a>
+  <a className="node-chip" href="../Shapes/vArrayCustom2DShapes">vArrayCustom2DShapes</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderShapePacker (Array/ShapeRender).
-Source: fuse vArrayRenderShapePacker.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

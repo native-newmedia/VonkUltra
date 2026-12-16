@@ -5,13 +5,50 @@ tools:
   JSON: vJSONRenderTextHighlighter
 legacy_names: []
 curated:
-  tagline: Draw text with highlight boxes.
-  overview: Draws styled text and places highlight boxes behind a range of its words.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Draws text with highlight boxes behind a range of words.
+  overview: >-
+    Lays out text with a font or font array, draws a background box behind each word in a Start to
+    Stop range and draws the text on top.
+  description:
+    - >-
+      RenderTextHighlighter draws Styled Text and a box behind each word. Start and Stop (both
+      default 1) choose the first and last highlighted word. Offset Range moves both by a whole
+      number. The range wraps around the word list, so values past the last word start again at the
+      first.
+    - >-
+      Font Select chooses a single Font and Style, or a font array from the Data input. Start and
+      End (0 to 1) cut the text by character position. Letter Case is None, Upper or Lower. Size
+      defaults to 0.03.
+    - >-
+      Padding, Padding Top-Bottom, Padding Left-Right (default 0.025), Padding Y-Offset (default
+      -0.002) and Round Corners shape the boxes. Color and Alpha set the text color and the
+      Background Color and Alpha set the box color. Draw on Transparent Background clears the input.
+      The ScriptVal and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Word range
+      desc: Start, Stop and Offset Range pick the highlighted words.
+    - title: Font array
+      desc: Mix fonts per word.
+    - title: Box padding
+      desc: Separate top, side and Y offset values.
+    - title: Rounded boxes
+      desc: Round Corners softens the boxes.
+  connections:
+    - label: Highlight three words
+      lines:
+        - Background.Output -> vArrayRenderTextHighlighter.Input
+        - vArrayRenderTextHighlighter.Output -> MediaOut1.Input
+    - label: Mixed fonts
+      lines:
+        - vArrayFontArray.Output -> vArrayRenderTextHighlighter.ScriptVal
+  difficulty: Intermediate
+  related:
+    - name: vArrayRenderTextPath
+      desc: Draws text along a path.
+    - name: vArrayFontArray
+      desc: Builds a font array.
+    - name: vArrayRenderWordPacker
+      desc: Packs words into a shape.
   params:
     fontselect: Use Font, or Use Front Array (fonts from the font array input).
     Font: Font family.
@@ -41,7 +78,16 @@ curated:
     Alpha_bg: Color for the text.
     OnBlack: Draws on transparent black instead of the input image.
     Position: Position of the result.
+    wrap_Width: Width used to shift the text start for the justification. Does not wrap the text. Default 0.
+    wrap_Height: Height used to shift the text for the vertical justification. Default 0.
+    Hori_Justification: Left, Center or Right. Moves the text start by half of Width.
+    Ver_Justification: Top, Center or Bottom. Top moves the text down by a quarter of Height.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Width and Height only offset the text position; no word wrapping is done. The range always wraps
+    around (Continuous is fixed on). NotifyChanged refers to an undefined InOperation. Not run in
+    Fusion.
