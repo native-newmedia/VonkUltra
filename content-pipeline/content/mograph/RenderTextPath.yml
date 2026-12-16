@@ -5,15 +5,50 @@ tools:
   JSON: vJSONRenderTextPath
 legacy_names: []
 curated:
-  tagline: Place text along a path.
+  tagline: Places text along a path of points and draws the text and the path.
   overview: >-
-    Places text on a path given as XY points. The text comes from the input or from a random
-    generator. Outputs the image and the text data.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Sets text along an array of XY points, using typed text or generated random strings, and draws
+    the text and an optional path line.
+  description:
+    - >-
+      RenderTextPath reads a path from the Path input and sets text along it. Text Mode is Input
+      (uses Styled Text) or Generate. Generate builds Array length strings with the Generate Random
+      list (None, Pick from Input Text, Bool, Word, Name, Hash, Integer, color, IP, Phone, Address
+      and more), using Seed. The strings are joined by spaces.
+    - >-
+      Offset Text moves the text along the path and Offset Text Y Pos moves it off the path. Size
+      defaults to 0.03 and Character Spacing to 0.02. Letter Case is None, Upper or Lower, and
+      Justification is Left, Center or Right. Show Box Background adds a rounded box.
+    - >-
+      Show Path draws the path as a line with Path Width (default 0.001) and its own color and
+      alpha. The image output is drawn on a transparent copy of the Input. OutputData returns the
+      list of strings. The ScriptVal and JSON versions give the same results; only the socket data
+      type differs.
+  features:
+    - title: Text on a path
+      desc: Letters follow the points of the path.
+    - title: Generated text
+      desc: Random words, names, numbers and more.
+    - title: Optional box
+      desc: Rounded background box with padding.
+    - title: Path line
+      desc: Show and style the path.
+  connections:
+    - label: Text along a line
+      lines:
+        - vArrayLine.Output -> vArrayRenderTextPath.ArrayPath
+        - vArrayRenderTextPath.Output -> MediaOut1.Input
+    - label: Random words on a path
+      lines:
+        - vArrayLine.Output -> vArrayRenderTextPath.ArrayPath
+  difficulty: Intermediate
+  related:
+    - name: vArrayRenderTextHighlighter
+      desc: Draws text with highlight boxes.
+    - name: vArrayLine
+      desc: Creates a line of points.
+    - name: vArrayRenderWordPacker
+      desc: Packs words into a shape.
   params:
     offsettext: Moves the text along the path.
     offsetypos: Moves the text across the path.
@@ -42,7 +77,19 @@ curated:
     Green_line: Color for the text.
     Blue_line: Color for the text.
     Alpha_line: Color for the text.
+    Hori_adjustment: Horizontal adjustment of the text. Default 0.
+    Ver_adjustment: Vertical adjustment of the text. Default 0.
+    Position: Center point used for the text layout.
+    inputtext: Text used by Text Mode Input, and by the Pick from Input Text generator.
+    ArrayPath: Path as an array of XYZ points.
+    ScriptValpath: Path as an array of XYZ points.
+    JSONpath: Path as an array of XYZ points.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The effect of Horizontal and Vertical Adjustment, Position and the box controls was not traced.
+    The image is drawn on a cleared copy of the Input, so the Input pixels are not kept. Not run in
+    Fusion.

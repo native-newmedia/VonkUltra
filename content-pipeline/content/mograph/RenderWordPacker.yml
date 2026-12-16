@@ -5,13 +5,49 @@ tools:
   JSON: vJSONRenderWordPacker
 legacy_names: []
 curated:
-  tagline: Fill letter shapes with packed words.
-  overview: Fills the outline of the input text groups with words, packed as tightly as the grid allows.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Fills a letter outline with packed words.
+  overview: >-
+    Takes outline points grouped per letter and places words inside each outline without overlap,
+    then draws the words.
+  description:
+    - >-
+      RenderWordPacker works like RenderShapePacker but places words. Data is a comma separated word
+      list (a default list is used when it is empty). Text Groups splits the outline points per
+      letter. Each outline is fitted to a Grid Size grid (default 30) and words are placed without
+      overlap, up to Number of Rectangles (default 1000).
+    - >-
+      Resolution (default 5) and Spacing set the placement step and the line spacing. Font Select
+      chooses one Font and Style or a font array from the ScriptVal Font input. Size defaults to 1
+      and Fit Scale to 1. Character Spacing defaults to 0.05.
+    - >-
+      GlobalScale (default 0.1) and the Horizontal and Vertical Adjustment controls place the
+      result. Text Red, Green and Blue set the word color. The words are drawn on the Input image.
+      The ScriptVal and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Words in outlines
+      desc: Packs words into each letter shape.
+    - title: Word list
+      desc: A comma separated list in Data.
+    - title: Font array
+      desc: Mix fonts per word.
+    - title: No overlap
+      desc: Words are placed in free space.
+  connections:
+    - label: Fill letters with words
+      lines:
+        - vArrayFromPolylineMulti.Output -> vArrayRenderWordPacker.ScriptValtext
+        - vArrayRenderWordPacker.Output -> MediaOut1.Input
+    - label: Mixed fonts
+      lines:
+        - vArrayFontArray.Output -> vArrayRenderWordPacker.ScriptValFont
+  difficulty: Advanced
+  related:
+    - name: vArrayRenderShapePacker
+      desc: Packs shapes into outlines.
+    - name: vArrayFontArray
+      desc: Builds a font array.
+    - name: vArrayRenderTextPath
+      desc: Places text along a path.
   params:
     globalScale: Overall size.
     Hori_adjustment: Horizontal offset.
@@ -29,7 +65,15 @@ curated:
     Green_txt: Color for the text.
     Blue_txt: Color for the text.
     Text: Words to pack.
+    NumRects: Largest number of words to place. Default 1000.
+    ScriptValtext: Outline points per letter, as a list.
+    JSONTextGroups: List with the number of outline points in each letter.
+    ScriptValFont: Font array used when Font Select is Use Font Array.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Where the outline points enter (the ScriptValtext input) and the OutputValData output were not
+    traced. Not run in Fusion.

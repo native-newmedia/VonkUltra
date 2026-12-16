@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: vArrayRenderTextPath
-description: "Using Text and Strings on Array based Lua table of XY points path"
+description: "Places text along a path of points and draws the text and the path."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderTextPath
 
-Using Text and Strings on Array based Lua table of XY points path
+Places text along a path of points and draws the text and the path.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Using Text and Strings on Array based Lua table of XY points path
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderTextPath.png" alt="vArrayRenderTextPath node" />
 </div>
+
+Sets text along an array of XY points, using typed text or generated random strings, and draws the text and an optional path line.
 
 ## Parameters
 
@@ -47,8 +50,8 @@ Using Text and Strings on Array based Lua table of XY points path
 | Character Spacing | Float | `0.02` | Extra spacing between characters. |
 | Letter Case | Dropdown | `NONE` | NONE, UPPER, or LOWER. |
 | Justification | Dropdown | `Center` | Left, Center, or Right. |
-| Horizontal Adjustment | Float | `0.0` | — |
-| Vertical Adjustment | Float | `0.0` | — |
+| Horizontal Adjustment | Float | `0.0` | Horizontal adjustment of the text. Default 0. |
+| Vertical Adjustment | Float | `0.0` | Vertical adjustment of the text. Default 0. |
 | Show Box Background | Integer | `0.0` | Draws a box behind each text item. |
 | Box Padding | Float | `0.5` | Space between text and box. Shown with Show Box Background. |
 | Box Vertical Adjustment | Float | `0.0` | Vertical box offset. Shown with Show Box Background. |
@@ -61,24 +64,39 @@ Using Text and Strings on Array based Lua table of XY points path
 | Green | Float | `0` | Color for the text. |
 | Blue | Float | `0.3` | Color for the text. |
 | Alpha | Float | `1.0` | Color for the text. |
-| Position | Point | `—` | — |
+| Position | Point | `—` | Center point used for the text layout. |
 | Input | Image | `—` | Image that the result is drawn onto. |
-| Input Text | Text | `—` | — |
-| Path | Text | `—` | — |
+| Input Text | Text | `—` | Text used by Text Mode Input, and by the Pick from Input Text generator. |
+| Path | Text | `—` | Path as an array of XYZ points. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderTextPath reads a path from the Path input and sets text along it. Text Mode is Input (uses Styled Text) or Generate. Generate builds Array length strings with the Generate Random list (None, Pick from Input Text, Bool, Word, Name, Hash, Integer, color, IP, Phone, Address and more), using Seed. The strings are joined by spaces.
+
+Offset Text moves the text along the path and Offset Text Y Pos moves it off the path. Size defaults to 0.03 and Character Spacing to 0.02. Letter Case is None, Upper or Lower, and Justification is Left, Center or Right. Show Box Background adds a rounded box.
+
+Show Path draws the path as a line with Path Width (default 0.001) and its own color and alpha. The image output is drawn on a transparent copy of the Input. OutputData returns the list of strings. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="text-along-a-line" label="Text along a line" default>
 
 ```
-vArrayCircularPoints.Output -> vArrayCameraProjection.ArrayA
-    vArrayCameraProjection.Output -> vArrayConvert2D_3D.ArrayA
-    vArrayConvert2D_3D.Output -> vArrayRenderTextPath.ArrayPath
-    Background.Output -> vArrayRenderTextPath.Input
-    vTextCreate.Output -> vArrayRenderTextPath.inputtext
+vArrayLine.Output -> vArrayRenderTextPath.ArrayPath
+vArrayRenderTextPath.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="random-words-on-a-path" label="Random words on a path">
+
+```
+vArrayLine.Output -> vArrayRenderTextPath.ArrayPath
 ```
 
 </TabItem>
@@ -87,12 +105,11 @@ vArrayCircularPoints.Output -> vArrayCameraProjection.ArrayA
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vArrayCircularPoints">vArrayCircularPoints</a>
-  <a className="node-chip" href="../Modify/vArrayCameraProjection">vArrayCameraProjection</a>
-  <a className="node-chip" href="../Modify/vArrayConvert2D_3D">vArrayConvert2D_3D</a>
+  <a className="node-chip" href="./vArrayRenderTextHighlighter">vArrayRenderTextHighlighter</a>
+  <a className="node-chip" href="../Create/vArrayLine">vArrayLine</a>
+  <a className="node-chip" href="./vArrayRenderWordPacker">vArrayRenderWordPacker</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderTextPath (Array/ShapeRender).
-Source: fuse vArrayRenderTextPath.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

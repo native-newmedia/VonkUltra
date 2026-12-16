@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: vArrayRenderWordPacker
-description: "Fills a letter shape with tightly packed text, using FitTo and custom algorithms"
+description: "Fills a letter outline with packed words."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayRenderWordPacker
 
-Fills a letter shape with tightly packed text, using FitTo and custom algorithms
+Fills a letter outline with packed words.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--advanced">Advanced</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,6 +23,8 @@ Fills a letter shape with tightly packed text, using FitTo and custom algorithms
   <img src="/VonkUltra/img/reference/mograph/array/vArrayRenderWordPacker.png" alt="vArrayRenderWordPacker node" />
 </div>
 
+Takes outline points grouped per letter and places words inside each outline without overlap, then draws the words.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
@@ -29,7 +32,7 @@ Fills a letter shape with tightly packed text, using FitTo and custom algorithms
 | GlobalScale | Float | `0.1` | Overall size. |
 | Horizontal Adjustment | Float | `0.0` | Horizontal offset. |
 | Vertical Adjustment | Float | `0` | Vertical offset. |
-| Number of Rectangles | Integer | `1000` | — |
+| Number of Rectangles | Integer | `1000` | Largest number of words to place. Default 1000. |
 | Grid Size | Integer | `30` | Resolution of the fill grid. |
 
 <details>
@@ -48,24 +51,53 @@ Fills a letter shape with tightly packed text, using FitTo and custom algorithms
 | Red | Float | `1.0` | Color for the text. |
 | Green | Float | `0.9` | Color for the text. |
 | Blue | Float | `0.6` | Color for the text. |
-| Data | Text | `—` | Data to process. |
+| Data | Text | `—` | Words to pack. |
 | Input | Image | `—` | Image that the result is drawn onto. |
-| ScriptVal Text | ScriptVal | `—` | — |
-| Text Groups | ScriptVal | `—` | — |
-| ScriptVal Font | ScriptVal | `—` | — |
+| ScriptVal Text | ScriptVal | `—` | Outline points per letter, as a list. |
+| Text Groups | ScriptVal | `—` | List with the number of outline points in each letter. |
+| ScriptVal Font | ScriptVal | `—` | Font array used when Font Select is Use Font Array. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderWordPacker works like RenderShapePacker but places words. Data is a comma separated word list (a default list is used when it is empty). Text Groups splits the outline points per letter. Each outline is fitted to a Grid Size grid (default 30) and words are placed without overlap, up to Number of Rectangles (default 1000).
+
+Resolution (default 5) and Spacing set the placement step and the line spacing. Font Select chooses one Font and Style or a font array from the ScriptVal Font input. Size defaults to 1 and Fit Scale to 1. Character Spacing defaults to 0.05.
+
+GlobalScale (default 0.1) and the Horizontal and Vertical Adjustment controls place the result. Text Red, Green and Blue set the word color. The words are drawn on the Input image. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="fill-letters-with-words" label="Fill letters with words" default>
+
+```
+vArrayFromPolylineMulti.Output -> vArrayRenderWordPacker.ScriptValtext
+vArrayRenderWordPacker.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="mixed-fonts" label="Mixed fonts">
+
+```
+vArrayFontArray.Output -> vArrayRenderWordPacker.ScriptValFont
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
+  <a className="node-chip" href="./vArrayRenderShapePacker">vArrayRenderShapePacker</a>
+  <a className="node-chip" href="../Utility/vArrayFontArray">vArrayFontArray</a>
+  <a className="node-chip" href="./vArrayRenderTextPath">vArrayRenderTextPath</a>
 </div>
 
 {/*
-Generated page — node: vArrayRenderWordPacker (Array/ShapeRender).
-Source: fuse vArrayRenderWordPacker.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}
