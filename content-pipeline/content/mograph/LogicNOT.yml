@@ -5,15 +5,49 @@ tools:
   JSON: vJSONLogicNOT
 legacy_names: []
 curated:
-  tagline: Invert a mask.
-  overview: Outputs 0 where the input value is above 0 and 1 elsewhere.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: 'Inverts a mask: values above 0 become 0, everything else becomes 1.'
+  overview: Outputs 0 where the input is above 0 and 1 where it is 0 or below.
+  description:
+    - >-
+      LogicNOT flips a mask element by element. A value above 0 gives 0; zero and negative values
+      give 1. A point entry is tested by its first value.
+    - >-
+      The output has the same length as the input and holds only 0 and 1 values. An empty input
+      gives an empty output.
+    - >-
+      It has no controls. Place it after LogicCompare, LogicThreshold or LogicGroupByExpr to reverse
+      their result, or in front of LogicAND and LogicOR to build NAND and NOR logic. The ScriptVal
+      and JSON versions give the same values; only the socket data type differs.
+  features:
+    - title: Flips a mask
+      desc: 1 becomes 0 and 0 becomes 1.
+    - title: Same length
+      desc: One output value per input value.
+    - title: Above 0 test
+      desc: Negative values count as not set.
+    - title: No controls
+      desc: One input and one output.
+  connections:
+    - label: Delete the unmasked points
+      lines:
+        - vArrayLogicThreshold.Output -> vArrayLogicNOT.Input
+        - vArrayLogicNOT.Output -> vArrayLogicDeleteByMask.Mask
+    - label: NAND
+      lines:
+        - vArrayLogicAND.Output -> vArrayLogicNOT.Input
+        - vArrayLogicNOT.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicAND
+      desc: Combines two masks.
+    - name: vArrayLogicOR
+      desc: Combines two masks.
+    - name: vArrayLogicXOR
+      desc: True where exactly one mask is set.
+  params:
+    Input: Mask to invert.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

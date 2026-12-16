@@ -5,19 +5,56 @@ tools:
   JSON: vJSONLogicDeleteByMask
 legacy_names: []
 curated:
-  tagline: Keep or remove elements with a mask.
+  tagline: Keeps or deletes the elements where a mask is set.
   overview: >-
-    Filters the input with a mask array. Mode decides whether the masked elements are kept or
-    removed, and Invert Mask flips the mask first.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Filters Input with Mask. Mode chooses whether masked elements are kept or deleted, and Invert
+    Mask flips the mask first.
+  description:
+    - >-
+      LogicDeleteByMask walks the Input array and tests the Mask at the same index. A mask value
+      above 0 counts as set. Mode "Keep Masked" (default) keeps set elements; "Delete Masked"
+      removes them.
+    - >-
+      Invert Mask flips the mask before Mode is applied, so Invert with Keep Masked equals Delete
+      Masked without Invert. Missing mask values count as 0.
+    - Entries are kept whole and in order.
+    - >-
+      The mask and the input are read by index, so they must be built from the same source to line
+      up. Entries beyond the end of the input are ignored.
+  features:
+    - title: Keep or delete
+      desc: Mode picks which side of the mask survives.
+    - title: Invert Mask
+      desc: Flips the mask before filtering.
+    - title: Whole entries
+      desc: Points and numbers are kept unchanged.
+    - title: Short mask
+      desc: Missing mask values count as 0.
+  connections:
+    - label: Remove points that fail a test
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicDeleteByMask.Mask
+        - vArrayPointsOnGrid.Output -> vArrayLogicDeleteByMask.Input
+        - vArrayLogicDeleteByMask.Output -> vArrayCameraProjection.Input
+    - label: Keep only masked points
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicDeleteByMask.Mask
+        - vArrayLogicDeleteByMask.Output -> vArrayShapeRender.ArrayPoint
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicCompare
+      desc: Builds the mask.
+    - name: vArrayLogicSelect
+      desc: Chooses between two arrays with a mask.
+    - name: vArrayLogicPartition
+      desc: Splits an array into two with a mask.
   params:
-    Mode: Keep Masked or Delete Masked.
-    Invert: Flips the mask before it is applied.
+    Mode: Keep Masked (default) or Delete Masked.
+    Invert: Flips the mask before the filter. Default off.
+    Input: Array to filter.
+    Mask: Mask array. A value above 0 counts as set.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vJSONLogicAND
-description: "Element-wise logical AND of two 0/1 mask arrays."
+description: "Combines two 0/1 masks, giving 1 only where both are above 0."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,36 +9,73 @@ import TabItem from '@theme/TabItem';
 
 # vJSONLogicAND
 
-Element-wise logical AND of two 0/1 mask arrays.
+Combines two 0/1 masks, giving 1 only where both are above 0.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONLogicAND.png" alt="vJSONLogicAND node" />
 </div>
 
+Takes Mask A and Mask B and returns a mask as long as the longer input. A value counts as set when it is above 0.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Mask A | DATATYPE | `—` | First mask, one 0 or 1 value per element. |
-| Mask B | DATATYPE | `—` | Second mask, one 0 or 1 value per element. |
+| Mask A | DATATYPE | `—` | First 0/1 mask. A value above 0 counts as set. |
+| Mask B | DATATYPE | `—` | Second 0/1 mask. A value above 0 counts as set. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicAND compares Mask A and Mask B element by element. The output is 1 where both values are above 0 and 0 everywhere else, so negative values count as not set. A point entry is read by its first value.
+
+The output is as long as the longer input. Missing values in the shorter mask count as 0, so an AND with a shorter mask clears the tail.
+
+There are no controls. Use the result as the Mask input of LogicDeleteByMask or the other mask tools.
+
+The output is written as a standard array object, so it can go straight into any node that reads a mask. The ScriptVal and JSON versions give the same values.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="two-comparisons-combined" label="Two comparisons combined" default>
+
+```
+vJSONLogicCompare.Output -> vJSONLogicAND.MaskA
+vJSONLogicBetween.Output -> vJSONLogicAND.MaskB
+vJSONLogicAND.Output -> vJSONLogicDeleteByMask.Mask
+```
+
+</TabItem>
+<TabItem value="two-bands-of-a-mask" label="Two bands of a mask">
+
+```
+vJSONLogicCompare.Output -> vJSONLogicAND.MaskA
+vJSONLogicCompare.Output -> vJSONLogicAND.MaskB
+vJSONLogicAND.Output -> vJSONLogicCount.Input
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONLogicCount">vJSONLogicCount</a>
-  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
-  <a className="node-chip" href="./vJSONLogicAny">vJSONLogicAny</a>
-  <a className="node-chip" href="./vJSONLogicBetween">vJSONLogicBetween</a>
+  <a className="node-chip" href="./vJSONLogicOR">vJSONLogicOR</a>
+  <a className="node-chip" href="./vJSONLogicNOT">vJSONLogicNOT</a>
+  <a className="node-chip" href="./vJSONLogicDeleteByMask">vJSONLogicDeleteByMask</a>
 </div>
 
 {/*
-Generated page — node: vJSONLogicAND (JSON/Logic).
-Source: fuse vJSONLogicAND.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

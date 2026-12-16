@@ -5,19 +5,53 @@ tools:
   JSON: vJSONLogicClamp
 legacy_names: []
 curated:
-  tagline: Clamp values to a range.
+  tagline: Limits every value, and every X, Y and Z, to a Min and Max range.
   overview: >-
-    Limits every value to the range from Min to Max. The second output does the same for X, Y and Z
-    of point arrays.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Clamps the input to Min and Max. Output clamps the first value of each entry; Output XYZ clamps
+    all three components of each entry.
+  description:
+    - >-
+      LogicClamp restricts values to the range from Min to Max. Defaults are 0 and 1. Output returns
+      a flat list with one clamped value per entry, using the first value of each entry.
+    - >-
+      Output XYZ returns a list of points where X, Y and Z of every entry are clamped separately. A
+      plain number becomes a point with Y and Z of 0.
+    - Min and Max are not swapped when Min is larger, so set them in order.
+    - >-
+      Only values outside the range change; values inside pass through. The same Min and Max apply
+      to every component, so use separate clamps when X, Y and Z need different limits.
+  features:
+    - title: Two outputs
+      desc: A flat list and a list of clamped points.
+    - title: Per component
+      desc: Output XYZ clamps X, Y and Z separately.
+    - title: Defaults 0 and 1
+      desc: Min is 0 and Max is 1.
+    - title: Plain numbers accepted
+      desc: A number is read as X with Y and Z of 0.
+  connections:
+    - label: Clamp generated points
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayLogicClamp.Input
+        - vArrayLogicClamp.OutputXYZ -> vArrayCameraProjection.Input
+    - label: Clamp then offset
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayLogicClamp.Input
+        - vArrayLogicClamp.Output -> vArrayTranslate.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicBetween
+      desc: Removes values outside a range.
+    - name: vArrayLogicThreshold
+      desc: Compares values against one limit.
+    - name: vArrayMapRange
+      desc: Rescales a range instead of cutting it.
   params:
-    Min: Lower limit.
-    Max: Upper limit.
+    Min: Lower limit. Default 0.
+    Max: Upper limit. Default 1.
+    Input: Array of numbers or points.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

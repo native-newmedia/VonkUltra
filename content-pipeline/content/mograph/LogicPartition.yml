@@ -5,15 +5,55 @@ tools:
   JSON: vJSONLogicPartition
 legacy_names: []
 curated:
-  tagline: Split an array with a mask.
-  overview: Sends the elements where the mask is above 0 to Pass and all others to Fail.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Splits an array into the elements where a mask is set and the rest.
+  overview: Sends each Input element to Pass when the Mask at the same index is above 0, otherwise to Fail.
+  description:
+    - >-
+      LogicPartition reads Input and Mask by index. Elements with a mask value above 0 go to Pass;
+      all others go to Fail. Both outputs keep the original order and the entries stay whole.
+    - >-
+      A missing mask value counts as 0, so elements past the end of the mask go to Fail. A point
+      mask entry is read by its first value.
+    - >-
+      The two outputs together always hold every input element once. Use Pass and Fail to apply
+      different treatments to two groups, then rejoin them with a merge node. The ScriptVal and JSON
+      versions give the same values; only the socket data type differs.
+  features:
+    - title: Two outputs
+      desc: Pass and Fail.
+    - title: Nothing lost
+      desc: Every element lands in exactly one output.
+    - title: Order kept
+      desc: Both outputs follow input order.
+    - title: Short mask
+      desc: Elements past the mask end go to Fail.
+  connections:
+    - label: Treat two groups differently
+      lines:
+        - vArrayLogicGroupByExpr.Output -> vArrayLogicPartition.Mask
+        - vArrayPointsOnGrid.Output -> vArrayLogicPartition.Input
+        - vArrayLogicPartition.Pass -> vArrayShapeRender.ArrayPoint
+        - vArrayLogicPartition.Fail -> vArrayTranslate.ArrayA
+    - label: Render the failing points
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicPartition.Mask
+        - vArrayLogicPartition.Fail -> vArrayShapeRender.ArrayPoint
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicDeleteByMask
+      desc: Keeps one side of the mask only.
+    - name: vArrayLogicSelect
+      desc: Picks per element from two arrays.
+    - name: vArrayLogicGroupByExpr
+      desc: Builds a mask from an expression.
+  params:
+    Input: Array to split.
+    Mask: Mask array. A value above 0 sends the element to Pass.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The info label says the node keeps or deletes elements; the code splits into Pass and Fail. Text
+    follows the code.

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vJSONLogicDeleteByMask
-description: "Filter input by 0/1 mask (keep or delete masked elements)."
+description: "Keeps or deletes the elements where a mask is set."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,38 +9,74 @@ import TabItem from '@theme/TabItem';
 
 # vJSONLogicDeleteByMask
 
-Filter input by 0/1 mask (keep or delete masked elements).
+Keeps or deletes the elements where a mask is set.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONLogicDeleteByMask.png" alt="vJSONLogicDeleteByMask node" />
 </div>
 
+Filters Input with Mask. Mode chooses whether masked elements are kept or deleted, and Invert Mask flips the mask first.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Mode | Dropdown | `Keep Masked` | Keep Masked or Delete Masked. |
-| Invert Mask | Integer | `0` | Flips the mask before it is applied. |
-| Input | DATATYPE | `—` | Data to process. |
-| Mask | DATATYPE | `—` | Mask with one 0 or 1 value per element. |
+| Mode | Dropdown | `Keep Masked` | Keep Masked (default) or Delete Masked. |
+| Invert Mask | Integer | `0` | Flips the mask before the filter. Default off. |
+| Input | DATATYPE | `—` | Array to filter. |
+| Mask | DATATYPE | `—` | Mask array. A value above 0 counts as set. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicDeleteByMask walks the Input array and tests the Mask at the same index. A mask value above 0 counts as set. Mode "Keep Masked" (default) keeps set elements; "Delete Masked" removes them.
+
+Invert Mask flips the mask before Mode is applied, so Invert with Keep Masked equals Delete Masked without Invert. Missing mask values count as 0.
+
+Entries are kept whole and in order.
+
+The mask and the input are read by index, so they must be built from the same source to line up. Entries beyond the end of the input are ignored.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="remove-points-that-fail-a-test" label="Remove points that fail a test" default>
+
+```
+vJSONLogicCompare.Output -> vJSONLogicDeleteByMask.Mask
+vJSONPointsOnGrid.Output -> vJSONLogicDeleteByMask.Input
+vJSONLogicDeleteByMask.Output -> vJSONCameraProjection.Input
+```
+
+</TabItem>
+<TabItem value="keep-only-masked-points" label="Keep only masked points">
+
+```
+vJSONLogicCompare.Output -> vJSONLogicDeleteByMask.Mask
+vJSONLogicDeleteByMask.Output -> vJSONShapeRender.ArrayPoint
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONLogicCount">vJSONLogicCount</a>
-  <a className="node-chip" href="./vJSONLogicAND">vJSONLogicAND</a>
-  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
-  <a className="node-chip" href="./vJSONLogicAny">vJSONLogicAny</a>
+  <a className="node-chip" href="./vJSONLogicCompare">vJSONLogicCompare</a>
+  <a className="node-chip" href="./vJSONLogicSelect">vJSONLogicSelect</a>
+  <a className="node-chip" href="./vJSONLogicPartition">vJSONLogicPartition</a>
 </div>
 
 {/*
-Generated page — node: vJSONLogicDeleteByMask (JSON/Logic).
-Source: fuse vJSONLogicDeleteByMask.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

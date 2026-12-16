@@ -5,17 +5,57 @@ tools:
   JSON: vJSONLogicAND
 legacy_names: []
 curated:
-  tagline: Combine two masks with AND.
+  tagline: Combines two 0/1 masks, giving 1 only where both are above 0.
   overview: >-
-    Compares two mask arrays element by element. The result is 1 where both values are above 0, else
-    0. The shorter array counts as 0.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+    Takes Mask A and Mask B and returns a mask as long as the longer input. A value counts as set
+    when it is above 0.
+  description:
+    - >-
+      LogicAND compares Mask A and Mask B element by element. The output is 1 where both values are
+      above 0 and 0 everywhere else, so negative values count as not set. A point entry is read by
+      its first value.
+    - >-
+      The output is as long as the longer input. Missing values in the shorter mask count as 0, so
+      an AND with a shorter mask clears the tail.
+    - >-
+      There are no controls. Use the result as the Mask input of LogicDeleteByMask or the other mask
+      tools.
+    - >-
+      The output is written as a standard array object, so it can go straight into any node that
+      reads a mask. The ScriptVal and JSON versions give the same values.
+  features:
+    - title: Both must be set
+      desc: Outputs 1 only where Mask A and Mask B are both above 0.
+    - title: Length of the longer input
+      desc: The shorter mask is padded with 0 when read.
+    - title: Point entries
+      desc: Uses the first value of a point as the mask value.
+    - title: No controls
+      desc: Two mask inputs and one output.
+  connections:
+    - label: Two comparisons combined
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicAND.MaskA
+        - vArrayLogicBetween.Output -> vArrayLogicAND.MaskB
+        - vArrayLogicAND.Output -> vArrayLogicDeleteByMask.Mask
+    - label: Two bands of a mask
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicAND.MaskA
+        - vArrayLogicCompare.Output -> vArrayLogicAND.MaskB
+        - vArrayLogicAND.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicOR
+      desc: Outputs 1 where either mask is set.
+    - name: vArrayLogicNOT
+      desc: Inverts a mask.
+    - name: vArrayLogicDeleteByMask
+      desc: Filters an array with a mask.
+  params:
+    MaskA: First 0/1 mask. A value above 0 counts as set.
+    MaskB: Second 0/1 mask. A value above 0 counts as set.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

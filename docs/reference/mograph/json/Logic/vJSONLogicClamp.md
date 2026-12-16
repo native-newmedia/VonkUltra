@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vJSONLogicClamp
-description: "Clamp array values to [min, max] range."
+description: "Limits every value, and every X, Y and Z, to a Min and Max range."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,37 +9,72 @@ import TabItem from '@theme/TabItem';
 
 # vJSONLogicClamp
 
-Clamp array values to [min, max] range.
+Limits every value, and every X, Y and Z, to a Min and Max range.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONLogicClamp.png" alt="vJSONLogicClamp node" />
 </div>
 
+Clamps the input to Min and Max. Output clamps the first value of each entry; Output XYZ clamps all three components of each entry.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Min | Float | `0.0` | Lower limit. |
-| Max | Float | `1.0` | Upper limit. |
-| Input | DATATYPE | `—` | Data to process. |
+| Min | Float | `0.0` | Lower limit. Default 0. |
+| Max | Float | `1.0` | Upper limit. Default 1. |
+| Input | DATATYPE | `—` | Array of numbers or points. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicClamp restricts values to the range from Min to Max. Defaults are 0 and 1. Output returns a flat list with one clamped value per entry, using the first value of each entry.
+
+Output XYZ returns a list of points where X, Y and Z of every entry are clamped separately. A plain number becomes a point with Y and Z of 0.
+
+Min and Max are not swapped when Min is larger, so set them in order.
+
+Only values outside the range change; values inside pass through. The same Min and Max apply to every component, so use separate clamps when X, Y and Z need different limits.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="clamp-generated-points" label="Clamp generated points" default>
+
+```
+vJSONPointsOnGrid.Output -> vJSONLogicClamp.Input
+vJSONLogicClamp.OutputXYZ -> vJSONCameraProjection.Input
+```
+
+</TabItem>
+<TabItem value="clamp-then-offset" label="Clamp then offset">
+
+```
+vJSONPointsOnGrid.Output -> vJSONLogicClamp.Input
+vJSONLogicClamp.Output -> vJSONTranslate.Input
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONLogicCount">vJSONLogicCount</a>
-  <a className="node-chip" href="./vJSONLogicAND">vJSONLogicAND</a>
-  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
-  <a className="node-chip" href="./vJSONLogicAny">vJSONLogicAny</a>
+  <a className="node-chip" href="./vJSONLogicBetween">vJSONLogicBetween</a>
+  <a className="node-chip" href="./vJSONLogicThreshold">vJSONLogicThreshold</a>
+  <a className="node-chip" href="../Modify/vJSONMapRange">vJSONMapRange</a>
 </div>
 
 {/*
-Generated page — node: vJSONLogicClamp (JSON/Logic).
-Source: fuse vJSONLogicClamp.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

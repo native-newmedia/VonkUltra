@@ -5,15 +5,57 @@ tools:
   JSON: vJSONLogicAll
 legacy_names: []
 curated:
-  tagline: Test whether all elements are set.
-  overview: 'Outputs a one-element array: 1 if every element is above 0, else 0.'
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Outputs the input unchanged when no element is 0, otherwise a single 0.
+  overview: >-
+    Checks an array for zeros. If the array is not empty and has no element equal to 0, the output
+    is the input; otherwise the output is [0].
+  description:
+    - >-
+      LogicAll tests whether every element of the input is non-zero. When it is, the output is the
+      original array. When any element is 0, or the input is empty, the output is the one-element
+      array [0].
+    - >-
+      The test is "not equal to 0", so negative values pass. This differs from LogicAny, which tests
+      "above 0". A point entry is tested by its first value.
+    - >-
+      Use it as a gate: connect a mask or values and pass the data on only when every element is
+      set.
+    - >-
+      The one-element [0] result is also what a following node sees when the gate is closed, so
+      tools that need points will receive a single value rather than an empty list.
+  features:
+    - title: All-or-nothing gate
+      desc: Returns the full input or [0].
+    - title: Empty input
+      desc: An empty array gives [0].
+    - title: Negative values pass
+      desc: Only exact zeros fail the test.
+    - title: No controls
+      desc: One input and one output.
+  connections:
+    - label: Gate points on a mask
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicAll.Input
+        - vArrayLogicAll.Output -> vArrayMergeTrim.Array1
+    - label: Count then gate
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicAll.Input
+        - vArrayLogicAll.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicAny
+      desc: Passes when at least one element is above 0.
+    - name: vArrayLogicCount
+      desc: Counts the elements above 0.
+    - name: vArrayLogicAND
+      desc: Combines two masks element by element.
+  params:
+    Input: Array to test.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The registered description and the info label say "1 if all elements are non-zero". The code
+    outputs the input array itself when no element is 0, and [0] otherwise. Text follows the code.

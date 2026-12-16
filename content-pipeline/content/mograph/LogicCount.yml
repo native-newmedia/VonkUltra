@@ -5,17 +5,50 @@ tools:
   JSON: vJSONLogicCount
 legacy_names: []
 curated:
-  tagline: Count the set elements of a mask.
+  tagline: Counts the elements above 0 and passes the input through.
   overview: >-
-    Outputs a one-element array with the number of elements above 0. The Passthrough output carries
-    the input unchanged.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+    Outputs the number of elements above 0 as a one-element array. Passthrough returns the input
+    unchanged.
+  description:
+    - >-
+      LogicCount counts the elements of the input that are above 0 and returns the count as [count].
+      Zero and negative values are not counted. A point entry is tested by its first value.
+    - >-
+      The Passthrough output returns the input array unchanged, so the node can sit in the middle of
+      a chain.
+    - Typical input is a mask from LogicCompare, which turns the node into a hit counter.
+    - >-
+      Count is an ordinary one-element array, so it can drive a number input after conversion, for
+      example to set how many items a later node should build.
+  features:
+    - title: Hit counter
+      desc: Counts values above 0.
+    - title: Passthrough output
+      desc: The input array unchanged.
+    - title: One-element result
+      desc: Count is returned as [n].
+    - title: No controls
+      desc: One input, two outputs.
+  connections:
+    - label: Count mask hits
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicCount.Input
+    - label: Count and keep going
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicCount.Input
+        - vArrayLogicCount.Passthrough -> vArrayLogicDeleteByMask.Mask
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicAny
+      desc: Tests whether at least one value is above 0.
+    - name: vArrayLogicAll
+      desc: Tests that no value is 0.
+    - name: vArrayLogicCompare
+      desc: Builds the mask to count.
+  params:
+    Input: Array to count. Elements above 0 are counted.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

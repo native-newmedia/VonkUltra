@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vJSONLogicCount
-description: "Count the set elements of a mask"
+description: "Counts the elements above 0 and passes the input through."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,35 +9,69 @@ import TabItem from '@theme/TabItem';
 
 # vJSONLogicCount
 
-Count the number of non-zero elements in a mask array.
+Counts the elements above 0 and passes the input through.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONLogicCount.png" alt="vJSONLogicCount node" />
 </div>
 
+Outputs the number of elements above 0 as a one-element array. Passthrough returns the input unchanged.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | DATATYPE | `—` | Data to process. |
+| Input | DATATYPE | `—` | Array to count. Elements above 0 are counted. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicCount counts the elements of the input that are above 0 and returns the count as [count]. Zero and negative values are not counted. A point entry is tested by its first value.
+
+The Passthrough output returns the input array unchanged, so the node can sit in the middle of a chain.
+
+Typical input is a mask from LogicCompare, which turns the node into a hit counter.
+
+Count is an ordinary one-element array, so it can drive a number input after conversion, for example to set how many items a later node should build.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="count-mask-hits" label="Count mask hits" default>
+
+```
+vJSONLogicCompare.Output -> vJSONLogicCount.Input
+```
+
+</TabItem>
+<TabItem value="count-and-keep-going" label="Count and keep going">
+
+```
+vJSONLogicCompare.Output -> vJSONLogicCount.Input
+vJSONLogicCount.Passthrough -> vJSONLogicDeleteByMask.Mask
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONLogicAND">vJSONLogicAND</a>
-  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
   <a className="node-chip" href="./vJSONLogicAny">vJSONLogicAny</a>
-  <a className="node-chip" href="./vJSONLogicBetween">vJSONLogicBetween</a>
+  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
+  <a className="node-chip" href="./vJSONLogicCompare">vJSONLogicCompare</a>
 </div>
 
 {/*
-Generated page — node: vJSONLogicCount (JSON/Logic).
-Source: fuse vJSONLogicCount.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

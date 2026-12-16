@@ -5,20 +5,56 @@ tools:
   JSON: vJSONLogicGroupByExpr
 legacy_names: []
 curated:
-  tagline: Build a mask from an expression.
+  tagline: Builds a 0/1 mask by evaluating an expression for each element.
   overview: >-
-    Evaluates a Lua expression for every element and outputs 1 where it is true, else 0. The
-    expression can use index, value, x, y, z and math functions. Presets cover common cases.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Evaluates a preset or a custom expression at every index. The expression can use index, value,
+    x, y and z. The result is 1 where it is true.
+  description:
+    - >-
+      LogicGroupByExpr outputs a mask with one entry per input element. Preset chooses the test:
+      Custom (default, uses Expression), Value > 0, Even Index, Distance < 0.5, X > 0, Y > 0 or Z >
+      0. The Distance preset compares the length of the point with Distance Threshold, default 0.5.
+    - >-
+      Expression uses index (starting at 0), value, x, y and z, plus abs, acos, asin, atan, ceil,
+      cos, exp, floor, log, max, min, pi, pow, sin, sqrt and tan. The default is "value > 0". A
+      number result counts as true when above 0.
+    - >-
+      An expression that fails to compile or contains a blocked word gives an empty mask. A runtime
+      error gives 0 for that element.
+  features:
+    - title: Seven presets
+      desc: Custom plus six ready-made tests.
+    - title: Custom expression
+      desc: Uses index, value, x, y, z and math functions.
+    - title: Sandboxed
+      desc: Blocked words such as os, io, require and debug give an empty mask.
+    - title: Distance Threshold
+      desc: Sets the limit of the Distance preset.
+  connections:
+    - label: Delete points far from the origin
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayLogicGroupByExpr.Input
+        - vArrayLogicGroupByExpr.Output -> vArrayLogicDeleteByMask.Mask
+        - vArrayPointsOnGrid.Output -> vArrayLogicDeleteByMask.Input
+    - label: Every other point
+      lines:
+        - vArrayLogicGroupByExpr.Output -> vArrayLogicPartition.Mask
+        - vArrayLine.Output -> vArrayLogicPartition.Input
+  difficulty: Intermediate
+  related:
+    - name: vArrayLogicCompare
+      desc: Builds a mask without an expression.
+    - name: vArrayLogicDeleteByMask
+      desc: Applies the mask.
+    - name: vArrayLogicPartition
+      desc: Splits by the mask.
   params:
-    Preset: Custom, Value > 0, Even Index, Distance < 0.5, X > 0, Y > 0, or Z > 0.
-    DistanceThreshold: Distance limit used by the distance preset.
-    Expression: Expression used when Preset is Custom.
+    Preset: Custom (default), Value > 0, Even Index, Distance < 0.5, X > 0, Y > 0 or Z > 0.
+    DistanceThreshold: Limit for the Distance preset. Slider 0 to 2, default 0.5.
+    Expression: Used with the Custom preset. Default "value > 0".
+    Input: Array of numbers or points to test.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

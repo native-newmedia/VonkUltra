@@ -5,17 +5,54 @@ tools:
   JSON: vJSONLogicOR
 legacy_names: []
 curated:
-  tagline: Combine two masks with OR.
+  tagline: Combines two masks, giving 1 where either is above 0.
   overview: >-
-    Compares two mask arrays element by element. The result is 1 where either value is above 0, else
-    0. The shorter array counts as 0.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+    Outputs 1 where Mask A or Mask B is above 0, otherwise 0. A second output returns Mask A
+    unchanged.
+  description:
+    - >-
+      LogicOR compares Mask A and Mask B element by element. The result is 1 where at least one
+      value is above 0 and 0 otherwise. The output is as long as the longer input, and missing
+      values count as 0.
+    - >-
+      Passthrough returns Mask A unchanged, so the node can be placed in a chain without breaking
+      the branch.
+    - >-
+      There are no controls. Combine it with LogicNOT, LogicAND and LogicXOR to build other
+      conditions from simple comparisons. The ScriptVal and JSON versions give the same values; only
+      the socket data type differs.
+  features:
+    - title: Either mask
+      desc: 1 where Mask A or Mask B is above 0.
+    - title: Passthrough
+      desc: Returns Mask A unchanged.
+    - title: Length of the longer input
+      desc: The shorter mask is read as 0 past its end.
+    - title: No controls
+      desc: Two inputs and two outputs.
+  connections:
+    - label: Two conditions
+      lines:
+        - vArrayLogicThreshold.Output -> vArrayLogicOR.MaskA
+        - vArrayLogicBetween.Output -> vArrayLogicOR.MaskB
+        - vArrayLogicOR.Output -> vArrayLogicDeleteByMask.Mask
+    - label: Count either
+      lines:
+        - vArrayLogicCompare.Output -> vArrayLogicOR.MaskA
+        - vArrayLogicOR.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicAND
+      desc: True where both masks are set.
+    - name: vArrayLogicXOR
+      desc: True where exactly one mask is set.
+    - name: vArrayLogicNOT
+      desc: Inverts a mask.
+  params:
+    MaskA: First mask. A value above 0 counts as set.
+    MaskB: Second mask. A value above 0 counts as set.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

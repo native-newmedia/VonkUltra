@@ -5,17 +5,53 @@ tools:
   JSON: vJSONLogicSelect
 legacy_names: []
 curated:
-  tagline: Pick points from A or B with a mask.
-  overview: >-
-    For every index, takes the point from Array A where the mask is above 0 and from Array B
-    otherwise. Values are returned as X, Y, Z points.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Takes each point from A where the mask is above 0, otherwise from B.
+  overview: Chooses between Input A and Input B at every index using Mask. The output is a list of points.
+  description:
+    - >-
+      LogicSelect builds a point list. At each index it takes the point from Input A when the Mask
+      value is above 0 and from Input B otherwise. The output is as long as the longest of the three
+      inputs.
+    - >-
+      Every entry is returned as a three-value point. A plain number becomes (n, 0, 0) and a missing
+      entry becomes (0, 0, 0), so plain number inputs come out as points.
+    - >-
+      There are no controls. Use it to switch between two layouts per element, for example a grid
+      and a circle driven by a mask. The ScriptVal and JSON versions give the same values; only the
+      socket data type differs.
+  features:
+    - title: Per-element choice
+      desc: Mask picks A or B at each index.
+    - title: Point output
+      desc: Entries are always returned as X, Y, Z.
+    - title: Longest input wins
+      desc: Length is the longest of mask, A and B.
+    - title: Missing as zero
+      desc: Missing entries become (0, 0, 0).
+  connections:
+    - label: Blend grid and line by mask
+      lines:
+        - vArrayLogicGroupByExpr.Output -> vArrayLogicSelect.Mask
+        - vArrayPointsOnGrid.Output -> vArrayLogicSelect.ArrayA
+        - vArrayLine.Output -> vArrayLogicSelect.ArrayB
+        - vArrayLogicSelect.Output -> vArrayShapeRender.ArrayPoint
+    - label: Threshold choice
+      lines:
+        - vArrayLogicThreshold.Output -> vArrayLogicSelect.Mask
+  difficulty: Intermediate
+  related:
+    - name: vArrayLogicPartition
+      desc: Splits instead of merging.
+    - name: vArrayLogicFallback
+      desc: Chooses between two whole arrays.
+    - name: vArrayLogicThreshold
+      desc: Builds a mask from values.
+  params:
+    Mask: Mask array. A value above 0 selects Input A.
+    ArrayA: Points used where the mask is above 0.
+    ArrayB: Points used elsewhere.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayLogicAND
-description: "Element-wise logical AND of two 0/1 mask arrays."
+description: "Combines two 0/1 masks, giving 1 only where both are above 0."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayLogicAND
 
-Element-wise logical AND of two 0/1 mask arrays.
+Combines two 0/1 masks, giving 1 only where both are above 0.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,23 +23,59 @@ Element-wise logical AND of two 0/1 mask arrays.
   <img src="/VonkUltra/img/reference/mograph/array/vArrayLogicAND.png" alt="vArrayLogicAND node" />
 </div>
 
+Takes Mask A and Mask B and returns a mask as long as the longer input. A value counts as set when it is above 0.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Mask A | DATATYPE | `—` | First mask, one 0 or 1 value per element. |
-| Mask B | DATATYPE | `—` | Second mask, one 0 or 1 value per element. |
+| Mask A | DATATYPE | `—` | First 0/1 mask. A value above 0 counts as set. |
+| Mask B | DATATYPE | `—` | Second 0/1 mask. A value above 0 counts as set. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicAND compares Mask A and Mask B element by element. The output is 1 where both values are above 0 and 0 everywhere else, so negative values count as not set. A point entry is read by its first value.
+
+The output is as long as the longer input. Missing values in the shorter mask count as 0, so an AND with a shorter mask clears the tail.
+
+There are no controls. Use the result as the Mask input of LogicDeleteByMask or the other mask tools.
+
+The output is written as a standard array object, so it can go straight into any node that reads a mask. The ScriptVal and JSON versions give the same values.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="two-comparisons-combined" label="Two comparisons combined" default>
+
+```
+vArrayLogicCompare.Output -> vArrayLogicAND.MaskA
+vArrayLogicBetween.Output -> vArrayLogicAND.MaskB
+vArrayLogicAND.Output -> vArrayLogicDeleteByMask.Mask
+```
+
+</TabItem>
+<TabItem value="two-bands-of-a-mask" label="Two bands of a mask">
+
+```
+vArrayLogicCompare.Output -> vArrayLogicAND.MaskA
+vArrayLogicCompare.Output -> vArrayLogicAND.MaskB
+vArrayLogicAND.Output -> vArrayLogicCount.Input
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayLogicCount">vArrayLogicCount</a>
-  <a className="node-chip" href="./vArrayLogicAll">vArrayLogicAll</a>
-  <a className="node-chip" href="./vArrayLogicAny">vArrayLogicAny</a>
-  <a className="node-chip" href="./vArrayLogicBetween">vArrayLogicBetween</a>
+  <a className="node-chip" href="./vArrayLogicOR">vArrayLogicOR</a>
+  <a className="node-chip" href="./vArrayLogicNOT">vArrayLogicNOT</a>
+  <a className="node-chip" href="./vArrayLogicDeleteByMask">vArrayLogicDeleteByMask</a>
 </div>
 
 {/*
-Generated page — node: vArrayLogicAND (Array/Logic).
-Source: fuse vArrayLogicAND.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

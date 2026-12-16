@@ -5,30 +5,62 @@ tools:
   JSON: vJSONLogicBetween
 legacy_names: []
 curated:
-  tagline: Keep values inside a range.
+  tagline: Keeps the elements whose value is above Min and below Max.
   overview: >-
-    Keeps the elements whose value is above Min and below Max, and shows the minimum and maximum of
-    the input in a label on the node.
-  description: []
-  features: []
+    Filters an array by value. An element is kept only when it is greater than Min and less than
+    Max.
+  description:
+    - >-
+      LogicBetween returns a shorter array that holds only the elements whose value lies strictly
+      between Min and Max. Both limits are exclusive, so a value equal to Min or Max is removed.
+      Defaults are 0 and 1. A point entry is tested by its first value and kept whole.
+    - >-
+      The node does not return a mask. It returns the kept entries in their original order. The info
+      line shows the lowest and highest value found in the input.
+    - Min and Max are hidden until Show Input is on, which makes them connectable.
+    - >-
+      Because entries are removed, the output can be shorter than the input and indexes shift. Use
+      LogicCompare with LogicDeleteByMask when the mask itself is needed.
+  features:
+    - title: Strict limits
+      desc: Values equal to Min or Max are removed.
+    - title: Keeps entries whole
+      desc: Points are tested by the first value and kept unchanged.
+    - title: Range readout
+      desc: The info line shows the lowest and highest input value.
+    - title: Order kept
+      desc: Kept entries stay in input order.
   connections:
-    - label: Example 1
+    - label: Keep values in a window
       lines:
-        - vArrayUnPacker.OutputArray -> vArrayLogicBetween.ArrayA
-        - vArrayLogicBetween.Output -> vArraySortByDistance.Array
-        - ArraySortByDistance.Output -> vArrayPacker.ArrayA
-        - vArrayPacker.Output -> vArrayViewer.Text
-  difficulty: null
-  related: []
+        - vArrayPointsOnGrid.Output -> vArrayLogicBetween.ArrayA
+        - vArrayLogicBetween.Output -> vArrayCameraProjection.Input
+    - label: Filter before projection
+      lines:
+        - vArrayLine.Output -> vArrayLogicBetween.ArrayA
+        - vArrayLogicBetween.Output -> vArrayShapeRender.ArrayPoint
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicClamp
+      desc: Limits values to a range instead of removing them.
+    - name: vArrayLogicThreshold
+      desc: Compares values against one limit.
+    - name: vArrayLogicDeleteByMask
+      desc: Filters with a separate mask.
   params:
-    min: Lower limit, exclusive.
-    max: Upper limit, exclusive.
-    ShowInput: Shows the Min and Max input sockets on the node.
+    min: Lower limit. Values must be above it. Default 0.
+    max: Upper limit. Values must be below it. Default 1.
+    ShowInput: Shows or hides the Min and Max connection points. Default off.
+    ArrayA: Array to filter.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Registered description is a generic "Logic Between Operations"; the info label describes mask
+    filtering. The code filters by value range.
 legacy_text: >-
   Logic Between Operations on an Array. If value of array is between min and max then the value is 1
   else 0

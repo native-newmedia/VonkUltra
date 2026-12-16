@@ -5,15 +5,51 @@ tools:
   JSON: vJSONLogicFallback
 legacy_names: []
 curated:
-  tagline: Use a second array when the first is empty.
-  overview: Outputs Primary, or Fallback when Primary has no elements.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
-  params: {}
+  tagline: Passes Primary through, or Fallback when Primary is empty.
+  overview: Outputs the Primary array when it has at least one element, otherwise the Fallback array.
+  description:
+    - >-
+      LogicFallback checks whether the Primary array has any elements. If it does, Primary is the
+      output. If it is empty or not connected, the output is the Fallback array.
+    - >-
+      Only the length is tested. A Primary that holds zeros or a single 0 still counts as present.
+      Both inputs are required sockets.
+    - >-
+      Use it to keep a graph producing points when an upstream filter such as LogicBetween or
+      LogicDeleteByMask removes everything. The ScriptVal and JSON versions give the same values;
+      only the socket data type differs.
+  features:
+    - title: Empty test only
+      desc: Primary is used whenever it has one or more entries.
+    - title: Two required inputs
+      desc: Primary and Fallback.
+    - title: No controls
+      desc: The choice is made by the data alone.
+    - title: Keeps graphs alive
+      desc: Gives a default set when a filter returns nothing.
+  connections:
+    - label: Fallback grid when the filter is empty
+      lines:
+        - vArrayLogicBetween.Output -> vArrayLogicFallback.Primary
+        - vArrayPointsOnGrid.Output -> vArrayLogicFallback.Fallback
+        - vArrayLogicFallback.Output -> vArrayShapeRender.ArrayPoint
+    - label: Default list
+      lines:
+        - vArrayList.Output -> vArrayLogicFallback.Fallback
+        - vArrayLogicFallback.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicSelect
+      desc: Chooses per element between two arrays with a mask.
+    - name: vArrayLogicBetween
+      desc: A filter that can return an empty array.
+    - name: vArrayLogicDeleteByMask
+      desc: A filter that can return an empty array.
+  params:
+    Primary: Array used when it has at least one element.
+    Fallback: Array used when Primary is empty.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

@@ -5,16 +5,51 @@ tools:
   JSON: vJSONLogicThreshold
 legacy_names: []
 curated:
-  tagline: Turn values into a mask with a threshold.
-  overview: Outputs 1 where the value is above Threshold, else 0.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Outputs 1 where a value is above Threshold, otherwise 0.
+  overview: Compares each input value with Threshold and returns a 0/1 mask of the same length.
+  description:
+    - >-
+      LogicThreshold tests every element against the Threshold value, default 0. A value greater
+      than Threshold gives 1; a value equal to or below it gives 0. A point entry is tested by its
+      first value.
+    - >-
+      The output has the same length as the input. Threshold is a slider from 0 to 1 but accepts any
+      number.
+    - >-
+      The test is strictly greater than. For other operators use LogicCompare, and to filter by a
+      range use LogicBetween. The ScriptVal and JSON versions give the same values; only the socket
+      data type differs.
+  features:
+    - title: Strict greater than
+      desc: A value equal to Threshold gives 0.
+    - title: Same length
+      desc: One output value per input value.
+    - title: Default 0
+      desc: Threshold starts at 0.
+    - title: One input
+      desc: Mask output for any number list.
+  connections:
+    - label: Keep values above a level
+      lines:
+        - vArrayLogicThreshold.Output -> vArrayLogicDeleteByMask.Mask
+        - vArrayList.Output -> vArrayLogicDeleteByMask.Input
+    - label: Count values above a level
+      lines:
+        - vArrayList.Output -> vArrayLogicThreshold.Input
+        - vArrayLogicThreshold.Output -> vArrayLogicCount.Input
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicCompare
+      desc: Six operators against a second array.
+    - name: vArrayLogicBetween
+      desc: Keeps values inside a range.
+    - name: vArrayLogicNOT
+      desc: Inverts the mask.
   params:
-    Threshold: Values above this become 1.
+    Threshold: Values above this give 1. Slider 0 to 1, default 0.
+    Input: Array of numbers or points.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

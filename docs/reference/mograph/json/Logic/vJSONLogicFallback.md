@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vJSONLogicFallback
-description: "Pass Primary array through, or use Fallback if Primary is empty."
+description: "Passes Primary through, or Fallback when Primary is empty."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,36 +9,70 @@ import TabItem from '@theme/TabItem';
 
 # vJSONLogicFallback
 
-Pass Primary array through, or use Fallback if Primary is empty.
+Passes Primary through, or Fallback when Primary is empty.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONLogicFallback.png" alt="vJSONLogicFallback node" />
 </div>
 
+Outputs the Primary array when it has at least one element, otherwise the Fallback array.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Primary | DATATYPE | `—` | — |
-| Fallback | DATATYPE | `—` | — |
+| Primary | DATATYPE | `—` | Array used when it has at least one element. |
+| Fallback | DATATYPE | `—` | Array used when Primary is empty. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicFallback checks whether the Primary array has any elements. If it does, Primary is the output. If it is empty or not connected, the output is the Fallback array.
+
+Only the length is tested. A Primary that holds zeros or a single 0 still counts as present. Both inputs are required sockets.
+
+Use it to keep a graph producing points when an upstream filter such as LogicBetween or LogicDeleteByMask removes everything. The ScriptVal and JSON versions give the same values; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="fallback-grid-when-the-filter-is-empty" label="Fallback grid when the filter is empty" default>
+
+```
+vJSONLogicBetween.Output -> vJSONLogicFallback.Primary
+vJSONPointsOnGrid.Output -> vJSONLogicFallback.Fallback
+vJSONLogicFallback.Output -> vJSONShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="default-list" label="Default list">
+
+```
+vJSONList.Output -> vJSONLogicFallback.Fallback
+vJSONLogicFallback.Output -> vJSONLogicCount.Input
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONLogicCount">vJSONLogicCount</a>
-  <a className="node-chip" href="./vJSONLogicAND">vJSONLogicAND</a>
-  <a className="node-chip" href="./vJSONLogicAll">vJSONLogicAll</a>
-  <a className="node-chip" href="./vJSONLogicAny">vJSONLogicAny</a>
+  <a className="node-chip" href="./vJSONLogicSelect">vJSONLogicSelect</a>
+  <a className="node-chip" href="./vJSONLogicBetween">vJSONLogicBetween</a>
+  <a className="node-chip" href="./vJSONLogicDeleteByMask">vJSONLogicDeleteByMask</a>
 </div>
 
 {/*
-Generated page — node: vJSONLogicFallback (JSON/Logic).
-Source: fuse vJSONLogicFallback.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: vArrayLogicPartition
-description: "Split array into Pass (mask=1) and Fail (mask=0) outputs."
+description: "Splits an array into the elements where a mask is set and the rest."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayLogicPartition
 
-Split array into Pass (mask=1) and Fail (mask=0) outputs.
+Splits an array into the elements where a mask is set and the rest.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,23 +23,57 @@ Split array into Pass (mask=1) and Fail (mask=0) outputs.
   <img src="/VonkUltra/img/reference/mograph/array/vArrayLogicPartition.png" alt="vArrayLogicPartition node" />
 </div>
 
+Sends each Input element to Pass when the Mask at the same index is above 0, otherwise to Fail.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | DATATYPE | `—` | Data to process. |
-| Mask | DATATYPE | `—` | Mask with one 0 or 1 value per element. |
+| Input | DATATYPE | `—` | Array to split. |
+| Mask | DATATYPE | `—` | Mask array. A value above 0 sends the element to Pass. |
+
+<details>
+<summary>Read the full description</summary>
+
+LogicPartition reads Input and Mask by index. Elements with a mask value above 0 go to Pass; all others go to Fail. Both outputs keep the original order and the entries stay whole.
+
+A missing mask value counts as 0, so elements past the end of the mask go to Fail. A point mask entry is read by its first value.
+
+The two outputs together always hold every input element once. Use Pass and Fail to apply different treatments to two groups, then rejoin them with a merge node. The ScriptVal and JSON versions give the same values; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="treat-two-groups-differently" label="Treat two groups differently" default>
+
+```
+vArrayLogicGroupByExpr.Output -> vArrayLogicPartition.Mask
+vArrayPointsOnGrid.Output -> vArrayLogicPartition.Input
+vArrayLogicPartition.Pass -> vArrayShapeRender.ArrayPoint
+vArrayLogicPartition.Fail -> vArrayTranslate.ArrayA
+```
+
+</TabItem>
+<TabItem value="render-the-failing-points" label="Render the failing points">
+
+```
+vArrayLogicCompare.Output -> vArrayLogicPartition.Mask
+vArrayLogicPartition.Fail -> vArrayShapeRender.ArrayPoint
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayLogicCount">vArrayLogicCount</a>
-  <a className="node-chip" href="./vArrayLogicAND">vArrayLogicAND</a>
-  <a className="node-chip" href="./vArrayLogicAll">vArrayLogicAll</a>
-  <a className="node-chip" href="./vArrayLogicAny">vArrayLogicAny</a>
+  <a className="node-chip" href="./vArrayLogicDeleteByMask">vArrayLogicDeleteByMask</a>
+  <a className="node-chip" href="./vArrayLogicSelect">vArrayLogicSelect</a>
+  <a className="node-chip" href="./vArrayLogicGroupByExpr">vArrayLogicGroupByExpr</a>
 </div>
 
 {/*
-Generated page — node: vArrayLogicPartition (Array/Logic).
-Source: fuse vArrayLogicPartition.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}
