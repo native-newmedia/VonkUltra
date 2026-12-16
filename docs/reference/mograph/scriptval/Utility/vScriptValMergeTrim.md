@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vScriptValMergeTrim
-description: "Concatenate two or more vArrays into a single output — the essential combiner for multi-source point cloud compositions."
+description: "Joins arrays, then trims, thins and optionally reverses the result."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValMergeTrim
 
-Concatenate two or more vArrays into a single output — the essential combiner for multi-source point cloud compositions.
+Joins arrays, then trims, thins and optionally reverses the result.
 
 <div className="node-badge-row">
   <span className="node-badge node-badge--beginner">Beginner</span>
@@ -23,24 +23,24 @@ Concatenate two or more vArrays into a single output — the essential combiner 
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValMergeTrim.png" alt="vScriptValMergeTrim node" />
 </div>
 
-vScriptValMerge joins multiple vArrays end-to-end into one combined array. Use it to assemble point clouds from different generators — grid, circle, sphere, OBJ — into a single array for a unified render pass.
+Concatenates the connected inputs and applies Trim Start, Trim End, Every Nth and Reverse in that order.
 
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Which | Integer | `—` | Sets the number of active array inputs to merge. Start at 1 and increase as you add more source arrays. |
-| Input 1 | DATATYPE | `—` | First vArray input. Additional inputs (Array2, Array3 etc.) appear as Which increases. |
-| Trim Start | Integer | `0` | Entries removed from the start. |
-| Trim End | Integer | `0` | Entries removed from the end. |
-| Every Nth | Integer | `1` | Keeps one entry out of every N. |
+| Which | Integer | `—` | Number of inputs in use. Minimum 1, grows as inputs are connected. |
+| Input 1 | DATATYPE | `—` | First array. More inputs appear as the last one is connected. |
+| Trim Start | Integer | `0` | Entries removed from the start. Default 0. |
+| Trim End | Integer | `0` | Entries removed from the end. Default 0. |
+| Every Nth | Integer | `1` | Keeps one entry out of every N. Minimum 1, default 1. |
 
 <details>
 <summary>+2 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Reverse | Integer | `0.0` | Reverses the order of the result. |
+| Reverse | Integer | `0.0` | Reverses the order of the result. Default off. |
 | Input N | DATATYPE | `—` | Array input N. A new input appears when the last one is connected. Up to 64 inputs. |
 
 </details>
@@ -48,34 +48,29 @@ vScriptValMerge joins multiple vArrays end-to-end into one combined array. Use i
 <details>
 <summary>Read the full description</summary>
 
-vScriptValMerge is the array concatenation node. It takes two or more vArray inputs and appends them sequentially into a single output array. This is the standard method for combining point clouds from different generators — such as a vScriptValPointsOnGrid and a vScriptValPointsOnSphere — into one unified dataset that flows into a single vScriptValShapeRender node.
+MergeTrim joins its inputs in socket order into one array. A new input appears when the last one is connected, up to 64. The joined array is then processed in four steps.
 
-The Which parameter controls how many inputs are active, and Array Structure Mode determines whether arrays are merged by interleaving values or simple concatenation. Use simple concatenation (mode 0) when combining point clouds from separate generators. Interleaved mode is useful when merging parallel per-element data streams that should stay in sync.
+Trim Start removes that many entries from the start and Trim End removes that many from the end (both default 0, slider to 32). Every Nth keeps the first entry and every Nth after it (default 1 keeps all). Reverse flips the order of what is left.
 
-A typical compositional workflow stacks multiple generators, each offset with vScriptValTranslate, then merges them all into a single array before the projection and render steps. This keeps the node graph clean and ensures vScriptValShapeRender only needs a single connection, making parameter changes easier to manage at scale.
+Nested arrays in the inputs are flattened before trimming. Use AppendGroup when no trimming is wanted. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="merge-grid-and-circle-into-one-render" label="Merge grid and circle into one render" default>
+<TabItem value="join-and-drop-the-first-point" label="Join and drop the first point" default>
 
 ```
-vScriptValPointsOnGrid.Output -> vScriptValTranslate.ArrayA
-vScriptValTranslate.Output -> vScriptValMerge.Array1
-vScriptValPointsOnCircle.Output -> vScriptValMerge.Array2
-vScriptValMerge.Output -> vScriptValCameraProjection.ArrayA
-vScriptValCameraProjection.Output -> vScriptValShapeRender.ArrayPoint
+vScriptValPointsOnGrid.Output -> vScriptValMergeTrim.Array1
+vScriptValMergeTrim.Output -> vScriptValCameraProjection.ArrayA
 ```
 
 </TabItem>
-<TabItem value="combine-obj-and-sphere" label="Combine OBJ and sphere">
+<TabItem value="thin-a-list" label="Thin a list">
 
 ```
-vScriptValFromOBJ.Points -> vScriptValMerge.Array1
-vScriptValPointsOnSphere.Output -> vScriptValMerge.Array2
-vScriptValMerge.Output -> vScriptValCameraProjection.ArrayA
+vScriptValMergeTrim.Output -> vScriptValShapeRender.ArrayPoint
 ```
 
 </TabItem>
@@ -84,11 +79,11 @@ vScriptValMerge.Output -> vScriptValCameraProjection.ArrayA
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Modify/vScriptValTranslate">vScriptValTranslate</a>
+  <a className="node-chip" href="./vScriptValAppendGroup">vScriptValAppendGroup</a>
   <a className="node-chip" href="./vScriptValSlicer">vScriptValSlicer</a>
-  <a className="node-chip" href="./vScriptValAppend">vScriptValAppend</a>
+  <a className="node-chip" href="./vScriptValReducePoints">vScriptValReducePoints</a>
 </div>
 
 {/*
-Rendered from content-pipeline record (imported).
+Rendered from content-pipeline record (ai).
 */}

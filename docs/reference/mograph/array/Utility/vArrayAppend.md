@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayAppend
-description: "Append Array to an array"
+description: "Repeats an array a set number of times and joins the copies."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayAppend
 
-Append Array to an array
+Repeats an array a set number of times and joins the copies.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,27 +23,43 @@ Append Array to an array
   <img src="/VonkUltra/img/reference/mograph/array/vArrayAppend.png" alt="vArrayAppend node" />
 </div>
 
+Outputs the input array Number times in a row. Number is 1 by default, so the output equals the input until it is raised.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Integer | `1` | How many times the input array is repeated. |
-| Show Input | Integer | `0.0` | Shows the Number input socket on the node. |
-| Input | DATATYPE | `—` | Data to process. |
+| Number | Integer | `1` | Number of copies. Minimum 1, default 1, slider to 100. |
+| Show Input | Integer | `0.0` | Shows or hides the connection point of Number. Default off. |
+| Input | DATATYPE | `—` | Array to repeat. |
+
+<details>
+<summary>Read the full description</summary>
+
+Append takes the input array and writes its elements to the output Number times, one copy after the other. Number has a minimum of 1, a default of 1 and a slider up to 100.
+
+The output is Number times as long as the input. Entries are copied as they are, so points stay points. An empty input stays empty.
+
+Use it to repeat a pattern before a node that works on the whole list, for example repeating a short list of colors or offsets over many points. Show Input makes Number connectable. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="repeat-a-short-list" label="Repeat a short list" default>
 
 ```
-vArrayPointsOnCircle.Output -> vArrayAppend.In_Array
-    vArrayAppend.Output -> vArrayUnPacker.ArrayB
-    vArrayUnPacker.OutputArray -> vArraySin.ArrayA 
-    vArraySin.Output -> vArrayPacker.ArrayA
-    vArrayPacker.Output -> vArrayCameraProjection.ArrayA
-    vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-    Background.Output -> vArrayShapeRender.Input
+vArrayList.Output -> vArrayAppend.Input
+vArrayAppend.Output -> vArrayLogicCount.Input
+```
+
+</TabItem>
+<TabItem value="tile-a-pattern" label="Tile a pattern">
+
+```
+vArrayPointsOnCircle.Output -> vArrayAppend.Input
+vArrayAppend.Output -> vArrayCameraProjection.ArrayA
 ```
 
 </TabItem>
@@ -51,15 +68,11 @@ vArrayPointsOnCircle.Output -> vArrayAppend.In_Array
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vArrayPointsOnCircle">vArrayPointsOnCircle</a>
-  <a className="node-chip" href="../Modify/vArrayUnPacker">vArrayUnPacker</a>
-  <a className="node-chip" href="../Modify/vArraySin">vArraySin</a>
-  <a className="node-chip" href="../Modify/vArrayPacker">vArrayPacker</a>
-  <a className="node-chip" href="../Modify/vArrayCameraProjection">vArrayCameraProjection</a>
-  <a className="node-chip" href="../ShapeRender/vArrayShapeRender">vArrayShapeRender</a>
+  <a className="node-chip" href="./vArrayAppendGroup">vArrayAppendGroup</a>
+  <a className="node-chip" href="./vArrayMergeTrim">vArrayMergeTrim</a>
+  <a className="node-chip" href="./vArraySlicer">vArraySlicer</a>
 </div>
 
 {/*
-Generated page — node: vArrayAppend (Array/Utility).
-Source: fuse vArrayAppend.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

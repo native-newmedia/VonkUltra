@@ -5,19 +5,53 @@ tools:
   JSON: vJSONDataComposite
 legacy_names: []
 curated:
-  tagline: Pass an image through while forcing data branches to cook.
-  overview: >-
-    Passes the image through unchanged. While Force Data Cook is on, Data A and Data B are read
-    every frame the image is needed, so side-effect nodes upstream of them run on every frame. While
-    it is off, both outputs are empty.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Passes an image through and forces connected data branches to cook every frame.
+  overview: Image goes straight through. Data A and Data B are forwarded only while Force Data Cook is on.
+  description:
+    - >-
+      DataComposite outputs its Image input unchanged. Its purpose is to give data-only branches a
+      path to an image output, so Fusion evaluates them every frame instead of skipping them.
+    - >-
+      With Force Data Cook on (default), Data A and Data B are read and passed to their outputs.
+      With it off, both outputs are empty text and the data branches are not evaluated.
+    - >-
+      The data inputs are cleared when the node is added to the flow and when the comp is saved, so
+      no data is stored in the file. Place it before a Saver or Media Out to make data nodes render
+      in a script or render job. The ScriptVal and JSON versions give the same results; only the
+      socket data type differs.
+  features:
+    - title: Image passthrough
+      desc: The image is not changed.
+    - title: Two data inputs
+      desc: Data A and Data B.
+    - title: Force Data Cook
+      desc: On by default.
+    - title: Nothing stored
+      desc: Data inputs are cleared on save.
+  connections:
+    - label: Force a data branch to cook
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayDataComposite.DataA
+        - vArrayDataComposite.OutDataA -> vArrayCameraProjection.ArrayA
+    - label: Two branches
+      lines:
+        - vArrayPointsOnCircle.Output -> vArrayDataComposite.DataB
+        - vArrayDataComposite.OutDataB -> vArrayLogicCount.Input
+  difficulty: Intermediate
+  related:
+    - name: vArrayInfo
+      desc: Shows array statistics.
+    - name: vArrayShapeRender
+      desc: Renders points to an image.
+    - name: vArrayAppendGroup
+      desc: Joins data branches.
   params:
-    forcecook: Reads Data A and Data B on every frame and forwards them.
+    forcecook: Reads Data A and Data B and passes them on when on. Default on.
+    Input: Image passed through unchanged.
+    DataA: First data branch to keep cooking.
+    DataB: Second data branch to keep cooking.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

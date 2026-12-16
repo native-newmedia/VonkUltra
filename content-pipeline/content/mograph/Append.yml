@@ -5,28 +5,55 @@ tools:
   JSON: vJSONAppend
 legacy_names: []
 curated:
-  tagline: Repeat an array a set number of times.
-  overview: Writes the input array Number times in a row into one output array.
-  description: []
-  features: []
+  tagline: Repeats an array a set number of times and joins the copies.
+  overview: >-
+    Outputs the input array Number times in a row. Number is 1 by default, so the output equals the
+    input until it is raised.
+  description:
+    - >-
+      Append takes the input array and writes its elements to the output Number times, one copy
+      after the other. Number has a minimum of 1, a default of 1 and a slider up to 100.
+    - >-
+      The output is Number times as long as the input. Entries are copied as they are, so points
+      stay points. An empty input stays empty.
+    - >-
+      Use it to repeat a pattern before a node that works on the whole list, for example repeating a
+      short list of colors or offsets over many points. Show Input makes Number connectable. The
+      ScriptVal and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Repeat
+      desc: Writes the input Number times.
+    - title: Number
+      desc: Minimum 1, default 1, slider to 100.
+    - title: Entries unchanged
+      desc: Points and numbers are copied as they are.
+    - title: One input
+      desc: A single array in and a single array out.
   connections:
-    - label: Example 1
+    - label: Repeat a short list
       lines:
-        - vArrayPointsOnCircle.Output -> vArrayAppend.In_Array
-        - vArrayAppend.Output -> vArrayUnPacker.ArrayB
-        - vArrayUnPacker.OutputArray -> vArraySin.ArrayA
-        - vArraySin.Output -> vArrayPacker.ArrayA
-        - vArrayPacker.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+        - vArrayList.Output -> vArrayAppend.Input
+        - vArrayAppend.Output -> vArrayLogicCount.Input
+    - label: Tile a pattern
+      lines:
+        - vArrayPointsOnCircle.Output -> vArrayAppend.Input
+        - vArrayAppend.Output -> vArrayCameraProjection.ArrayA
+  difficulty: Beginner
+  related:
+    - name: vArrayAppendGroup
+      desc: Joins different arrays instead of repeating one.
+    - name: vArrayMergeTrim
+      desc: Joins arrays and trims the result.
+    - name: vArraySlicer
+      desc: Takes a range of an array, optionally wrapping around.
   params:
-    Number: How many times the input array is repeated.
-    ShowInput: Shows the Number input socket on the node.
+    Number: Number of copies. Minimum 1, default 1, slider to 100.
+    ShowInput: Shows or hides the connection point of Number. Default off.
+    in_array: Array to repeat.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
 legacy_text: Append Array to an array

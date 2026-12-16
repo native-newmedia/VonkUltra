@@ -5,22 +5,58 @@ tools:
   JSON: vJSONFontArray
 legacy_names: []
 curated:
-  tagline: Build a table of fonts with style, size and probability.
+  tagline: Lists up to six fonts with style, size and probability.
   overview: >-
-    Collects up to 6 fonts. Each enabled font is written to a ScriptVal table with its style, size
-    and probability, which downstream tools use to pick fonts.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Outputs a table of the enabled fonts. Each entry holds its index, font, style, size, probability
+    and enabled flag.
+  description:
+    - >-
+      FontArray has six font slots. Each slot has Enable Font, Font, Style and Probability controls.
+      Only Enable Font 1 is on by default. The output table lists the enabled fonts in slot order.
+    - >-
+      Font Size (default 0.1) is shared by all fonts. The table also holds TotalFonts (6),
+      EnabledFontCount and FontSize. If Fusion has not scanned its fonts yet, the node scans the
+      font folders first.
+    - >-
+      Probability is stored in each entry, default 0. This node does not choose fonts by it. A later
+      node that reads the table decides how to use the value. The ScriptVal and JSON versions give
+      the same results; only the socket data type differs.
+  features:
+    - title: Six slots
+      desc: Font, style and probability per slot.
+    - title: Enabled only
+      desc: Disabled fonts are left out of the table.
+    - title: Shared size
+      desc: One Font Size for all fonts.
+    - title: ScriptVal output
+      desc: The table is a Fusion ScriptVal object.
+  connections:
+    - label: Font list into text tools
+      lines:
+        - vArrayFontArray.Output -> vArrayShapeText.ScriptValFont
+    - label: Check the table
+      lines:
+        - vArrayFontArray.Output -> vArrayInfo.ArrayA
+  difficulty: Intermediate
+  related:
+    - name: vArrayShapeText
+      desc: Builds text shapes from font data.
+    - name: vArrayRenderTextPath
+      desc: Renders text along a path.
+    - name: vArrayRenderWordPacker
+      desc: Packs words into a shape.
   params:
     EnableFontN: Includes font N in the output when on. On for font 1, off for the others. Up to 6 fonts.
     FontN: Font name for font N.
     StyleN: Font style file for font N.
     ProbabilityN: Probability weight stored with font N in the output. Slider 0 to 1, default 0.
+    FontSize: Size stored in every entry. Slider 0.01 to 1, default 0.1.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Output is a ScriptVal object in all three families. The socket names and consumers in the
+    connection examples need a check in Fusion.
 legacy_text: Return multiple font measurements as a Fusion ScriptVal object

@@ -5,29 +5,70 @@ tools:
   JSON: vJSONMergeOBJ
 legacy_names: []
 curated:
-  tagline: Merge two OBJ geometries into one.
+  tagline: Merges two OBJ meshes, with edges, UVs and an optional matrix for each.
   overview: >-
-    Joins two sets of points and edges. Edge indices of the second set are shifted by the point
-    count of the first so they still point at their own vertices.
-  description: []
-  features: []
+    Joins the points, edges, UVs and UV edges of mesh 1 and mesh 2. Edge indices of mesh 2 are
+    shifted by the point count of mesh 1.
+  description:
+    - >-
+      MergeOBJ concatenates the points of Points 1 and Points 2. Each set can first be transformed
+      by its own Matrix input. Without a matrix connected, the identity is used.
+    - >-
+      Edges 2 indices are increased by the number of points in mesh 1, so the second mesh keeps its
+      own vertices. Edges 1 are copied as they are. UVs and UV Edges are merged the same way, using
+      the UV count of mesh 1 as the shift.
+    - >-
+      The node has four outputs: OutputPoints, OutputEdges, OutputUVs and OutputUVEdges. The
+      matrices apply to the points only. The ScriptVal and JSON versions give the same results; only
+      the socket data type differs.
+  features:
+    - title: Two meshes in one
+      desc: Points, edges, UVs and UV edges are joined.
+    - title: Index shift
+      desc: Edges and UV edges of mesh 2 follow their points.
+    - title: Matrix per mesh
+      desc: Moves or rotates each mesh before merging.
+    - title: Four outputs
+      desc: Points, edges, UVs and UV edges.
   connections:
-    - label: Example 1
+    - label: Merge two OBJ files
       lines:
-        - vArrayFromOBJ1.Points -> vArrayMergeOBJ.Points1
-        - vArrayFromOBJ1.Edges -> vArrayMergeOBJ.Edges1
-        - vArrayFromOBJ2.Points -> vArrayMergeOBJ.Points2
-        - vArrayFromOBJ2.Edges -> vArrayMergeOBJ.Edges2
-        - vArrayMergeOBJ.OutputPoints -> vArrayToOBJ.ArrayPoints
-        - vArrayMergeOBJ.OutputEdges -> vArrayToOBJ.ArrayEdges
-        - vArrayToOBJ.Output -> vTextViewer.Input
-        - vArrayToOBJ.Output -> vTextToFile.Input
-  difficulty: null
-  related: []
-  params: {}
+        - vArrayFromOBJ.Points -> vArrayMergeOBJ.Points1
+        - vArrayFromOBJ.Edges -> vArrayMergeOBJ.Edges1
+        - vArrayMergeOBJ.OutputPoints -> vArrayCameraProjection.ArrayA
+    - label: Place the second mesh
+      lines:
+        - vArrayMergeOBJ.OutputPoints -> vArrayReducePoints.ArrayA
+  difficulty: Intermediate
+  related:
+    - name: vArrayFromOBJ
+      desc: Loads an OBJ file.
+    - name: vArrayAccumulatorOBJ
+      desc: Joins an OBJ over frames.
+    - name: vArrayRenderMesh
+      desc: Renders a mesh.
+  params:
+    Points1: Points of mesh 1.
+    Edges1: Edges of mesh 1.
+    UV1: UVs of mesh 1.
+    UVEdges1: UV edges of mesh 1.
+    Matrix 1: Matrix applied to the points of mesh 1. Identity when not connected.
+    Points2: Points of mesh 2.
+    Edges2: Edges of mesh 2. Indices are shifted by the point count of mesh 1.
+    UV2: UVs of mesh 2.
+    UVEdges2: UV edges of mesh 2.
+    Matrix 2: Matrix applied to the points of mesh 2. Identity when not connected.
+    ScriptValUV1: UVs of mesh 1.
+    ScriptValUVEdges1: UV edges of mesh 1.
+    ScriptValUV2: UVs of mesh 2.
+    ScriptValUVEdges2: UV edges of mesh 2.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Mesh 1 edges are not shifted and mesh 2 edges use the mesh 1 point count after its matrix.
+    Connection examples need a check in Fusion.
 legacy_text: Merge Wavefront OBJ geometry with edge and point Arrays

@@ -5,20 +5,56 @@ tools:
   JSON: vJSONSubDividePath
 legacy_names: []
 curated:
-  tagline: Add points along a path.
+  tagline: Smooths a path by adding points between the originals.
   overview: >-
-    Subdivides each segment of a point path. The Interpolation control selects how the new points
-    are placed.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Subdivides a point path with None, Catmull-Rom (default), Arc Length, Cardinal Spline or
+    Cardinal Interp.
+  description:
+    - >-
+      SubDividePath takes a list of points that form a path and returns a smoother path with more
+      points. Interpolation chooses the method. Subdivisions (default 1, slider to 80) sets how
+      finely the path is divided.
+    - >-
+      Tension (default 0, slider -10 to 10) is used only by Cardinal Spline and Cardinal Interp.
+      None leaves the points as they are and returns them as X, Y, Z points.
+    - >-
+      A path of fewer than 2 points is returned as it is, converted to X, Y, Z points. Y and Z are
+      filled with 0 when the input has only X. The ScriptVal and JSON versions give the same
+      results; only the socket data type differs.
+  features:
+    - title: Five modes
+      desc: None, Catmull-Rom, Arc Length, Cardinal Spline and Cardinal Interp.
+    - title: Subdivisions
+      desc: Default 1, slider to 80.
+    - title: Tension
+      desc: Used by the two Cardinal modes.
+    - title: Short paths
+      desc: Fewer than 2 points are returned unchanged.
+  connections:
+    - label: Smooth a polyline
+      lines:
+        - vArrayFromPolyline.Output -> vArraySubDividePath.ArrayA
+        - vArraySubDividePath.Output -> vArrayShapeRender.ArrayPoint
+    - label: Smooth a spline path
+      lines:
+        - vArrayFromSpline.Output -> vArraySubDividePath.ArrayA
+        - vArraySubDividePath.Output -> vArrayCameraProjection.ArrayA
+  difficulty: Intermediate
+  related:
+    - name: vArrayFromPolyline
+      desc: Samples a Fusion polyline.
+    - name: vArrayFromSpline
+      desc: Builds points from a spline.
+    - name: vArrayReducePoints
+      desc: Thins points.
   params:
-    Subdivisions: New points per segment.
-    Interpolation: None, Catmull-Rom, Step, B-Spline, or Cardinal.
-    Tension: Spline tension. Shown for B-Spline and Cardinal.
+    Subdivisions: Division level. Default 1, slider to 80.
+    Interpolation: None, Catmull-Rom (default), Arc Length, Cardinal Spline or Cardinal Interp.
+    Tension: Used by the Cardinal modes. Slider -10 to 10, default 0.
+    ArrayA: Points of the path.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: The registered description says "2D path smoothing". The code works on points with X, Y and Z.

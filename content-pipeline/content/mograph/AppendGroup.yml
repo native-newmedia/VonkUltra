@@ -5,20 +5,50 @@ tools:
   JSON: vJSONAppendGroup
 legacy_names: []
 curated:
-  tagline: Append several arrays into one array.
-  overview: >-
-    Joins the arrays of all connected inputs in order into one output array. A new input appears
-    each time the last one is connected, up to 64.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Joins several arrays one after another.
+  overview: Concatenates the connected inputs in order. A new input appears when the last one is connected.
+  description:
+  - AppendGroup writes the elements of Input 1, then Input 2, and so on, into one output array. Inputs
+    that are not connected are skipped.
+  - The node starts with one input. Connecting the last visible input adds another, up to 64. Which holds
+    the number of inputs and cannot go below 1.
+  - Entries are copied as they are, so points stay points. Use MergeTrim instead when the joined array
+    should also be trimmed, thinned or reversed. The ScriptVal and JSON versions give the same results;
+    only the socket data type differs.
+  features:
+  - title: Dynamic inputs
+    desc: A new input appears when the last one is connected.
+  - title: Up to 64 inputs
+    desc: The count is held in Which.
+  - title: Order kept
+    desc: Inputs are joined in socket order.
+  - title: Skips empty sockets
+    desc: Unconnected inputs add nothing.
+  connections:
+  - label: Join a grid and a circle
+    lines:
+    - vArrayPointsOnGrid.Output -> vArrayAppendGroup.Array1
+    - vArrayPointsOnCircle.Output -> vArrayAppendGroup.Array1
+    - vArrayAppendGroup.Output -> vArrayCameraProjection.ArrayA
+  - label: Join before rendering
+    lines:
+    - vArrayAppendGroup.Output -> vArrayShapeRender.ArrayPoint
+  difficulty: Beginner
+  related:
+  - name: vArrayMergeTrim
+    desc: Joins arrays and trims the result.
+  - name: vArrayAppend
+    desc: Repeats one array.
+  - name: vArrayMergeOBJ
+    desc: Joins two OBJ meshes with their edges.
   params:
-    ShowInput: Shows the array input socket on the node.
+    ShowInput: Shows or hides the input connection points. Default on.
     ArrayN: Array input N. A new input appears when the last one is connected. Up to 64 inputs.
+    Which: Number of inputs in use. Minimum 1, grows as inputs are connected.
+    Array1: First array. More inputs appear as the last one is connected.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
 legacy_text: Append Array Groups to an array

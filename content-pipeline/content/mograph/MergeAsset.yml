@@ -5,21 +5,59 @@ tools:
   JSON: vJSONMergeAsset
 legacy_names: []
 curated:
-  tagline: Join asset tables from several inputs into one list.
+  tagline: Joins asset lists from several inputs and shows their geometry statistics.
   overview: >-
-    Collects the assets of all connected inputs into one output list. The Info list shows vertex and
-    face counts per asset.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Collects the connected asset inputs into one list. An Info list on the node shows statistics of
+    the geometry.
+  description:
+    - >-
+      MergeAsset reads each connected input as an asset (for example from RenderAsset) and puts them
+      into one list in socket order. Inputs that cannot be read are skipped.
+    - >-
+      The node starts with one input. Connecting the last visible input adds another, up to 64.
+      Which holds the number of inputs.
+    - >-
+      The Info list shows the geometry statistics of the assets it collected. Display Lines (default
+      20, range 1 to 100) sets how many rows are visible. Use it to combine assets before a render
+      node. The ScriptVal and JSON versions give the same results; only the socket data type
+      differs.
+  features:
+    - title: Dynamic inputs
+      desc: A new input appears when the last one is connected.
+    - title: Asset list
+      desc: Collects assets in socket order.
+    - title: Info list
+      desc: Shows geometry statistics.
+    - title: Display Lines
+      desc: Default 20, range 1 to 100.
+  connections:
+    - label: Combine two assets
+      lines:
+        - vArrayLocatorAsset.Output -> vArrayMergeAsset.Array1
+        - vArrayMergeAsset.Output -> vArrayRenderAsset.Input
+    - label: Merged assets to a render
+      lines:
+        - vArrayMergeAsset.Output -> vArrayRenderAsset.Input
+  difficulty: Intermediate
+  related:
+    - name: vArrayRenderAsset
+      desc: Renders assets.
+    - name: vArrayLocatorAsset
+      desc: Creates an asset.
+    - name: vArrayAppendGroup
+      desc: Joins plain arrays.
   params:
     DisplayLines: Number of rows shown in the Info list.
     Info: Read-only geometry statistics of the connected assets.
     ArrayN: Asset input N. A new input appears when the last one is connected. Up to 64 inputs.
+    Which: Number of inputs in use. Minimum 1, grows as inputs are connected.
+    Array1: First asset input. More inputs appear as the last one is connected.
+    ScriptVal1: First asset input. More inputs appear as the last one is connected.
+    ScriptValN: Asset input N. A new input appears when the last one is connected.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: Connection examples use asset tools without checking their sockets in Fusion.
 legacy_text: Dynamically join ScriptVal Asset elements into one table

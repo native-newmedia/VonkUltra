@@ -5,31 +5,57 @@ tools:
   JSON: vJSONSlicer
 legacy_names: []
 curated:
-  tagline: Cut a range out of an array.
-  overview: >-
-    Returns the entries from Start to Stop. Offset Range moves both by the same amount. With
-    Continuous on, a range that runs past the end wraps around to the start.
-  description: []
-  features: []
+  tagline: Takes a range of an array by index, optionally wrapping around.
+  overview: Returns the entries from Start to Stop, both counted from 1, after adding Offset Range to both.
+  description:
+    - >-
+      Slicer returns the entries from index Start to index Stop, inclusive. Counting starts at 1.
+      Start and Stop default to 1, so the default output is the first entry only. Offset Range is
+      added to both, which moves the window along the array.
+    - >-
+      With Continuous on (default) an index past the end wraps to the start of the array, so a
+      window can run around a closed shape. With it off, indexes past the end give no entries.
+    - >-
+      Start is never below 1 and Stop is never below Start. Use MergeTrim to cut by count from each
+      end instead. The ScriptVal and JSON versions give the same results; only the socket data type
+      differs.
+  features:
+    - title: Index range
+      desc: Start and Stop are 1-based and inclusive.
+    - title: Offset Range
+      desc: Slides the window.
+    - title: Continuous
+      desc: Wraps past the end.
+    - title: Whole entries
+      desc: Points and numbers are copied as they are.
   connections:
-    - label: Example 1
+    - label: Slide a window over a ring
       lines:
-        - vArrayCircularPoints.Output -> vArraySlicer.Input
+        - vArrayPointsOnCircle.Output -> vArraySlicer.Input
         - vArraySlicer.Array -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
-        - vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
-  difficulty: null
-  related: []
+    - label: First points only
+      lines:
+        - vArrayPointsOnGrid.Output -> vArraySlicer.Input
+        - vArraySlicer.Array -> vArrayShapeRender.ArrayPoint
+  difficulty: Beginner
+  related:
+    - name: vArrayMergeTrim
+      desc: Trims by count from each end.
+    - name: vArrayReducePoints
+      desc: Thins points.
+    - name: vArrayAppend
+      desc: Repeats an array.
   params:
-    Start: First entry of the range.
-    Stop: Last entry of the range.
-    OffsetRange: Added to Start and Stop.
-    continuous: Wraps the range around the end of the array.
-    ShowInput: Shows the Start, Stop and Offset Range input socket on the node.
+    Start: First index, counted from 1. Default 1.
+    Stop: Last index, counted from 1. Default 1.
+    OffsetRange: Added to Start and Stop. Default 0.
+    continuous: Wraps indexes past the end of the array when on. Default on.
+    ShowInput: Shows or hides the connection points of the controls. Default on.
+    Input: Array to slice.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
 legacy_text: Trim the start and end of single or multi-dimensional arrays

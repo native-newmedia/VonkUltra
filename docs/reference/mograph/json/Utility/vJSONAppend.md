@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vJSONAppend
-description: "Append Array to an array"
+description: "Repeats an array a set number of times and joins the copies."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,40 +9,57 @@ import TabItem from '@theme/TabItem';
 
 # vJSONAppend
 
-Append Array to an array
+Repeats an array a set number of times and joins the copies.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONAppend.png" alt="vJSONAppend node" />
 </div>
 
+Outputs the input array Number times in a row. Number is 1 by default, so the output equals the input until it is raised.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Integer | `1` | How many times the input array is repeated. |
-| Show Input | Integer | `0.0` | Shows the Number input socket on the node. |
-| Input | DATATYPE | `—` | Data to process. |
+| Number | Integer | `1` | Number of copies. Minimum 1, default 1, slider to 100. |
+| Show Input | Integer | `0.0` | Shows or hides the connection point of Number. Default off. |
+| Input | DATATYPE | `—` | Array to repeat. |
+
+<details>
+<summary>Read the full description</summary>
+
+Append takes the input array and writes its elements to the output Number times, one copy after the other. Number has a minimum of 1, a default of 1 and a slider up to 100.
+
+The output is Number times as long as the input. Entries are copied as they are, so points stay points. An empty input stays empty.
+
+Use it to repeat a pattern before a node that works on the whole list, for example repeating a short list of colors or offsets over many points. Show Input makes Number connectable. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="repeat-a-short-list" label="Repeat a short list" default>
 
 ```
-vJSONPointsOnCircle.Output -> vJSONAppend.In_Array
-    vJSONAppend.Output -> vJSONUnPacker.ArrayB
-    vJSONUnPacker.OutputArray -> vJSONSin.ArrayA
-    vJSONSin.Output -> vJSONPacker.ArrayA
-    vJSONPacker.Output -> vJSONCameraProjection.ArrayA
-    vJSONCameraProjection.Output -> vJSONShapeRender.JSONPoint
-    Background.Output -> vJSONShapeRender.Input
+vJSONList.Output -> vJSONAppend.Input
+vJSONAppend.Output -> vJSONLogicCount.Input
+```
+
+</TabItem>
+<TabItem value="tile-a-pattern" label="Tile a pattern">
+
+```
+vJSONPointsOnCircle.Output -> vJSONAppend.Input
+vJSONAppend.Output -> vJSONCameraProjection.ArrayA
 ```
 
 </TabItem>
@@ -51,15 +68,11 @@ vJSONPointsOnCircle.Output -> vJSONAppend.In_Array
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vJSONPointsOnCircle">vJSONPointsOnCircle</a>
-  <a className="node-chip" href="../Modify/vJSONUnPacker">vJSONUnPacker</a>
-  <a className="node-chip" href="../Modify/vJSONSin">vJSONSin</a>
-  <a className="node-chip" href="../Modify/vJSONPacker">vJSONPacker</a>
-  <a className="node-chip" href="../Modify/vJSONCameraProjection">vJSONCameraProjection</a>
-  <a className="node-chip" href="../ShapeRender/vJSONShapeRender">vJSONShapeRender</a>
+  <a className="node-chip" href="./vJSONAppendGroup">vJSONAppendGroup</a>
+  <a className="node-chip" href="./vJSONMergeTrim">vJSONMergeTrim</a>
+  <a className="node-chip" href="./vJSONSlicer">vJSONSlicer</a>
 </div>
 
 {/*
-Generated page — node: vJSONAppend (JSON/Utility).
-Source: fuse vJSONAppend.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

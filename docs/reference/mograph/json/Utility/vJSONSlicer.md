@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vJSONSlicer
-description: "Trimming the start and end of single or multi-dimensional arrays"
+description: "Takes a range of an array by index, optionally wrapping around."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,49 +9,68 @@ import TabItem from '@theme/TabItem';
 
 # vJSONSlicer
 
-Trimming the start and end of single or multi-dimensional arrays
+Takes a range of an array by index, optionally wrapping around.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONSlicer.png" alt="vJSONSlicer node" />
 </div>
 
+Returns the entries from Start to Stop, both counted from 1, after adding Offset Range to both.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | Data to process. |
-| Start | Integer | `1` | First entry of the range. |
-| Stop | Integer | `1` | Last entry of the range. |
-| Offset Range | Integer | `0` | Added to Start and Stop. |
-| Continuous | Integer | `1.0` | Wraps the range around the end of the array. |
+| Input | Text | `—` | Array to slice. |
+| Start | Integer | `1` | First index, counted from 1. Default 1. |
+| Stop | Integer | `1` | Last index, counted from 1. Default 1. |
+| Offset Range | Integer | `0` | Added to Start and Stop. Default 0. |
+| Continuous | Integer | `1.0` | Wraps indexes past the end of the array when on. Default on. |
 
 <details>
 <summary>+1 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Show Input | Integer | `1.0` | Shows the Start, Stop and Offset Range input socket on the node. |
+| Show Input | Integer | `1.0` | Shows or hides the connection points of the controls. Default on. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+Slicer returns the entries from index Start to index Stop, inclusive. Counting starts at 1. Start and Stop default to 1, so the default output is the first entry only. Offset Range is added to both, which moves the window along the array.
+
+With Continuous on (default) an index past the end wraps to the start of the array, so a window can run around a closed shape. With it off, indexes past the end give no entries.
+
+Start is never below 1 and Stop is never below Start. Use MergeTrim to cut by count from each end instead. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="slide-a-window-over-a-ring" label="Slide a window over a ring" default>
 
 ```
-vJSONCircularPoints.Output -> vJSONSlicer.Input
-    vJSONSlicer.Array -> vJSONCameraProjection.ArrayA
-    vJSONCameraProjection.Output -> vJSONShapeRender.JSONPoint
-    Background.Output -> vJSONShapeRender.Input
-    vJSONShapeTextArray.OutputValShape -> vJSONShapeRender.JSONCustomShape
+vJSONPointsOnCircle.Output -> vJSONSlicer.Input
+vJSONSlicer.Array -> vJSONCameraProjection.ArrayA
+```
+
+</TabItem>
+<TabItem value="first-points-only" label="First points only">
+
+```
+vJSONPointsOnGrid.Output -> vJSONSlicer.Input
+vJSONSlicer.Array -> vJSONShapeRender.ArrayPoint
 ```
 
 </TabItem>
@@ -60,12 +79,11 @@ vJSONCircularPoints.Output -> vJSONSlicer.Input
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vJSONCircularPoints">vJSONCircularPoints</a>
-  <a className="node-chip" href="../Modify/vJSONCameraProjection">vJSONCameraProjection</a>
-  <a className="node-chip" href="../ShapeRender/vJSONShapeRender">vJSONShapeRender</a>
+  <a className="node-chip" href="./vJSONMergeTrim">vJSONMergeTrim</a>
+  <a className="node-chip" href="./vJSONReducePoints">vJSONReducePoints</a>
+  <a className="node-chip" href="./vJSONAppend">vJSONAppend</a>
 </div>
 
 {/*
-Generated page — node: vJSONSlicer (JSON/Utility).
-Source: fuse vJSONSlicer.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

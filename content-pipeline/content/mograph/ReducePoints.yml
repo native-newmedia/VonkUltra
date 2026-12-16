@@ -5,32 +5,63 @@ tools:
   JSON: vJSONReducePoints
 legacy_names: []
 curated:
-  tagline: Reduce the number of points in an array.
+  tagline: Thins a point list by grid cell, at random, or by curvature.
   overview: >-
-    Thins a point array with one of three methods: a grid, random sampling, or a grid followed by a
-    curvature pass. Controls that do not apply to the chosen method are hidden.
-  description: []
-  features: []
+    Reduces the number of points with one of three methods: Grid-Based (default), Random Sampling or
+    Curvature-Based.
+  description:
+    - >-
+      Grid-Based keeps the first point in every grid cell of Grid Size (default 0.01). Random
+      Sampling keeps Target Count points chosen at random, controlled by Seed. Curvature-Based first
+      reduces on the grid and then keeps the Target Count points with the highest curvature,
+      measured within Neighborhood Size (default 0.2).
+    - >-
+      Target Count defaults to 3 and is a whole count of points to keep. Seed (default 0) makes the
+      random choice repeatable.
+    - >-
+      Curvature-Based is slow on large lists. Points are kept as they are and not moved. Show Input
+      makes the numeric controls connectable. The ScriptVal and JSON versions give the same results;
+      only the socket data type differs.
+  features:
+    - title: Three methods
+      desc: Grid, random and curvature.
+    - title: Grid Size
+      desc: Default 0.01.
+    - title: Seed
+      desc: Repeatable random choice.
+    - title: Points unchanged
+      desc: Kept points are not moved.
   connections:
-    - label: Example 1
+    - label: Thin a mesh before use
       lines:
-        - vArrayPointsOnSphere.Output -> vArrayReducePoints.ArrayA
+        - vArrayFromOBJ.Points -> vArrayReducePoints.ArrayA
         - vArrayReducePoints.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+    - label: Random sample
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayReducePoints.ArrayA
+        - vArrayReducePoints.Output -> vArrayShapeRender.ArrayPoint
+  difficulty: Intermediate
+  related:
+    - name: vArrayMergeTrim
+      desc: Thins by index.
+    - name: vArraySlicer
+      desc: Takes a range by index.
+    - name: vArrayFromOBJ
+      desc: A common source of dense points.
   params:
-    DecimationMethod: Grid-Based, Random Sampling, or Curvature-Based (slow).
-    GridSize: Cell size of the grid. Shown for Grid-Based and Curvature-Based.
-    targetCount: Number of points kept. Shown for Random Sampling and Curvature-Based.
-    neighborhoodSize: Search radius for the curvature pass. Shown for Curvature-Based.
-    ShowInput: Shows the three parameter input socket on the node.
+    DecimationMethod: Grid-Based (default), Random Sampling or Curvature-Based (SLOW).
+    GridSize: Cell size for Grid-Based and the first step of Curvature-Based. Minimum 0.001, default 0.01.
+    targetCount: Points kept by Random Sampling and Curvature-Based. Default 3.
+    neighborhoodSize: Radius used to measure curvature. Default 0.2.
+    ShowInput: Shows or hides the connection points of the controls. Default off.
+    seed: Seed of Random Sampling. Default 0.
+    ArrayA: Points to reduce.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
 legacy_text: >-
   Reduce points Operations on an Array Decimation Method options include: - Grid-Based - Random
   Sampling - Curvature-Based (SLOW)

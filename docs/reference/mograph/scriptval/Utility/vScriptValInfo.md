@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vScriptValInfo
-description: "Returns info of an array"
+description: "Shows the length, minimum and maximum of an array and passes it on."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValInfo
 
-Returns info of an array
+Shows the length, minimum and maximum of an array and passes it on.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -22,20 +23,40 @@ Returns info of an array
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValInfo.png" alt="vScriptValInfo node" />
 </div>
 
+Outputs the array unchanged and its length, minimum and maximum as numbers. The same values appear in an info line on the node.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | DATATYPE | `—` | Data to process. |
 
+<details>
+<summary>Read the full description</summary>
+
+Info reads an array and reports how many entries it has. Length is the entry count. Min and Max are numbers.
+
+For a list of points, Min and Max are the lowest and highest X value. For a list of plain numbers they are the lowest and highest number. Any other content gives 0 for both, and so does an empty array.
+
+The array itself is passed through on Output. The info line on the node shows the three values, which helps while building a graph. Min and Max do not look at Y or Z. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="read-the-size-of-a-set" label="Read the size of a set" default>
 
 ```
-vScriptValPointsOnCube.Output -> vScriptValUnPacker.ScriptVal
-    vScriptValUnPacker.ScriptVal1 -> vScriptValInfo.ScriptVal
+vScriptValPointsOnGrid.Output -> vScriptValInfo.ArrayA
+vScriptValInfo.Output -> vScriptValCameraProjection.ArrayA
+```
+
+</TabItem>
+<TabItem value="length-drives-another-node" label="Length drives another node">
+
+```
+vScriptValInfo.length -> vScriptValLogicThreshold.Threshold
 ```
 
 </TabItem>
@@ -44,11 +65,11 @@ vScriptValPointsOnCube.Output -> vScriptValUnPacker.ScriptVal
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vScriptValPointsOnCube">vScriptValPointsOnCube</a>
-  <a className="node-chip" href="../Modify/vScriptValUnPacker">vScriptValUnPacker</a>
+  <a className="node-chip" href="../Logic/vScriptValLogicCount">vScriptValLogicCount</a>
+  <a className="node-chip" href="../Logic/vScriptValLogicBetween">vScriptValLogicBetween</a>
+  <a className="node-chip" href="./vScriptValSlicer">vScriptValSlicer</a>
 </div>
 
 {/*
-Generated page — node: vScriptValInfo (ScriptVal/Utility).
-Source: fuse vScriptValInfo.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

@@ -5,23 +5,54 @@ tools:
   JSON: vJSONInfo
 legacy_names: []
 curated:
-  tagline: Report length, minimum and maximum of an array.
+  tagline: Shows the length, minimum and maximum of an array and passes it on.
   overview: >-
-    Passes the array through and adds three number outputs: its length, and the minimum and maximum.
-    For arrays of points, minimum and maximum are taken from the X values.
-  description: []
-  features: []
+    Outputs the array unchanged and its length, minimum and maximum as numbers. The same values
+    appear in an info line on the node.
+  description:
+    - >-
+      Info reads an array and reports how many entries it has. Length is the entry count. Min and
+      Max are numbers.
+    - >-
+      For a list of points, Min and Max are the lowest and highest X value. For a list of plain
+      numbers they are the lowest and highest number. Any other content gives 0 for both, and so
+      does an empty array.
+    - >-
+      The array itself is passed through on Output. The info line on the node shows the three
+      values, which helps while building a graph. Min and Max do not look at Y or Z. The ScriptVal
+      and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Length output
+      desc: Number of entries.
+    - title: Min and Max
+      desc: X range for points, value range for numbers.
+    - title: Passthrough
+      desc: Output is the input array.
+    - title: Info line
+      desc: Shows the three values on the node.
   connections:
-    - label: Example 1
+    - label: Read the size of a set
       lines:
-        - vArrayPointsOnCube.Output -> vArrayUnPacker.ArrayB
-        - vArrayUnPacker.OutputArray -> vArrayInfo.ArrayA
-  difficulty: null
-  related: []
-  params: {}
+        - vArrayPointsOnGrid.Output -> vArrayInfo.ArrayA
+        - vArrayInfo.Output -> vArrayCameraProjection.ArrayA
+    - label: Length drives another node
+      lines:
+        - vArrayInfo.length -> vArrayLogicThreshold.Threshold
+  difficulty: Beginner
+  related:
+    - name: vArrayLogicCount
+      desc: Counts values above 0.
+    - name: vArrayLogicBetween
+      desc: Filters by value.
+    - name: vArraySlicer
+      desc: Takes a range by index.
+  params:
+    ArrayA: Array to inspect.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: Min and Max for points use X only.
 legacy_text: Returns info of an array
