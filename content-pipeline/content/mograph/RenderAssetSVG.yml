@@ -5,30 +5,50 @@ tools:
   JSON: vJSONRenderAssetSVG
 legacy_names: []
 curated:
-  tagline: Export a vGeometry mesh wireframe as an SVG file.
+  tagline: Exports a vGeometry mesh as an SVG wireframe file.
   overview: >-
-    Projects a vGeometry mesh into perspective like the render tool, draws its lines, dots and
-    optional index numbers, and writes the result to an SVG file.
-  description: []
-  features: []
+    Projects a vGeometry mesh with the RenderAsset camera and writes the lines, dots and index
+    numbers to an SVG file.
+  description:
+    - >-
+      RenderAssetSVG uses the same view controls as RenderAsset: View Mode (Geometry or UV
+      Snapshot), offset, rotation and scale, Field of View (default 90), Screen aspect ratio (16:9),
+      Near 0.1 and Far 1000. Show Lines, Show Dots, Show Index and Show Bounding Box choose the
+      layers.
+    - >-
+      Instead of an image, the node writes an SVG file to the path in SVG File and sets the SVG text
+      on OutputText. The SVG view box uses the width and height of the Input image. Line, dot and
+      text colors, Line Width (default 0.005) and Dot Radius (default 0.0025) set the look.
+    - >-
+      The file is written when the node renders, so it needs a render of the frame. Use the file in
+      a vector editor or a plotter. The ScriptVal and JSON versions give the same results; only the
+      socket data type differs.
+  features:
+    - title: SVG file export
+      desc: Writes the wireframe to an .svg file.
+    - title: SVG text output
+      desc: OutputText holds the SVG text.
+    - title: Same camera as RenderAsset
+      desc: Same offset, rotation and field of view.
+    - title: Layer choice
+      desc: Lines, dots, index numbers and box.
   connections:
-    - label: Example 1
+    - label: Export a mesh
       lines:
-        - vScriptValFromOBJ.ScriptValPoints -> vScriptValCreateAsset.ScriptValPoints
-        - vScriptValFromOBJ.ScriptValEdges -> vScriptValCreateAsset.ScriptValEdges
-        - vScriptValFromOBJ.ScriptValUVs -> vScriptValCreateAsset.ScriptValUVs
-        - vScriptValFromOBJ.ScriptValUVEdges -> vScriptValCreateAsset.ScriptValEdges
-        - vScriptValCreateAsset.Output -> vScriptValMergeAsset.ScriptVal1
-        - vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometry
-        - Background.Output -> vScriptValRenderAssetSVG.Input
-    - label: Example 2
+        - vArrayMergeAsset.Output -> vArrayRenderAssetSVG.vGeometryJSON
+        - Background.Output -> vArrayRenderAssetSVG.Input
+    - label: Custom dot shapes
       lines:
-        - vMatrixCreateTRS.Output -> vScriptValLocatorAsset.Matrix
-        - vScriptValLocatorAsset.Output -> vScriptValMergeAsset.ScriptVal
-        - vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometry
-        - Background.Output -> vScriptValRenderAssetSVG.Input
-  difficulty: null
-  related: []
+        - vArrayMergeAsset.Output -> vArrayRenderAssetSVG.vGeometryJSON
+        - vArrayCustom2DShapes.Output -> vArrayRenderAssetSVG.ScriptValShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayRenderAsset
+      desc: Draws the same view as an image.
+    - name: vArrayMergeAsset
+      desc: Merges assets into one.
+    - name: vArrayCreateAsset
+      desc: Builds a mesh asset.
   params:
     View: Geometry or UV Snapshot.
     showbbox: Draws the bounding box of the model.
@@ -73,11 +93,23 @@ curated:
     LockXY: Uses one scale value for X and Y.
     Scale.X: Scale of the model.
     Scale.Y: Scale along Y. Shown when Lock X/Y is off.
+    aspect_ratio: Aspect ratio used by the perspective projection. Default 16:9.
+    near: Nearest distance that is drawn. Default 0.1.
+    for: Farthest distance that is drawn. Default 1000.
+    Filter: Filter type for Soft Edge. Default 3.
+    SoftEdge: Blur amount for the drawn lines. Default 0.
+    vGeometryJSON: Mesh asset (vGeometry) to export, from CreateAsset or MergeAsset.
+    vGeometry: Mesh asset (vGeometry) to export, from CreateAsset or MergeAsset.
+    ScriptValShape: Custom shapes drawn at the dots. Optional.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    The file is written on each render of the node. Whether line and dot colors reach the SVG was
+    not checked. Not run in Fusion.
 legacy_text: >-
   Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Example Node
   Connections:

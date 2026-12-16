@@ -5,30 +5,51 @@ tools:
   JSON: vJSONRenderAsset
 legacy_names: []
 curated:
-  tagline: Render a vGeometry mesh as a 3D wireframe.
+  tagline: Renders a vGeometry mesh as a 3D wireframe, or shows its UV layout.
   overview: >-
-    Projects a vGeometry mesh into perspective, draws its lines, dots and optional index numbers
-    onto the image, and can show the UV layout instead of the geometry.
-  description: []
-  features: []
+    Projects a vGeometry mesh in perspective and draws its lines, dots and index numbers on the
+    Input image.
+  description:
+    - >-
+      RenderAsset draws a mesh asset from CreateAsset or MergeAsset. View Mode is Geometry or UV
+      Snapshot, which shows the UV layout instead. The mesh is moved, rotated and scaled with the X,
+      Y and Z Offset, Rotation and Scale controls (Z Offset default 1, Lock X/Y on), then projected
+      with Field of View (default 90), Screen aspect ratio (16:9), Near 0.1 and Far 1000.
+    - >-
+      Show Lines, Show Dots and Show Index are controls for the three layers. Use Edge Data (on by
+      default) connects points by the asset edges. Show Per-Object Color uses the color of each
+      object, and Show Bounding Box draws the box around the mesh. Line Width defaults to 0.005, Dot
+      Radius to 0.0025 and Dot Sides to 4.
+    - >-
+      Soft Edge blurs the lines. The optional Shape input draws custom shapes at the dots. The
+      ScriptVal and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Wireframe view
+      desc: Lines, dots and index numbers of a mesh.
+    - title: UV snapshot
+      desc: Shows the UV layout.
+    - title: Own camera
+      desc: Offset, rotation, scale and field of view.
+    - title: Depth fade
+      desc: Fade Color dims distant parts.
   connections:
-    - label: Example 1
+    - label: Render a mesh asset
       lines:
-        - vScriptValFromOBJ.ScriptValPoints -> vScriptValCreateAsset.ScriptValPoints
-        - vScriptValFromOBJ.ScriptValEdges -> vScriptValCreateAsset.ScriptValEdges
-        - vScriptValFromOBJ.ScriptValUVs -> vScriptValCreateAsset.ScriptValUVs
-        - vScriptValFromOBJ.ScriptValUVEdges -> vScriptValCreateAsset.ScriptValEdges
-        - vScriptValCreateAsset.Output -> vScriptValMergeAsset.ScriptVal1
-        - vScriptValMergeAsset.Output -> vScriptValRenderAsset.vGeometry
-        - Background.Output -> vScriptValRenderAsset.Input
-    - label: Example 2
+        - vArrayMergeAsset.Output -> vArrayRenderAsset.vGeometryJSON
+        - Background.Output -> vArrayRenderAsset.Input
+        - vArrayRenderAsset.Output -> MediaOut1.Input
+    - label: Custom dot shapes
       lines:
-        - vMatrixCreateTRS.Output -> vScriptValLocatorAsset.Matrix
-        - vScriptValLocatorAsset.Output -> vScriptValMergeAsset.ScriptVal
-        - vScriptValMergeAsset.Output -> vScriptValRenderAsset.vGeometry
-        - Background.Output -> vScriptValRenderAsset.Input
-  difficulty: null
-  related: []
+        - vArrayMergeAsset.Output -> vArrayRenderAsset.vGeometryJSON
+        - vArrayCustom2DShapes.Output -> vArrayRenderAsset.ScriptValShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayRenderAssetSVG
+      desc: Exports the same view as an SVG file.
+    - name: vArrayMergeAsset
+      desc: Merges assets into one.
+    - name: vArrayRenderMesh
+      desc: Renders a mesh packet.
   params:
     View: Geometry or UV Snapshot.
     showbbox: Draws the bounding box of the model.
@@ -72,9 +93,19 @@ curated:
     LockXY: Uses one scale value for X and Y.
     Scale.X: Scale of the model.
     Scale.Y: Scale along Y. Shown when Lock X/Y is off.
+    aspect_ratio: Aspect ratio used by the perspective projection. Default 16:9.
+    near: Nearest distance that is drawn. Default 0.1.
+    for: Farthest distance that is drawn. Default 1000.
+    Filter: Filter type for Soft Edge. Default 3.
+    SoftEdge: Blur amount for the drawn lines. Default 0.
+    vGeometryJSON: Mesh asset (vGeometry) to render, from CreateAsset or MergeAsset.
+    vGeometry: Mesh asset (vGeometry) to render, from CreateAsset or MergeAsset.
+    ScriptValShape: Custom shapes drawn at the dots. Optional.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: Fade Color and the exact UV Snapshot output were not traced. Not run in Fusion.
 legacy_text: 'Render 3D wireframe from a ScriptVal Lua table of vGeometry mesh data Example Node Connections:'

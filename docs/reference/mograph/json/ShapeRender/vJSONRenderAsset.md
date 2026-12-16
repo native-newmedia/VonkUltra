@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vJSONRenderAsset
-description: "Render 3D wireframe from a JSON text payload of vGeometry mesh data."
+description: "Renders a vGeometry mesh as a 3D wireframe, or shows its UV layout."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONRenderAsset
 
-Render 3D wireframe from a JSON text payload of vGeometry mesh data.
+Renders a vGeometry mesh as a 3D wireframe, or shows its UV layout.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONRenderAsset.png" alt="vJSONRenderAsset node" />
 </div>
+
+Projects a vGeometry mesh in perspective and draws its lines, dots and index numbers on the Input image.
 
 ## Parameters
 
@@ -29,15 +32,15 @@ Render 3D wireframe from a JSON text payload of vGeometry mesh data.
 | View Mode | Dropdown | `Geometry` | Geometry or UV Snapshot. |
 | Show Bounding Box | Integer | `0` | Draws the bounding box of the model. |
 | Field of View | Float | `90.0` | Perspective field of view in degrees. |
-| Screen aspect ratio | Float | `16 / 9` | — |
-| Near clipping plane | Float | `0.1` | — |
+| Screen aspect ratio | Float | `16 / 9` | Aspect ratio used by the perspective projection. Default 16:9. |
+| Near clipping plane | Float | `0.1` | Nearest distance that is drawn. Default 0.1. |
 
 <details>
 <summary>+45 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Far clipping plane | Float | `1000` | — |
+| Far clipping plane | Float | `1000` | Farthest distance that is drawn. Default 1000. |
 | Use Edge Data | Integer | `1` | Draws the edge list instead of connecting points in order. |
 | Show Lines | Integer | `1` | Draws the lines. |
 | Show Per-Object Color | Integer | `0.0` | Uses the color stored with each object. |
@@ -66,8 +69,8 @@ Render 3D wireframe from a JSON text payload of vGeometry mesh data.
 | Blue | Float | `1` | Color for the line. |
 | Alpha | Float | `1.0` | Color for the line. |
 | Fade Color | Float | `0.1` | Fades the color with distance. |
-| Filter | Dropdown | `Gaussian` | — |
-| Soft Edge | Float | `0` | — |
+| Filter | Dropdown | `Gaussian` | Filter type for Soft Edge. Default 3. |
+| Soft Edge | Float | `0` | Blur amount for the drawn lines. Default 0. |
 | Line Type | Dropdown | `Solid` | Solid, Dash, Dot, Dash Dot, or Dash Dot Dot. |
 | Join Type | Dropdown | `2.0` | Bevel or Round corners. |
 | X Offset | Float | `—` | Moves the model along X. |
@@ -80,21 +83,52 @@ Render 3D wireframe from a JSON text payload of vGeometry mesh data.
 | X Scale | Float | `1.0` | Scale of the model. |
 | Y Scale | Float | `1.0` | Scale along Y. Shown when Lock X/Y is off. |
 | Input | Image | `—` | Image that the result is drawn onto. |
-| vGeometry | Text | `—` | — |
-| Shape | ScriptVal | `—` | — |
+| vGeometry | Text | `—` | Mesh asset (vGeometry) to render, from CreateAsset or MergeAsset. |
+| Shape | ScriptVal | `—` | Custom shapes drawn at the dots. Optional. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderAsset draws a mesh asset from CreateAsset or MergeAsset. View Mode is Geometry or UV Snapshot, which shows the UV layout instead. The mesh is moved, rotated and scaled with the X, Y and Z Offset, Rotation and Scale controls (Z Offset default 1, Lock X/Y on), then projected with Field of View (default 90), Screen aspect ratio (16:9), Near 0.1 and Far 1000.
+
+Show Lines, Show Dots and Show Index are controls for the three layers. Use Edge Data (on by default) connects points by the asset edges. Show Per-Object Color uses the color of each object, and Show Bounding Box draws the box around the mesh. Line Width defaults to 0.005, Dot Radius to 0.0025 and Dot Sides to 4.
+
+Soft Edge blurs the lines. The optional Shape input draws custom shapes at the dots. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="render-a-mesh-asset" label="Render a mesh asset" default>
+
+```
+vJSONMergeAsset.Output -> vJSONRenderAsset.vGeometryJSON
+Background.Output -> vJSONRenderAsset.Input
+vJSONRenderAsset.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="custom-dot-shapes" label="Custom dot shapes">
+
+```
+vJSONMergeAsset.Output -> vJSONRenderAsset.vGeometryJSON
+vJSONCustom2DShapes.Output -> vJSONRenderAsset.ScriptValShape
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
   <a className="node-chip" href="./vJSONRenderAssetSVG">vJSONRenderAssetSVG</a>
+  <a className="node-chip" href="../Utility/vJSONMergeAsset">vJSONMergeAsset</a>
+  <a className="node-chip" href="./vJSONRenderMesh">vJSONRenderMesh</a>
 </div>
 
 {/*
-Generated page — node: vJSONRenderAsset (JSON/ShapeRender).
-Source: fuse vJSONRenderAsset.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

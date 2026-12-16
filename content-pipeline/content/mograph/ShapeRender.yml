@@ -5,92 +5,55 @@ tools:
   JSON: vJSONShapeRender
 legacy_names: []
 curated:
-  tagline: >-
-    The final render node — takes a projected point array and draws shapes, lines, and custom
-    geometry at every position.
+  tagline: Draws dots, lines, custom shapes and index numbers at projected points.
   overview: >-
-    vArrayShapeRender is the terminal node in every vArray pipeline. It reads an array of projected
-    2D screen-space positions and renders configurable shapes — dots, lines, custom polygons, or
-    text paths — at each point, composited over a background image.
+    Reads a point array and draws dots, connecting lines, custom shapes and index numbers on the
+    Input image.
   description:
     - >-
-      vArrayShapeRender is the terminal node in every vArray rendering pipeline. It takes the
-      screen-space point array produced by vArrayCameraProjection and draws configurable shapes at
-      each position — dots, connecting lines, custom polygons, or indexed text labels — composited
-      over a Background image input. Everything upstream in the pipeline — generators, modifiers,
-      projections — exists to feed this node with the right point data.
+      ShapeRender reads positions from Point and draws them in up to four layers: dots (Dot Sides,
+      Dot Radius, Dots Scale), lines, custom shapes and index numbers. Each layer has its own
+      switch, color and alpha. Lines connect points in order, or use the pairs in Edge when Use Edge
+      Data is on.
     - >-
-      The node is built around five independent render layers, each with its own toggle. The Dots
-      layer renders a polygon shape (3–32+ sides, controlled by Dot Sides) at each point position.
-      The Lines layer draws connections between sequential points, or between explicit pairs when
-      Use Edge Data is enabled with an ArrayEdge input. The Custom Shapes layer renders arbitrary 2D
-      polygons from a vArrayCustom2DShapes node at each position. The Text Index layer renders the
-      array index number at each point — invaluable for debugging point ordering. Each layer has its
-      own colour picker and optional outline stroke, and all layers can be active simultaneously.
+      Connect Text Groups links points inside each group from the Groups input. Close Edge Loops
+      joins the end of a loop to its start, and Max XY Line Distance skips lines that are too long.
+      Custom Shape draws shapes from Custom Shape at each point, with outline, background outline,
+      scale and alpha controls. Custom Color gives a color for each point.
     - >-
-      Four array inputs make ShapeRender the hub that unifies a pipeline. ArrayPoint is the primary
-      position input — always required, always from vArrayCameraProjection. ArrayEdge provides
-      explicit point-to-point connectivity for graph, network, and circuit-board visuals. ArrayShape
-      carries custom polygon definitions for each point. ArrayGroups carries group membership data
-      from text-path and font generators, used to control which points connect to which.
-    - >-
-      Colour handling is per-layer via RGBA pickers, but can be overridden per-point using the JSON
-      Custom Color input — connect a vArrayColor node here to drive individual point colours from
-      data. This makes vArrayShapeRender capable of full data-driven colour mapping without any
-      post-processing nodes.
-    - >-
-      Performance scales directly with point count and enabled layers. The Lines and Custom Shapes
-      layers are the most expensive — disable them during design if working with large arrays. The
-      Show Index layer is a debug tool and should be disabled before final render. All layer toggles
-      are animatable, which means you can use them as on/off switches driven by keyframes in reveal
-      sequences.
+      Line Type, Join Type, Filter and Soft Edge style the lines. Show Index draws the array index
+      at each point, which helps to check the order. The ScriptVal and JSON versions give the same
+      results; only the socket data type differs.
   features:
-    - title: Five independent render layers
-      desc: >-
-        Dots, Lines, Custom Shapes, Text Index, and Outlines — each with its own toggle, colour, and
-        size controls.
-    - title: Four array inputs
-      desc: >-
-        Accepts separate inputs for points, edges, custom shapes, and groups — making it compatible
-        with every generator and modifier in the pipeline.
-    - title: Custom polygon shapes
-      desc: >-
-        Connect vArrayCustom2DShapes to ArrayShape to render arbitrary polygons at each point
-        position instead of default circles.
-    - title: Edge connectivity
-      desc: >-
-        Use Edge Data mode with the ArrayEdge input to draw explicit connections between points —
-        essential for graph, network, and circuit-board visuals.
+    - title: Four layers
+      desc: Dots, lines, custom shapes and index numbers.
+    - title: Edge input
+      desc: Draw explicit pairs of points.
+    - title: Custom shapes
+      desc: Shapes at each point with outlines.
+    - title: Per point color
+      desc: Custom Color input.
   connections:
-    - label: Standard pipeline — dots at projected points
+    - label: Dots at projected points
       lines:
         - vArrayFromOBJ.Points -> vArrayCameraProjection.ArrayA
         - vArrayFromOBJ.Edges -> vArrayShapeRender.ArrayEdge
         - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
         - Background.Output -> vArrayShapeRender.Input
-    - label: With custom polygon shapes
+    - label: Custom polygon shapes
       lines:
         - vArrayPointsOnCircle.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
-        - Background.Output -> vArrayShapeRender.Input
-    - label: Full pipeline — points, edges, shapes, groups
-      lines:
-        - vArrayCreateTextFont.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCreateTextFont.ScriptVal_Groups -> vArrayShapeRender.ArrayGroups
         - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
         - vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
         - Background.Output -> vArrayShapeRender.Input
   difficulty: Intermediate
   related:
     - name: vArrayRenderTextPath
-      desc: Variant that renders text strings along a path array rather than shapes at point positions.
+      desc: Places text along a path.
     - name: vArrayCustom2DShapes
-      desc: Generates the custom shape definitions that feed into vArrayShapeRender's ArrayShape input.
+      desc: Creates the custom shapes.
     - name: vArrayColor
-      desc: >-
-        Applies per-point colour data to the pipeline, feeding into vArrayShapeRender's JSON Custom
-        Color input.
+      desc: Creates per point colors.
   params:
     unconnectlines: >-
       When enabled, line connections are drawn using the explicit edge pairs from the ArrayEdge
@@ -172,8 +135,24 @@ curated:
     Green_txt: Color for the line.
     Blue_txt: Color for the line.
     Alpha_txt: Color for the line.
+    hideOutline_BG: Show or hide the outline background of the custom shapes.
+    Filter: Filter type for Soft Edge.
+    SoftEdge: Blur amount for the lines.
+    ScriptValPoint: Screen space points to draw.
+    ScriptValEdge: Pairs of point indices to connect.
+    ScriptValShape: Custom shapes drawn at the points.
+    ScriptValGroups: Group sizes used by Connect Text Groups.
+    JSONPoint: Screen space points to draw.
+    JSONEdge: Pairs of point indices to connect.
+    JSONCustomShape: Custom shapes drawn at the points.
+    JSONTextGroups: Group sizes used by Connect Text Groups.
 status:
-  source: rich-json
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Several color rows in the old text said "Color for the line" for dot and shape colors and are
+    kept as imported. The OutputData output and the Show / Hide Background switch were not traced.
+    Not run in Fusion.
 legacy_text: Create a polygon dot shapes from an Array based Lua table of XY point pairs

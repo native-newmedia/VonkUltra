@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vScriptValRenderAssetSVG
-description: "Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Example Node Connections:"
+description: "Exports a vGeometry mesh as an SVG wireframe file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValRenderAssetSVG
 
-Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Example Node Connections:
+Exports a vGeometry mesh as an SVG wireframe file.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -22,6 +23,8 @@ Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Exampl
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValRenderAssetSVG.png" alt="vScriptValRenderAssetSVG node" />
 </div>
 
+Projects a vGeometry mesh with the RenderAsset camera and writes the lines, dots and index numbers to an SVG file.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
@@ -30,15 +33,15 @@ Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Exampl
 | Show Bounding Box | Integer | `0` | Draws the bounding box of the model. |
 | SVG File | Text | `—` | Output SVG file. |
 | Field of View | Float | `90.0` | Perspective field of view in degrees. |
-| Screen aspect ratio | Float | `16 / 9` | — |
+| Screen aspect ratio | Float | `16 / 9` | Aspect ratio used by the perspective projection. Default 16:9. |
 
 <details>
 <summary>+46 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Near clipping plane | Float | `0.1` | — |
-| Far clipping plane | Float | `1000` | — |
+| Near clipping plane | Float | `0.1` | Nearest distance that is drawn. Default 0.1. |
+| Far clipping plane | Float | `1000` | Farthest distance that is drawn. Default 1000. |
 | Use Edge Data | Integer | `1` | Draws the edge list instead of connecting points in order. |
 | Show Lines | Integer | `1` | Draws the lines. |
 | Show Per-Object Color | Integer | `0.0` | Uses the color stored with each object. |
@@ -67,8 +70,8 @@ Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Exampl
 | Blue | Float | `1` | Color for the line. |
 | Alpha | Float | `1.0` | Color for the line. |
 | Fade Color | Float | `0.1` | Fades the color with distance. |
-| Filter | Dropdown | `Gaussian` | — |
-| Soft Edge | Float | `0` | — |
+| Filter | Dropdown | `Gaussian` | Filter type for Soft Edge. Default 3. |
+| Soft Edge | Float | `0` | Blur amount for the drawn lines. Default 0. |
 | Line Type | Dropdown | `Solid` | Solid, Dash, Dot, Dash Dot, or Dash Dot Dot. |
 | Join Type | Dropdown | `2.0` | Bevel or Round corners. |
 | X Offset | Float | `—` | Moves the model along X. |
@@ -81,34 +84,38 @@ Export an SVG wireframe from a ScriptVal Lua table of vGeometry mesh data Exampl
 | X Scale | Float | `1.0` | Scale of the model. |
 | Y Scale | Float | `1.0` | Scale along Y. Shown when Lock X/Y is off. |
 | Input | Image | `—` | Image that the result is drawn onto. |
-| vGeometry | ScriptVal | `—` | — |
-| Shape | ScriptVal | `—` | — |
+| vGeometry | ScriptVal | `—` | Mesh asset (vGeometry) to export, from CreateAsset or MergeAsset. |
+| Shape | ScriptVal | `—` | Custom shapes drawn at the dots. Optional. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderAssetSVG uses the same view controls as RenderAsset: View Mode (Geometry or UV Snapshot), offset, rotation and scale, Field of View (default 90), Screen aspect ratio (16:9), Near 0.1 and Far 1000. Show Lines, Show Dots, Show Index and Show Bounding Box choose the layers.
+
+Instead of an image, the node writes an SVG file to the path in SVG File and sets the SVG text on OutputText. The SVG view box uses the width and height of the Input image. Line, dot and text colors, Line Width (default 0.005) and Dot Radius (default 0.0025) set the look.
+
+The file is written when the node renders, so it needs a render of the frame. Use the file in a vector editor or a plotter. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="export-a-mesh" label="Export a mesh" default>
 
 ```
-vScriptValFromOBJ.ScriptValPoints -> vScriptValCreateAsset.ScriptValPoints
-    vScriptValFromOBJ.ScriptValEdges -> vScriptValCreateAsset.ScriptValEdges
-    vScriptValFromOBJ.ScriptValUVs -> vScriptValCreateAsset.ScriptValUVs
-    vScriptValFromOBJ.ScriptValUVEdges -> vScriptValCreateAsset.ScriptValEdges
-    vScriptValCreateAsset.Output -> vScriptValMergeAsset.ScriptVal1
-    vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometry
-    Background.Output -> vScriptValRenderAssetSVG.Input
+vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometryJSON
+Background.Output -> vScriptValRenderAssetSVG.Input
 ```
 
 </TabItem>
-<TabItem value="example-2" label="Example 2">
+<TabItem value="custom-dot-shapes" label="Custom dot shapes">
 
 ```
-vMatrixCreateTRS.Output -> vScriptValLocatorAsset.Matrix
-    vScriptValLocatorAsset.Output -> vScriptValMergeAsset.ScriptVal
-    vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometry
-    Background.Output -> vScriptValRenderAssetSVG.Input
+vScriptValMergeAsset.Output -> vScriptValRenderAssetSVG.vGeometryJSON
+vScriptValCustom2DShapes.Output -> vScriptValRenderAssetSVG.ScriptValShape
 ```
 
 </TabItem>
@@ -117,14 +124,11 @@ vMatrixCreateTRS.Output -> vScriptValLocatorAsset.Matrix
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vScriptValFromOBJ">vScriptValFromOBJ</a>
-  <a className="node-chip" href="../Create/vScriptValCreateAsset">vScriptValCreateAsset</a>
+  <a className="node-chip" href="./vScriptValRenderAsset">vScriptValRenderAsset</a>
   <a className="node-chip" href="../Utility/vScriptValMergeAsset">vScriptValMergeAsset</a>
-  <a className="node-chip" href="../../Matrix/Create/vMatrixCreateTRS">vMatrixCreateTRS</a>
-  <a className="node-chip" href="../Create/vScriptValLocatorAsset">vScriptValLocatorAsset</a>
+  <a className="node-chip" href="../Create/vScriptValCreateAsset">vScriptValCreateAsset</a>
 </div>
 
 {/*
-Generated page — node: vScriptValRenderAssetSVG (ScriptVal/ShapeRender).
-Source: fuse vScriptValRenderAssetSVG.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}
