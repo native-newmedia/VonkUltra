@@ -62,8 +62,8 @@ curated:
       when empty.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 8a87b119ab36
   prompt_version: '1'
   note: >-
     Connection examples were not run in Fusion. RenderMesh may expect a different packet than the

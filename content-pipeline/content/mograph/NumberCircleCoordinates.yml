@@ -46,8 +46,8 @@ curated:
     ShowInput: Shows or hides the connection points of the controls. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: dce656328717
   connections_source: docsify
   prompt_version: '1'
   note: >-

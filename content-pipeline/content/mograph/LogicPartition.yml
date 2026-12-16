@@ -51,8 +51,8 @@ curated:
     Mask: Mask array. A value above 0 sends the element to Pass.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 4b993d0f19ff
   prompt_version: '1'
   note: >-
     The info label says the node keeps or deletes elements; the code splits into Pass and Fail. Text

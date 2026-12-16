@@ -80,6 +80,6 @@ curated:
     amplitudeZ: Multiplier on the noise displacement along Z. Range 0 to 100, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 889f6f35df34
   prompt_version: '1'

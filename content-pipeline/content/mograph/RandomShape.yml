@@ -74,7 +74,7 @@ curated:
     text: Text input.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 0679056d567e
   prompt_version: '1'
   note: Generate Random default is Character (index 2).

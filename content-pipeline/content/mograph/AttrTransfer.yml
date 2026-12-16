@@ -65,8 +65,8 @@ curated:
     Target: Points that receive the values. If it is empty or not connected, the Source points are used.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c59b95f3069b
   prompt_version: '1'
   note: >-
     Offset XYZ and Replace XYZ use one number for all three axes, so they do not move or place a

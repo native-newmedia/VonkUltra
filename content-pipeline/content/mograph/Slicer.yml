@@ -54,8 +54,8 @@ curated:
     Input: Array to slice.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 251619f3b172
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Trim the start and end of single or multi-dimensional arrays

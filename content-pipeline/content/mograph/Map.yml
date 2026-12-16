@@ -60,8 +60,8 @@ curated:
     Array: Numbers or points to rescale.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 1dc29e7e1e30
   prompt_version: '1'
   note: >-
     With Per Axis on, Unit Vector (L2 Norm), L1 Norm and Max Abs divide each axis column by its own

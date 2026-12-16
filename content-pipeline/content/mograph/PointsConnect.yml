@@ -63,8 +63,8 @@ curated:
     ArrayB: The second point array.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e7fa7e5135aa
   connections_source: docsify
   prompt_version: '1'
   note: >-

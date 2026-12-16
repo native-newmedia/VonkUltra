@@ -83,6 +83,6 @@ curated:
     rangeEnd: Last cell that is written when Range Select is on. Minimum 1, default 10.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: a08192263833
   prompt_version: '1'

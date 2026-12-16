@@ -63,6 +63,6 @@ curated:
       it. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 007723ac6c98
   prompt_version: '1'

@@ -7,8 +7,8 @@ legacy_names: []
 curated:
   tagline: Scatter points randomly over the surface of a mesh loaded from a file, URL or text.
   overview: >-
-    vArrayScatterOnMesh reads a mesh and outputs Number of Points points sampled on its triangles. Seed
-    makes the result repeatable and Surface Offset moves points along the surface normal.
+    vArrayScatterOnMesh reads a mesh and outputs Number of Points points sampled on its triangles.
+    Seed makes the result repeatable and Surface Offset moves points along the surface normal.
   description:
     - >-
       The mesh source is set by Input Source: File, URL or Text. File uses the Filename socket, URL
@@ -20,10 +20,12 @@ curated:
       numbers: u = 1 - sqrt(r1), v = sqrt(r1) * (1 - r2), w = sqrt(r1) * r2. This gives a uniform
       distribution over the triangle.
     - >-
-      The random generator is seeded with Random Seed, so the same Random Seed, mesh and Number of Points give the same
-      points. Change Random Seed for a different scatter. Surface Offset moves each point along its
-      triangle normal by that distance; 0 keeps points on the surface.
-    - If the mesh has no triangles, the output is an empty array. Number of Points has a minimum of 2.
+      The random generator is seeded with Random Seed, so the same Random Seed, mesh and Number of
+      Points give the same points. Change Random Seed for a different scatter. Surface Offset moves
+      each point along its triangle normal by that distance; 0 keeps points on the surface.
+    - >-
+      If the mesh has no triangles, the output is an empty array. Number of Points has a minimum of
+      2.
   features:
     - title: Area-weighted sampling
       desc: Triangle choice is proportional to area, so point density is even over the surface.
@@ -62,6 +64,6 @@ curated:
     surfaceoffset: Distance to move each point along the triangle normal. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: da3169d15d06
   prompt_version: '1'

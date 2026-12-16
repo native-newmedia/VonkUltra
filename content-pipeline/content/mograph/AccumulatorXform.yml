@@ -62,6 +62,6 @@ curated:
     Text: Array to sample at each frame.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2bc4ae9642d7
   prompt_version: '1'

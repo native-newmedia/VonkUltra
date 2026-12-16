@@ -90,8 +90,8 @@ curated:
     Scalars: Optional numbers. They feed the Scalar Input source.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c4d47c9bc865
   prompt_version: '1'
   note: >-
     The old text for the colors of stops B, C and D said "stop A". The Array fuse has the data type

@@ -54,6 +54,6 @@ curated:
     TimeSpline: Preview of the curve. Read only.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: bad306aeb584
   prompt_version: '1'

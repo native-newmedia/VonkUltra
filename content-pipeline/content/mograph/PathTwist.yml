@@ -57,8 +57,8 @@ curated:
     PathFramePacket: A packet with a path and frames, for example from vArrayPathFrame.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 174c5e697fc1
   prompt_version: '1'
   note: >-
     Constant mode uses End Twist as the angle on every point, and Start Twist is ignored. If the

@@ -50,6 +50,6 @@ curated:
     Input: Array to test.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b5c160c170c2
   prompt_version: '1'

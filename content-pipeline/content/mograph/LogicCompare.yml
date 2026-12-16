@@ -52,6 +52,6 @@ curated:
     ArrayB: Right side of the comparison.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e47703fcbaf0
   prompt_version: '1'

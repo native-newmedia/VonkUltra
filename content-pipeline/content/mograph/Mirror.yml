@@ -54,6 +54,6 @@ curated:
     KeepOriginal: Outputs the original points followed by the mirrored points when on (default).
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b7c5276af028
   prompt_version: '1'

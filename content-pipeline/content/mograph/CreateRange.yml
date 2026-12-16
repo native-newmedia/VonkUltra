@@ -72,6 +72,6 @@ curated:
     High: Hidden unless Mode Select is Range. Last value of the range. Default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 74c39a350b32
   prompt_version: '1'

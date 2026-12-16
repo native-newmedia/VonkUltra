@@ -63,8 +63,8 @@ curated:
     mul: Distance between neighboring points on every axis. Range -1 to 1, default 0.05.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2ae58e547cd6
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Generate points on cube

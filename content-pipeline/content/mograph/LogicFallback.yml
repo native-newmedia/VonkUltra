@@ -50,6 +50,6 @@ curated:
     Fallback: Array used when Primary is empty.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2669e19ff69e
   prompt_version: '1'

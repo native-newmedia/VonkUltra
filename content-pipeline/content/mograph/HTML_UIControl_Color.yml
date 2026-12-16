@@ -50,8 +50,8 @@ curated:
     brightness: Brightness position of the marker, -1 to 1. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 562d848e0905
   prompt_version: '1'
   note: >-
     The palette loop reads 5 colors while 6 outputs are written, so OutputColor_6 may be empty.

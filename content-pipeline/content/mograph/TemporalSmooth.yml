@@ -52,8 +52,8 @@ curated:
     Input: Animated array to smooth.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c189a4bbdc58
   prompt_version: '1'
   note: >-
     The registered description says "low-pass filter using previous frame data". The previous value

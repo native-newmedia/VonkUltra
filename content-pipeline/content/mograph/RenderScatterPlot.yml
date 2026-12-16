@@ -53,6 +53,6 @@ curated:
     PointSides: Sides of each point.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 6cb6a6bded3e
   prompt_version: '1'

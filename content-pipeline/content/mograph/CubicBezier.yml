@@ -65,11 +65,13 @@ curated:
     CurveMode: >-
       Hidden control. Bezier uses the tension handles, BSpline uses averaged handles. Default
       Bezier.
-    Array_N: Value N of the control point list. Slider -1 to 1, default 0. Only the first Array Length values are read. Up to 24.
+    Array_N: >-
+      Value N of the control point list. Slider -1 to 1, default 0. Only the first Array Length
+      values are read. Up to 24.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 150c9f61dd01
   prompt_version: '1'
   note: >-
     Rewritten against the fuse after fix batch F3 (branch fix/findings-f3 of vonk-ultra-mograph).

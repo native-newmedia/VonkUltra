@@ -71,8 +71,8 @@ curated:
     ScriptValFont: Font array used when Font Select is Use Font Array.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3e00fd4e20b6
   prompt_version: '1'
   note: >-
     Where the outline points enter (the ScriptValtext input) and the OutputValData output were not

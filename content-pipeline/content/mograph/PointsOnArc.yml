@@ -57,8 +57,8 @@ curated:
     mul: Hidden control. Multiplier. Read by the code but not used. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: da8a435100f7
   prompt_version: '1'
   note: >-
     The old text says the arc angles come from an upstream min and max node. The code reads no

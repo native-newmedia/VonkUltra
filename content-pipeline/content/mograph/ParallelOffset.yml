@@ -56,8 +56,8 @@ curated:
     ArrayA: Path points, in order.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2c2568f571e4
   prompt_version: '1'
   note: >-
     Each offset point uses the direction of the segment that starts at that point (the last point

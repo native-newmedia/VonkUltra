@@ -60,6 +60,6 @@ curated:
     scale: Multiplier applied to X and Y after the radius is computed. Minimum 0.001, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 84a1cd3003e4
   prompt_version: '1'

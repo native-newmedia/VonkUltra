@@ -29,7 +29,7 @@ vScriptValPointAttractorSpring takes an array of points and runs one simulation 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Strength (+attract/-repel) | Float | `0.001` | Force at the attractor. Positive pulls, negative pushes. Slider -0.01 to 0.01, default 0.001. |
+| Strength (+attract/-repel) | Float | `0.0` | Force at the attractor. Positive pulls, negative pushes. Slider -0.01 to 0.01, default 0. |
 | Radius | Float | `1.0` | Distance within which the attractor acts. Minimum 0.000001, slider 0.001 to 5, default 1. |
 | Falloff Power | Float | `1.0` | Exponent of the falloff. Minimum 0.01, slider 0.01 to 5, default 1. |
 | Spring Return | Float | `0.1` | Strength of the pull back to the input position. Slider 0 to 1, default 0.1. |
@@ -59,7 +59,7 @@ vScriptValPointAttractorSpring takes an array of points and runs one simulation 
 
 Each frame, every point gets a spring term toward its input position, (home - position) * Spring Return - speed * Spring Return * Spring Bounce, then, if it is inside Radius of the attractor, a push of Strength * (1 - (distance / Radius) ^ Falloff Power) along the line to the attractor. The speed is multiplied by Damping and added to the position. The speed carries over to the next frame, so points can overshoot.
 
-The simulation restarts from the input points on the first frame, when the frame is not the previous one plus 1, when the point count changes, and when Reset Simulation is pressed. The Falloff Guide output is a circle of 65 points around the attractor at Radius. Defaults are Strength 0.001, Radius 1, Spring Return 0.1, Spring Bounce 0.9 and Damping 0.9.
+The simulation restarts from the input points on the first frame, when the frame is not the previous one plus 1, when the point count changes, and when Reset Simulation is pressed. The Falloff Guide output is a circle of 65 points around the attractor at Radius. Defaults are Strength 0, Radius 1, Spring Return 0.1, Spring Bounce 0.9 and Damping 0.9.
 
 </details>
 
@@ -95,5 +95,5 @@ vScriptValCameraProjection.Output -> vScriptValShapeRender.ArrayPoint
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

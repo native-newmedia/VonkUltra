@@ -66,7 +66,7 @@ curated:
     Scale: Multiplier applied to X, Y and Z of every point. Default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 63133b897edc
   prompt_version: '1'
 legacy_text: Convert Wavefront OBJ mesh data into a vArray format

@@ -119,5 +119,5 @@ vJSONPointsOnCircle.Output -> vJSONRenderPathSweep.Profile
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

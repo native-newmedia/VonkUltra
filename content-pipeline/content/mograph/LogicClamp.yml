@@ -52,6 +52,6 @@ curated:
     Input: Array of numbers or points.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 24540aa36b41
   prompt_version: '1'

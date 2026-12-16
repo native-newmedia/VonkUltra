@@ -64,6 +64,6 @@ curated:
     scale: Multiplier applied to X, Y and Z of every point. Minimum 0.001, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 41c186ffc9b4
   prompt_version: '1'

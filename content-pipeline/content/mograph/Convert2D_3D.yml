@@ -53,8 +53,8 @@ curated:
       padded with 0).
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 4d5c641be8aa
   prompt_version: '1'
   note: >-
     The registered description says the node converts a 2D array to a 3D array. The code regroups

@@ -50,8 +50,8 @@ curated:
     ArrayA: Array to inspect.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: bda21e5a5d57
   connections_source: docsify
   prompt_version: '1'
   note: Min and Max for points use X only.

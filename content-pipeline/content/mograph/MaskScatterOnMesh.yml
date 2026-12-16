@@ -97,6 +97,6 @@ curated:
     maskimageinput: Hidden until Mask Source is Image. Image that is read by triangle number.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: f99e9798bd86
   prompt_version: '1'

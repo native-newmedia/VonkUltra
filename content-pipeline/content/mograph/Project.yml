@@ -59,8 +59,8 @@ curated:
     Points: Points to project.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 48cddd1acd29
   prompt_version: '1'
   note: >-
     The control Plane Z is the plane position for Plane Z, Plane X and Plane Y. For Plane X the code

@@ -75,5 +75,5 @@ vJSONConvert2D_3D.Output -> vJSONTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

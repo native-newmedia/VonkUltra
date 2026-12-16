@@ -52,8 +52,8 @@ curated:
     in_array: Array to repeat.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d624b74405d6
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Append Array to an array

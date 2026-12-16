@@ -83,7 +83,7 @@ curated:
     MeshPacket: Vertices and faces from RenderSweepProfile.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c5f080241140
   prompt_version: '1'
   note: Packet format checked against RenderSweepProfile output (vertices, faces); not run in Fusion.

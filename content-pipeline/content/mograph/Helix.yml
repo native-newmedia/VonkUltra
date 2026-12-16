@@ -11,17 +11,17 @@ curated:
     count, radius, pitch and turns set the shape.
   description:
     - >-
-      The node spaces Number of Points points evenly along the helix. For point i of n, the parameter t
-      is i / (n - 1). The angle is the start angle plus t * turns * 360 degrees, X is radius *
-      cos(angle), Y is radius * sin(angle) and Z is t * turns * pitch.
+      The node spaces Number of Points points evenly along the helix. For point i of n, the
+      parameter t is i / (n - 1). The angle is the start angle plus t * turns * 360 degrees, X is
+      radius * cos(angle), Y is radius * sin(angle) and Z is t * turns * pitch.
     - >-
       With the defaults (100 points, radius 1, pitch 0.1, 2 turns, start angle 0) the node outputs a
       flat-looking coil that rises 0.2 units along Z in total. Pitch is the Z distance covered by
       one full turn, so the total height is pitch * turns.
     - >-
       Number of Points is limited to 2 or more and Turns to 0.01 or more. Points are spread over the
-      whole curve, so raising Turns without raising Number of Points makes the spacing between points
-      larger and the coil coarser.
+      whole curve, so raising Turns without raising Number of Points makes the spacing between
+      points larger and the coil coarser.
     - >-
       The output is a point array. Connect it to vArrayCameraProjection to project it into 2D, then
       to vArrayShapeRender to draw it, or feed it to the Modify nodes first.
@@ -60,6 +60,6 @@ curated:
     startAngle: Angle of the first point, in degrees. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 06562af1ac28
   prompt_version: '1'

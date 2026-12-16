@@ -48,6 +48,6 @@ curated:
     Input: Mask to invert.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 1fd4f315bdaa
   prompt_version: '1'

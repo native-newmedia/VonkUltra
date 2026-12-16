@@ -57,6 +57,6 @@ curated:
     LineAlpha: Color for the line.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 9cb62312a6c8
   prompt_version: '1'

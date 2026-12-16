@@ -64,6 +64,6 @@ curated:
     AxisAlpha: Color for the grid.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 5cac95700ee0
   prompt_version: '1'

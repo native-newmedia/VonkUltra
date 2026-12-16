@@ -64,7 +64,7 @@ curated:
     High: Last gradient color used. Default 5.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 8330c9b5ed30
   prompt_version: '1'
   note: The Shape output is never set in Process.

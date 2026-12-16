@@ -130,5 +130,5 @@ vJSONCustom2DShapes.Output -> vJSONRenderAsset.ScriptValShape
 </div>
 
 {/*
-Rendered from content-pipeline record (ai).
+Rendered from content-pipeline record (reviewed).
 */}

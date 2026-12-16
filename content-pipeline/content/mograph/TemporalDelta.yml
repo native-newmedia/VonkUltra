@@ -58,6 +58,6 @@ curated:
     Input: Animated array to compare.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c740e0fcf3b1
   prompt_version: '1'

@@ -49,6 +49,6 @@ curated:
     Input: Array to count. Elements above 0 are counted.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 96fcd6303940
   prompt_version: '1'

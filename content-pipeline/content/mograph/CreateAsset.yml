@@ -79,8 +79,8 @@ curated:
     Matrix: 4x4 matrix as JSON text. Its list of numbers is stored in the asset.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ace64503aadf
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Create a ScriptVal based 3D asset from Edge, Point, and vMatrix data

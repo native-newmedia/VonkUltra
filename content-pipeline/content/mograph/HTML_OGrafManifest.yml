@@ -50,6 +50,6 @@ curated:
     UpdateEnd: Frame at which UPDATE ends. Default 130.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 26bf151ee3eb
   prompt_version: '1'

@@ -148,8 +148,8 @@ curated:
     JSONTextGroups: Group sizes used by Connect Text Groups.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 47217a2f0985
   prompt_version: '1'
   note: >-
     Several color rows in the old text said "Color for the line" for dot and shape colors and are

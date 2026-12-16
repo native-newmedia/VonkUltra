@@ -78,7 +78,7 @@ curated:
     JSONUVEdges: Array of UV index lists. Written as primvars:st:indices.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e58838170918
   prompt_version: '1'
 legacy_text: Convert a Fusion ScriptVal object into OpenUSD ASCII Text

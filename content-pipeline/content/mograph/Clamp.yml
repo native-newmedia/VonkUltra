@@ -55,6 +55,6 @@ curated:
     AutoSwap: Exchanges Min and Max when Min is larger. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 46735b7e312f
   prompt_version: '1'

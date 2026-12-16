@@ -96,8 +96,8 @@ curated:
     Scale.X: Hidden control. Scale in X, also used for Z, when Lock X/Y is off. Default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b826528b45ef
   prompt_version: '1'
   note: >-
     The JSON font format was inferred from the code and no font file was checked. Sample Points

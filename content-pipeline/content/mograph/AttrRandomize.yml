@@ -63,6 +63,6 @@ curated:
     MaskZ: Offsets Z when checked (default). XYZ mode only.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 306348b141cc
   prompt_version: '1'

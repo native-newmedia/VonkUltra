@@ -72,6 +72,6 @@ curated:
       only when Include Caps is on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: a3cf23f2a3b9
   prompt_version: '1'

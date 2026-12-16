@@ -60,8 +60,8 @@ curated:
     ShowScaleInput: Shows or hides the scale connection points. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 9c1ba5c0bd99
   connections_source: docsify
   prompt_version: '1'
   note: Connection example with Matrix 1 uses a socket id that contains a space.

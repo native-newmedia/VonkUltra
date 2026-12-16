@@ -70,8 +70,8 @@ curated:
     CustomShape: Shapes used when Select Shape is Custom. Cells use them in order.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 1cb57071617d
   prompt_version: '1'
   note: >-
     The OutputData socket is registered but never set in Process. Select Fill = Fill draws nothing

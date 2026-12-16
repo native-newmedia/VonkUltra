@@ -58,8 +58,8 @@ curated:
     DeleteSingles: Removes points that have no neighbour within the threshold when on. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 8bf657c5f7b6
   prompt_version: '1'
   note: >-
     A cluster smaller than Minimum Cluster Size is removed from the output, so points are lost when

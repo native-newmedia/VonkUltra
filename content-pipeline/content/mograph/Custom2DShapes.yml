@@ -61,8 +61,8 @@ curated:
     Rotate.Y: Rotation about Y in degrees. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 72832eb5ba8a
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Dynamically create 2D Shape elements

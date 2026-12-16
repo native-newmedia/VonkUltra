@@ -58,8 +58,8 @@ curated:
     ReverseStart: Flips the starting direction of the zigzag. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e4bad5e5b99c
   prompt_version: '1'
   note: >-
     The node has no input. It builds edge lists from Number X and Number Y alone, with 1-based point

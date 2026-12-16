@@ -103,8 +103,8 @@ curated:
     ScriptValShape: Custom shapes drawn at the dots. Optional.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d3c961748cfc
   connections_source: docsify
   prompt_version: '1'
   note: >-

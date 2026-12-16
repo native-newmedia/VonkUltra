@@ -52,6 +52,6 @@ curated:
     ArrayB: Points used elsewhere.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 112a73a10202
   prompt_version: '1'

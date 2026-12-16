@@ -73,8 +73,8 @@ curated:
     Filters: Applies a band filter, 20 to 300 Hz, 300 Hz to 3 kHz or 3 to 20 kHz, to the values.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 1dfda6a2ca10
   connections_source: docsify
   prompt_version: '1'
   note: >-

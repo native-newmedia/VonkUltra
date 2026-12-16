@@ -60,8 +60,8 @@ curated:
     Rotate.Y: Rotation about Y in degrees. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b6749c647bb8
   connections_source: docsify
   prompt_version: '1'
   note: >-

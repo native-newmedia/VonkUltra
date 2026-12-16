@@ -53,8 +53,8 @@ curated:
     Input: Array to test.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: df05ab05f206
   prompt_version: '1'
   note: >-
     The registered description and the info label say "1 if all elements are non-zero". The code

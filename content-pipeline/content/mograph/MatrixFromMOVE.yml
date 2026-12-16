@@ -60,8 +60,8 @@ curated:
     ShowInput: Shows or hides the timing controls. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ceafe224c698
   connections_source: docsify
   prompt_version: '1'
   note: >-

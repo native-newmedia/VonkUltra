@@ -103,8 +103,8 @@ curated:
     ScriptValShape: Custom shapes drawn at the dots. Optional.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: cb5aff242525
   connections_source: docsify
   prompt_version: '1'
   note: Fade Color and the exact UV Snapshot output were not traced. Not run in Fusion.

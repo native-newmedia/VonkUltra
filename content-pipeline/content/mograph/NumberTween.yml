@@ -60,8 +60,8 @@ curated:
     ShowInput: Shows or hides the inputs. Default on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d720a990625e
   connections_source: docsify
   prompt_version: '1'
   note: >-

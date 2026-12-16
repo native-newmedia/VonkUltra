@@ -64,8 +64,8 @@ curated:
     ScriptValUVEdges2: UV edges of mesh 2.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 434f0f37ef54
   connections_source: docsify
   prompt_version: '1'
   note: >-

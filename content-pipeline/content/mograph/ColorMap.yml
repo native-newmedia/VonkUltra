@@ -77,8 +77,8 @@ curated:
     Scalars: Optional numbers. They feed the Scalar Input source.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 75704f80191b
   prompt_version: '1'
   note: >-
     The old texts for Red B, Green B, Blue B and Alpha B said "color A". The Array fuse has the data

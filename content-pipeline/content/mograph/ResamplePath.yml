@@ -59,8 +59,8 @@ curated:
     Points: Ordered path points.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7f7f45a50e52
   prompt_version: '1'
   note: >-
     Interp Steps is used only for Catmull-Rom, B-Spline and Cardinal. With Linear the path is not

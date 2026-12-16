@@ -76,8 +76,8 @@ curated:
     text: Text input.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 64edb8e0d32a
   connections_source: docsify
   prompt_version: '1'
   note: >-

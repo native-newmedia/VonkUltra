@@ -73,12 +73,14 @@ curated:
     canvasB: Blue level of the image the node creates. Range 0 to 1, default 0.08.
     resetPath_N: Button that resets path N.
     override_N: Uses the Count of path N instead of Point Count when on. Default off.
-    overrideCount_N: Number of points taken from path N when Override Count is on. Minimum 2, slider up to 1000, default 64.
+    overrideCount_N: >-
+      Number of points taken from path N when Override Count is on. Minimum 2, slider up to 1000,
+      default 64.
     overrideClosed_N: Treats path N as closed when on. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 56f8c83fcd25
   prompt_version: '1'
   note: >-
     The per-path controls resetPath_N, override_N, overrideCount_N and overrideClosed_N are built in

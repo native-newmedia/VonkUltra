@@ -53,8 +53,8 @@ curated:
     FontSize: Size stored in every entry. Slider 0.01 to 1, default 0.1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 16bf70a39782
   prompt_version: '1'
   note: >-
     Output is a ScriptVal object in all three families. The socket names and consumers in the

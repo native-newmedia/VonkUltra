@@ -85,8 +85,8 @@ curated:
     Shear.Y: Hidden control. It is not used in the calculation. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3f66fc27b1d3
   prompt_version: '1'
   note: >-
     Case, Justification, RotOrder and the Shear controls are read or shown but do not change the

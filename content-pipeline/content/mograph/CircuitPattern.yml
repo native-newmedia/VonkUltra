@@ -83,8 +83,8 @@ curated:
     JSONCustomShape: Shape used when Input Source is Custom.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: bc92f56bbdb5
   prompt_version: '1'
   note: >-
     Pattern logic (how points are joined and which lines get pulses) was not traced in detail; text

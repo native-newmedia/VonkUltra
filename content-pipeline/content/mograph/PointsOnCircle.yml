@@ -13,17 +13,17 @@ curated:
     Radius and Round Segments set the circle and Rotate Amount turns it.
   description:
     - >-
-      The node places one point every 360 / Round Segments degrees, starting at the Rotate Amount angle. The
-      first point is at radius * (cos, sin) of that angle. All points have Z = 0.
+      The node places one point every 360 / Round Segments degrees, starting at the Rotate Amount
+      angle. The first point is at radius * (cos, sin) of that angle. All points have Z = 0.
     - >-
       Close Path is on by default. It appends a copy of the first point at the end of the array, so
-      a line or path drawn through the points returns to its start. Turn it off to get exactly
-      Round Segments points.
+      a line or path drawn through the points returns to its start. Turn it off to get exactly Round
+      Segments points.
     - >-
-      Round Segments is an integer with a minimum of 3. Rotate Amount accepts -360 to 360 degrees. Rounds and
-      Point Offset are hidden controls (not shown in the Inspector). Rounds adds extra passes: the
-      number of generated points is floor(Round Segments * (Rounds + 1)). Point Offset scales the angle
-      step by (1 + offset). Both default to 0, which gives a single ring.
+      Round Segments is an integer with a minimum of 3. Rotate Amount accepts -360 to 360 degrees.
+      Rounds and Point Offset are hidden controls (not shown in the Inspector). Rounds adds extra
+      passes: the number of generated points is floor(Round Segments * (Rounds + 1)). Point Offset
+      scales the angle step by (1 + offset). Both default to 0, which gives a single ring.
     - >-
       The output is a point array. Connect it to vArrayCameraProjection and vArrayShapeRender to
       draw it, or use it as the base for the Modify nodes.
@@ -63,11 +63,11 @@ curated:
     rotateamount: Rotation of the ring in degrees, -360 to 360. Default 0.
     ClosePath: When on, the first point is appended at the end of the array. On by default.
     rounds: >-
-      Hidden. Extra passes around the circle. The point count is floor(Round Segments * (Rounds + 1)).
-      Default 0.
+      Hidden. Extra passes around the circle. The point count is floor(Round Segments * (Rounds +
+      1)). Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d850ec7d8e53
   prompt_version: '1'
 legacy_text: Generate points on Array circle

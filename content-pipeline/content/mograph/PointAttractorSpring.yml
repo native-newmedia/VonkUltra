@@ -21,7 +21,7 @@ curated:
       The simulation restarts from the input points on the first frame, when the frame is not the
       previous one plus 1, when the point count changes, and when Reset Simulation is pressed. The
       Falloff Guide output is a circle of 65 points around the attractor at Radius. Defaults are
-      Strength 0.001, Radius 1, Spring Return 0.1, Spring Bounce 0.9 and Damping 0.9.
+      Strength 0, Radius 1, Spring Return 0.1, Spring Bounce 0.9 and Damping 0.9.
   features:
     - title: Persistent speed
       desc: Speed is kept from frame to frame, so points overshoot and settle.
@@ -51,7 +51,7 @@ curated:
     - name: vArrayTemporalSolverStep
       desc: Runs a temporal feedback solver step on an Array.
   params:
-    Strength: Force at the attractor. Positive pulls, negative pushes. Slider -0.01 to 0.01, default 0.001.
+    Strength: Force at the attractor. Positive pulls, negative pushes. Slider -0.01 to 0.01, default 0.
     Radius: Distance within which the attractor acts. Minimum 0.000001, slider 0.001 to 5, default 1.
     FalloffPower: Exponent of the falloff. Minimum 0.01, slider 0.01 to 5, default 1.
     Spring: Strength of the pull back to the input position. Slider 0 to 1, default 0.1.
@@ -71,8 +71,8 @@ curated:
     ArrayA: Points to simulate.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 49a36b921004
   prompt_version: '1'
   note: >-
     The simulation keeps its state between frames, but only while the frames are rendered one after

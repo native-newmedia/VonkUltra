@@ -58,6 +58,6 @@ curated:
     Profile: The profile points.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c36bbadf89e9
   prompt_version: '1'

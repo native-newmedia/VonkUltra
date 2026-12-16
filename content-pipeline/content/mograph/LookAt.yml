@@ -67,8 +67,8 @@ curated:
     Targets: Optional target points, one per input point. Used when Per-Point Target is on.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: fcbf94c5f680
   prompt_version: '1'
   note: >-
     Forward Axis does not rotate a basis. It re-maps the components of the direction vector (+Z

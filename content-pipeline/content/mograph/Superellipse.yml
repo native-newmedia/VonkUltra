@@ -67,6 +67,6 @@ curated:
     scale: Multiplier applied to X and Y before rotation. Minimum 0.001, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b35a20210a46
   prompt_version: '1'

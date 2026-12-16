@@ -52,6 +52,6 @@ curated:
     DataB: Second data branch to keep cooking.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d3de89fa0c5d
   prompt_version: '1'

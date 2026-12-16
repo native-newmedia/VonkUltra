@@ -104,8 +104,8 @@ curated:
     PosArray: A flat list of numbers, three per copy, added to the copy positions.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 327e499fd577
   prompt_version: '1'
   note: >-
     The Translate, Scale and Rotation controls are totals reached at the last copy; copy j gets the

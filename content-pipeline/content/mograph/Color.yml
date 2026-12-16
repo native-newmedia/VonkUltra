@@ -74,8 +74,8 @@ curated:
     JSONPoint: Points to color.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: cb11e6f68a41
   prompt_version: '1'
   note: >-
     Color mapping by range with Blend above 0 reads colors by index [1], [2], [3] while the colors

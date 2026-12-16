@@ -75,6 +75,6 @@ curated:
       set to 5.7 for Rossler.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e26e2b499164
   prompt_version: '1'

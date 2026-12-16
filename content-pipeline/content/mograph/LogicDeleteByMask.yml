@@ -55,6 +55,6 @@ curated:
     Mask: Mask array. A value above 0 counts as set.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: d20599a4f87a
   prompt_version: '1'

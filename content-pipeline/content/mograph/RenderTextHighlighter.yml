@@ -84,8 +84,8 @@ curated:
     Ver_Justification: Top, Center or Bottom. Top moves the text down by a quarter of Height.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: bd3c87344e1e
   prompt_version: '1'
   note: >-
     Width and Height only offset the text position; no word wrapping is done. The range always wraps

@@ -56,8 +56,8 @@ curated:
     ScriptValN: Asset input N. A new input appears when the last one is connected.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ffeb371a1243
   prompt_version: '1'
   note: Connection examples use asset tools without checking their sockets in Fusion.
 legacy_text: Dynamically join ScriptVal Asset elements into one table

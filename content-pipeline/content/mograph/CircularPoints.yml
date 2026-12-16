@@ -77,8 +77,8 @@ curated:
     PointOffsetZ: Hidden control. Z distance added per point. Default 0.1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 9f3d8d1ca4cf
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Distributes points in circular form

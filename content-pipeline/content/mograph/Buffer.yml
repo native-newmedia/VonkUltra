@@ -58,7 +58,7 @@ curated:
     High: Upper limit of the range. Default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3640c8a35f82
   prompt_version: '1'
 legacy_text: FIFO (first in first out) in an array

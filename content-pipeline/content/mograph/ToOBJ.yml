@@ -68,8 +68,8 @@ curated:
     ScriptValUVEdges: Array of UV index lists, matched to the entries of the Edges array.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 021798706b3b
   connections_source: docsify
   prompt_version: '1'
   note: The node builds its text only. It does not write a file.

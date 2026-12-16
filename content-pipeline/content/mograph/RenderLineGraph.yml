@@ -65,6 +65,6 @@ curated:
     MarginRight: Space right of the chart.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 01ccf7cb8c96
   prompt_version: '1'

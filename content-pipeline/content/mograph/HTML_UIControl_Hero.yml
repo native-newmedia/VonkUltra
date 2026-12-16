@@ -48,7 +48,7 @@ curated:
     Scroll: Rotates the list of preview images. Minimum 0, default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 0dde766dd489
   prompt_version: '1'
   note: Layout (one large and several small images) read from the code only; not seen in Fusion.

@@ -58,8 +58,8 @@ curated:
       Path.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e89037456c57
   prompt_version: '1'
   note: >-
     Close Path always returns a point list. A path counts as closed when the first and last points

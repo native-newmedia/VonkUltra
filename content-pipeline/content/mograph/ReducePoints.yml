@@ -58,8 +58,8 @@ curated:
     ArrayA: Points to reduce.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 89d0c43fff46
   connections_source: docsify
   prompt_version: '1'
 legacy_text: >-

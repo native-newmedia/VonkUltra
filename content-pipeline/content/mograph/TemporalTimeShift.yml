@@ -51,6 +51,6 @@ curated:
     Input: Animated array.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: dc663e6b7f7f
   prompt_version: '1'

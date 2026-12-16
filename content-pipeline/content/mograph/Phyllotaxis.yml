@@ -57,8 +57,8 @@ curated:
     _rotation: Angle added per point, in radians. Default 0. The golden angle is about 2.39996.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 567a8a2f8f35
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Generate points on Phyllotaxis

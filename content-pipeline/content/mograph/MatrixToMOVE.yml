@@ -55,8 +55,8 @@ curated:
     Matrix1: Matrix sampled at each frame.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: bd6bfb3a1d92
   connections_source: docsify
   prompt_version: '1'
   note: Control ID "ExportRotation " has a trailing space in the fuse.

@@ -54,7 +54,7 @@ curated:
     ArrayA: Points of the path.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: b9ae7d7563eb
   prompt_version: '1'
   note: The registered description says "2D path smoothing". The code works on points with X, Y and Z.

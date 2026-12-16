@@ -53,8 +53,8 @@ curated:
     ArrayA: Array to convert.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 23328d2097b6
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Convert an Array into XYZ ASCII Text

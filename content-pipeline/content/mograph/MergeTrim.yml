@@ -4,44 +4,49 @@ tools:
   ScriptVal: vScriptValMergeTrim
   JSON: vJSONMergeTrim
 legacy_names:
-- vArrayMerge
+  - vArrayMerge
 curated:
   tagline: Joins arrays, then trims, thins and optionally reverses the result.
-  overview: Concatenates the connected inputs and applies Trim Start, Trim End, Every Nth and Reverse
-    in that order.
+  overview: >-
+    Concatenates the connected inputs and applies Trim Start, Trim End, Every Nth and Reverse in
+    that order.
   description:
-  - MergeTrim joins its inputs in socket order into one array. A new input appears when the last one is
-    connected, up to 64. The joined array is then processed in four steps.
-  - Trim Start removes that many entries from the start and Trim End removes that many from the end (both
-    default 0, slider to 32). Every Nth keeps the first entry and every Nth after it (default 1 keeps
-    all). Reverse flips the order of what is left.
-  - Nested arrays in the inputs are flattened before trimming. Use AppendGroup when no trimming is wanted.
-    The ScriptVal and JSON versions give the same results; only the socket data type differs.
+    - >-
+      MergeTrim joins its inputs in socket order into one array. A new input appears when the last
+      one is connected, up to 64. The joined array is then processed in four steps.
+    - >-
+      Trim Start removes that many entries from the start and Trim End removes that many from the
+      end (both default 0, slider to 32). Every Nth keeps the first entry and every Nth after it
+      (default 1 keeps all). Reverse flips the order of what is left.
+    - >-
+      Nested arrays in the inputs are flattened before trimming. Use AppendGroup when no trimming is
+      wanted. The ScriptVal and JSON versions give the same results; only the socket data type
+      differs.
   features:
-  - title: Dynamic inputs
-    desc: Up to 64 inputs.
-  - title: Trim
-    desc: Remove entries from either end.
-  - title: Every Nth
-    desc: Keeps one entry in N.
-  - title: Reverse
-    desc: Flips the final order.
+    - title: Dynamic inputs
+      desc: Up to 64 inputs.
+    - title: Trim
+      desc: Remove entries from either end.
+    - title: Every Nth
+      desc: Keeps one entry in N.
+    - title: Reverse
+      desc: Flips the final order.
   connections:
-  - label: Join and drop the first point
-    lines:
-    - vArrayPointsOnGrid.Output -> vArrayMergeTrim.Array1
-    - vArrayMergeTrim.Output -> vArrayCameraProjection.ArrayA
-  - label: Thin a list
-    lines:
-    - vArrayMergeTrim.Output -> vArrayShapeRender.ArrayPoint
+    - label: Join and drop the first point
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayMergeTrim.Array1
+        - vArrayMergeTrim.Output -> vArrayCameraProjection.ArrayA
+    - label: Thin a list
+      lines:
+        - vArrayMergeTrim.Output -> vArrayShapeRender.ArrayPoint
   difficulty: Beginner
   related:
-  - name: vArrayAppendGroup
-    desc: Joins without trimming.
-  - name: vArraySlicer
-    desc: Takes a range by index.
-  - name: vArrayReducePoints
-    desc: Thins points by distance.
+    - name: vArrayAppendGroup
+      desc: Joins without trimming.
+    - name: vArraySlicer
+      desc: Takes a range by index.
+    - name: vArrayReducePoints
+      desc: Thins points by distance.
   params:
     Which: Number of inputs in use. Minimum 1, grows as inputs are connected.
     Array1: First array. More inputs appear as the last one is connected.
@@ -52,6 +57,6 @@ curated:
     ArrayN: Array input N. A new input appears when the last one is connected. Up to 64 inputs.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 377459e1811d
   prompt_version: '1'

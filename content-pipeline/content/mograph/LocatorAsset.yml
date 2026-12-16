@@ -70,8 +70,8 @@ curated:
       matrix is stored.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7feaead49531
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Create a ScriptVal based 3D locator cursor asset

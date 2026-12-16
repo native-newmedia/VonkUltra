@@ -86,8 +86,8 @@ curated:
     JSONpath: Path as an array of XYZ points.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 90ae13f5ae15
   prompt_version: '1'
   note: >-
     The effect of Horizontal and Vertical Adjustment, Position and the box controls was not traced.

@@ -75,6 +75,6 @@ curated:
     resetPath: Button that clears the drawn path.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 990d7147ec97
   prompt_version: '1'

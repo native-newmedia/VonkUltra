@@ -61,7 +61,7 @@ curated:
     numz: Number of points along Z. Range 1 to 100, default 1.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: c469650e97d0
   prompt_version: '1'
 legacy_text: Generate points on Array Grid

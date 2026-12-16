@@ -78,8 +78,8 @@ curated:
     Scalars: Optional numbers. They feed the Scalar Input source.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 7ed45216312f
   prompt_version: '1'
   note: >-
     The output is a list of numbers, or points when Output Mode is not Weights Only and Points are

@@ -53,6 +53,6 @@ curated:
     MaskB: Second mask. A value above 0 counts as set.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 873d47f2efa7
   prompt_version: '1'

@@ -70,8 +70,8 @@ curated:
     imageInput: Image whose pixels are tested.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: baaf689eac00
   prompt_version: '1'
   note: >-
     Image orientation was not tested in Fusion. X runs from +0.5 at pixel column 0 to -0.5 at the

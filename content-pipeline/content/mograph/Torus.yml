@@ -72,6 +72,6 @@ curated:
       short. Default off.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 40a70f1e68e0
   prompt_version: '1'

@@ -53,6 +53,6 @@ curated:
     zoffset: Z value assigned to all points. Default 0.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 1f49bf3843b8
   prompt_version: '1'

@@ -70,6 +70,6 @@ curated:
     Input: Array of points to copy. Without it, one point at the Fallback Radius is used.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: e41c1c95d8c7
   prompt_version: '1'

@@ -55,6 +55,6 @@ curated:
     Input: Array of numbers or points to test.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 4913bf06e494
   prompt_version: '1'

@@ -66,8 +66,8 @@ curated:
     JSONPath: Path as JSON text with an array of points, all 2D or all 3D, at least 2.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 9b17f66bc775
   connections_source: docsify
   prompt_version: '1'
   note: >-

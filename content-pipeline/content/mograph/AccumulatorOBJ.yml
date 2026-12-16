@@ -56,8 +56,8 @@ curated:
     Edges1: Edge index lists to sample at each frame.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 81dd297ca507
   connections_source: docsify
   prompt_version: '1'
 legacy_text: Temporally concatenate Wavefront OBJ geometry with edge and point array elements

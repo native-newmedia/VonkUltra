@@ -72,6 +72,6 @@ curated:
     scaleFactor: Multiplier applied to X, Y and Z. Range 0 to 1, default 0.5.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ce9688afbdcd
   prompt_version: '1'

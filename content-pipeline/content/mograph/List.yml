@@ -60,11 +60,13 @@ curated:
     packto: Number of values in each entry, X, X Y or X Y Z. Default X.
     reversearray: Reverses the order of the entries. Default off.
     ShowInput: Shows or hides a connection point on the Array Length control. Default on.
-    Array_N: Value N of the list. Slider -1 to 1, default 0. Only the first Array Length values are read. Up to 24.
+    Array_N: >-
+      Value N of the list. Slider -1 to 1, default 0. Only the first Array Length values are read.
+      Up to 24.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 8418073c8848
   prompt_version: '1'
   note: >-
     The 24 value controls are built in a loop (Array_1 to Array_24) and are not listed as

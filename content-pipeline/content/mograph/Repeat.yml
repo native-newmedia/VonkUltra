@@ -57,6 +57,6 @@ curated:
     Input: Points to repeat.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 2a96ca3a0906
   prompt_version: '1'

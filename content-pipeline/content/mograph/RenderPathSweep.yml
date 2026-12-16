@@ -91,7 +91,7 @@ curated:
     Width: Optional width per path point.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 587f39058bd3
   prompt_version: '1'
   note: Fill, wire and path colors and the Adaptive preview rule were not traced.

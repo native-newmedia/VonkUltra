@@ -57,6 +57,6 @@ curated:
     subdivision: Number of times each triangle is split into four. Range 0 to 5, default 2.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 194671ada3f2
   prompt_version: '1'

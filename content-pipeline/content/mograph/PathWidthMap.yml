@@ -59,8 +59,8 @@ curated:
     Scalars: One number per path point for Scalar Input.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 0c923a04ea5e
   prompt_version: '1'
   note: >-
     With Scalar Input the numbers are used as they are and are not rescaled; they are clamped to 0

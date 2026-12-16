@@ -63,8 +63,8 @@ curated:
     JSONPoints: JSON family. Points to trim.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: 3018c4600f42
   prompt_version: '1'
   note: >-
     The bounding box comes from the raw Mesh Points list (or from the Bounds Array), not from the
