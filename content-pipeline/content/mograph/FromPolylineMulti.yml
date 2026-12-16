@@ -71,6 +71,10 @@ curated:
     canvasR: Red level of the image the node creates. Range 0 to 1, default 0.05.
     canvasG: Green level of the image the node creates. Range 0 to 1, default 0.05.
     canvasB: Blue level of the image the node creates. Range 0 to 1, default 0.08.
+    resetPath_N: Button that resets path N.
+    override_N: Uses the Count of path N instead of Point Count when on. Default off.
+    overrideCount_N: Number of points taken from path N when Override Count is on. Minimum 2, slider up to 1000, default 64.
+    overrideClosed_N: Treats path N as closed when on. Default off.
 status:
   source: ai
   state: ai

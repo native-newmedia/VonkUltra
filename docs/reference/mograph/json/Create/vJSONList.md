@@ -31,6 +31,7 @@ vJSONList has no input and outputs an array built from up to 24 number controls.
 |---|---|---|---|
 | Array Length | Integer | `1` | Number of value controls that are read. Range 0 to 24, default 1. Rounded down to an even number for X Y and to a multiple of 3 for X Y Z. |
 | Pack To: | Dropdown | `X` | Number of values in each entry, X, X Y or X Y Z. Default X. |
+| [ N ] | Float | `0` | Value N of the list. Slider -1 to 1, default 0. Only the first Array Length values are read. Up to 24. |
 | Reverse Array | Integer | `0.0` | Reverses the order of the entries. Default off. |
 | Show Input | Integer | `1.0` | Shows or hides a connection point on the Array Length control. Default on. |
 

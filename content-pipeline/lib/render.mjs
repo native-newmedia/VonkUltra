@@ -1,7 +1,7 @@
 // Page renderer: record (content/*.yml) + current fuse -> Docusaurus MDX page.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseFuse, shouldSkipParam, paramType, formatDefault } from './extract.mjs';
+import { parseFuse, shouldSkipParam, paramType, formatDefault, dynamicPattern } from './extract.mjs';
 
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const mdx = (s) => String(s ?? '').replace(/</g, '&lt;').replace(/\{/g, '&#123;').replace(/\}/g, '&#125;');
@@ -39,12 +39,15 @@ function socketDesc(p) {
 
 export function paramRows(fuseFile, record) {
   const out = [];
+  const seen = new Set();
   for (const p of parseFuse(fuseFile, '', '').params) {
-    if (shouldSkipParam(p) || p.dynamic) continue;
+    if (shouldSkipParam(p)) continue;
+    const id = p.dynamic ? dynamicPattern(p.idExpr) : p.id;
+    if (p.dynamic) { if (seen.has(id)) continue; seen.add(id); }
     const type = paramType(p);
     out.push({
-      id: p.id, label: p.label || p.id, type, def: formatDefault(p, type),
-      desc: record.curated.params?.[p.id] || socketDesc(p),
+      id, label: p.dynamic ? dynamicPattern(p.labelExpr) : p.label || p.id, type, def: p.dynamic && /\bi\b/.test(String(p.INP_Default)) ? 'Varies by N' : formatDefault(p, type),
+      desc: record.curated.params?.[id] || socketDesc(p),
     });
   }
   return out;

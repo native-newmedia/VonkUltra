@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vArrayMergeAsset
-description: "Dynamically join Array Asset elements from JSON text payload into one table."
+description: "Join asset tables from several inputs into one list."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayMergeAsset
 
-Dynamically join Array Asset elements from JSON text payload into one table.
+Join asset tables from several inputs into one list.
 
 <div className="node-badge-row">
   <span className="node-badge">Mograph / Array</span>
@@ -22,6 +22,8 @@ Dynamically join Array Asset elements from JSON text payload into one table.
   <img src="/VonkUltra/img/reference/mograph/array/vArrayMergeAsset.png" alt="vArrayMergeAsset node" />
 </div>
 
+Collects the assets of all connected inputs into one output list. The Info list shows vertex and face counts per asset.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
@@ -30,27 +32,11 @@ Dynamically join Array Asset elements from JSON text payload into one table.
 | Input 1 | DATATYPE | `—` | — |
 | Display Lines | Integer | `20` | Number of rows shown in the Info list. |
 | Info | ScriptVal | `—` | Read-only geometry statistics of the connected assets. |
-| "Input " .. i | Text | `—` | — |
+| Input N | Text | `—` | Asset input N. A new input appears when the last one is connected. Up to 64 inputs. |
 
-<details>
-<summary>+1 more parameters</summary>
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| "Input " .. (inp_nr + 1) | Text | `—` | — |
 
-</details>
-
-## Related Nodes
-
-<div className="node-chip-row">
-  <a className="node-chip" href="./vArrayAppend">vArrayAppend</a>
-  <a className="node-chip" href="./vArrayAppendGroup">vArrayAppendGroup</a>
-  <a className="node-chip" href="./vArrayDataComposite">vArrayDataComposite</a>
-  <a className="node-chip" href="./vArrayFontArray">vArrayFontArray</a>
-</div>
 
 {/*
-Generated page — node: vArrayMergeAsset (Array/Utility).
-Source: fuse vArrayMergeAsset.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (imported). Some parameter text is pending.
 */}

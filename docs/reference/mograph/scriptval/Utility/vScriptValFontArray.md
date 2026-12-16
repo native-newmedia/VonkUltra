@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vScriptValFontArray
-description: "Return multiple font measurements as a Fusion ScriptVal object"
+description: "Build a table of fonts with style, size and probability."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFontArray
 
-Return multiple font measurements as a Fusion ScriptVal object
+Build a table of fonts with style, size and probability.
 
 <div className="node-badge-row">
   <span className="node-badge">Mograph / ScriptVal</span>
@@ -22,26 +22,21 @@ Return multiple font measurements as a Fusion ScriptVal object
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValFontArray.png" alt="vScriptValFontArray node" />
 </div>
 
+Collects up to 6 fonts. Each enabled font is written to a ScriptVal table with its style, size and probability, which downstream tools use to pick fonts.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Font Size | Float | `0.1` | — |
-| "Enable Font " .. i | Float | `(i == 1) and 1 or 0` | — |
-| "Font " .. i | Text | `—` | — |
-| "Style " .. i | Text | `—` | — |
-| "Probability " .. i | Float | `0.0` | — |
+| Enable Font N | Float | `Varies by N` | Includes font N in the output when on. On for font 1, off for the others. Up to 6 fonts. |
+| Font N | Text | `—` | Font name for font N. |
+| Style N | Text | `—` | Font style file for font N. |
+| Probability N | Float | `0.0` | Probability weight stored with font N in the output. Slider 0 to 1, default 0. |
 
-## Related Nodes
 
-<div className="node-chip-row">
-  <a className="node-chip" href="./vScriptValAppend">vScriptValAppend</a>
-  <a className="node-chip" href="./vScriptValAppendGroup">vScriptValAppendGroup</a>
-  <a className="node-chip" href="./vScriptValDataComposite">vScriptValDataComposite</a>
-  <a className="node-chip" href="./vScriptValInfo">vScriptValInfo</a>
-</div>
+
 
 {/*
-Generated page — node: vScriptValFontArray (ScriptVal/Utility).
-Source: fuse vScriptValFontArray.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (imported). Some parameter text is pending.
 */}

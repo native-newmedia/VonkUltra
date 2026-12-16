@@ -76,6 +76,7 @@ curated:
     TrimEnd: Entries removed from the end.
     EveryNth: Keeps one entry out of every N.
     Reverse: Reverses the order of the result.
+    ArrayN: Array input N. A new input appears when the last one is connected. Up to 64 inputs.
 status:
   source: rich-json
   state: imported

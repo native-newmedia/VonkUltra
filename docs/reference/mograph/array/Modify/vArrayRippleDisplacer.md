@@ -36,7 +36,7 @@ vArrayRippleDisplacer takes an array of XYZ points and outputs five displaced co
 | Displacement Mode | Dropdown | `Radial (from center)` | Radial (from center) (default), Z-Axis Only or XYZ Uniform. |
 
 <details>
-<summary>+5 more parameters</summary>
+<summary>+9 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -44,6 +44,10 @@ vArrayRippleDisplacer takes an array of XYZ points and outputs five displaced co
 | Frequency | Float | `1.0` | Frequency of the wave, multiplied into each output. Slider 0.1 to 5, default 1. |
 | Wave Type | Dropdown | `Sine` | Sine (default), Cosine, Triangle or Square. |
 | Offset Multiplier | Float | `0.3` | Multiplies the time offsets of the outputs, not the displacement. Slider 0 to 2, default 0.3. |
+| Enable Array N | Integer | `1.0` | Turns output N on or off. Default on. Up to 5 outputs. |
+| Amplitude N | Float | `Varies by N` | Amplitude of output N, multiplied with Amplitude. Slider 0 to 3. Default 1.0 plus 0.2 per output after the first. |
+| Frequency N | Float | `Varies by N` | Frequency of output N, multiplied with Frequency. Slider 0.1 to 3. Default 1.0 plus 0.1 per output after the first. |
+| Time Offset N | Float | `Varies by N` | Time offset of output N, multiplied with Offset Multiplier. Slider 0 to 5. Default 0.3 per output after the first. |
 | Debug Mode | Integer | `0.0` | Prints information to the console when on. Default off. |
 
 </details>
@@ -89,5 +93,5 @@ vArrayRippleDisplacer.Arrays_3 -> vArrayTranslate.Input
 </div>
 
 {/*
-Rendered from content-pipeline record (reviewed).
+Rendered from content-pipeline record (ai).
 */}

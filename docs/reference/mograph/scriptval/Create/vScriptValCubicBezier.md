@@ -36,10 +36,11 @@ vScriptValCubicBezier has no input and outputs an array of points on a curve bui
 | Curve Mode: | Dropdown | `Bezier` | Hidden control. Bezier uses the tension handles, BSpline uses averaged handles. Default Bezier. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
+| [ N ] | Float | `0` | Value N of the control point list. Slider -1 to 1, default 0. Only the first Array Length values are read. Up to 24. |
 | Reverse Array | Integer | `0.0` | Reverses the order of the control points. Default off. |
 | Show Input | Integer | `1.0` | Shows or hides a connection point on the Array Length control. Default on. |
 
@@ -85,5 +86,5 @@ vScriptValTranslate.Output -> vScriptValCameraProjection.ArrayA
 </div>
 
 {/*
-Rendered from content-pipeline record (reviewed).
+Rendered from content-pipeline record (ai).
 */}

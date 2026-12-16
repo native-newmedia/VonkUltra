@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vJSONMergeAsset
-description: "Dynamically join JSON Asset elements from JSON text payload into one table."
+description: "Join asset tables from several inputs into one list."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,20 @@ import TabItem from '@theme/TabItem';
 
 # vJSONMergeAsset
 
-Dynamically join JSON Asset elements from JSON text payload into one table.
+Join asset tables from several inputs into one list.
 
 <div className="node-badge-row">
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONMergeAsset.png" alt="vJSONMergeAsset node" />
 </div>
+
+Collects the assets of all connected inputs into one output list. The Info list shows vertex and face counts per asset.
 
 ## Parameters
 
@@ -30,27 +32,11 @@ Dynamically join JSON Asset elements from JSON text payload into one table.
 | Input 1 | DATATYPE | `—` | — |
 | Display Lines | Integer | `20` | Number of rows shown in the Info list. |
 | Info | ScriptVal | `—` | Read-only geometry statistics of the connected assets. |
-| "Input " .. i | Text | `—` | — |
+| Input N | Text | `—` | Asset input N. A new input appears when the last one is connected. Up to 64 inputs. |
 
-<details>
-<summary>+1 more parameters</summary>
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| "Input " .. (inp_nr + 1) | Text | `—` | — |
 
-</details>
-
-## Related Nodes
-
-<div className="node-chip-row">
-  <a className="node-chip" href="./vJSONAppend">vJSONAppend</a>
-  <a className="node-chip" href="./vJSONAppendGroup">vJSONAppendGroup</a>
-  <a className="node-chip" href="./vJSONDataComposite">vJSONDataComposite</a>
-  <a className="node-chip" href="./vJSONFontArray">vJSONFontArray</a>
-</div>
 
 {/*
-Generated page — node: vJSONMergeAsset (JSON/Utility).
-Source: fuse vJSONMergeAsset.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (imported). Some parameter text is pending.
 */}

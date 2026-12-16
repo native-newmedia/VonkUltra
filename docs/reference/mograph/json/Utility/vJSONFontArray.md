@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vJSONFontArray
-description: "Return multiple font measurements as a Fusion ScriptVal object"
+description: "Build a table of fonts with style, size and probability."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,39 +9,34 @@ import TabItem from '@theme/TabItem';
 
 # vJSONFontArray
 
-Return multiple font measurements as a Fusion ScriptVal object
+Build a table of fonts with style, size and probability.
 
 <div className="node-badge-row">
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONFontArray.png" alt="vJSONFontArray node" />
 </div>
 
+Collects up to 6 fonts. Each enabled font is written to a ScriptVal table with its style, size and probability, which downstream tools use to pick fonts.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Font Size | Float | `0.1` | — |
-| "Enable Font " .. i | Float | `(i == 1) and 1 or 0` | — |
-| "Font " .. i | Text | `—` | — |
-| "Style " .. i | Text | `—` | — |
-| "Probability " .. i | Float | `0.0` | — |
+| Enable Font N | Float | `Varies by N` | Includes font N in the output when on. On for font 1, off for the others. Up to 6 fonts. |
+| Font N | Text | `—` | Font name for font N. |
+| Style N | Text | `—` | Font style file for font N. |
+| Probability N | Float | `0.0` | Probability weight stored with font N in the output. Slider 0 to 1, default 0. |
 
-## Related Nodes
 
-<div className="node-chip-row">
-  <a className="node-chip" href="./vJSONAppend">vJSONAppend</a>
-  <a className="node-chip" href="./vJSONAppendGroup">vJSONAppendGroup</a>
-  <a className="node-chip" href="./vJSONDataComposite">vJSONDataComposite</a>
-  <a className="node-chip" href="./vJSONInfo">vJSONInfo</a>
-</div>
+
 
 {/*
-Generated page — node: vJSONFontArray (JSON/Utility).
-Source: fuse vJSONFontArray.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (imported). Some parameter text is pending.
 */}

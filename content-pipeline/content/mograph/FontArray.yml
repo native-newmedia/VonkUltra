@@ -14,7 +14,11 @@ curated:
   connections: []
   difficulty: null
   related: []
-  params: {}
+  params:
+    EnableFontN: Includes font N in the output when on. On for font 1, off for the others. Up to 6 fonts.
+    FontN: Font name for font N.
+    StyleN: Font style file for font N.
+    ProbabilityN: Probability weight stored with font N in the output. Slider 0 to 1, default 0.
 status:
   source: summary
   state: imported

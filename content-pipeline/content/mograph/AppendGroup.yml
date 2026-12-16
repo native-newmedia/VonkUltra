@@ -16,6 +16,7 @@ curated:
   related: []
   params:
     ShowInput: Shows the array input socket on the node.
+    ArrayN: Array input N. A new input appears when the last one is connected. Up to 64 inputs.
 status:
   source: summary
   state: imported

@@ -227,7 +227,7 @@ export function parseFuse(filePath, relCategory, relFunction, opts = {}) {
     const id = unquote(args[1]);
     const tbl = parseLuaTable(args[2]);
     // dynamic: ID built in a loop ("Text" .. i); the renderer should collapse these into one row
-    params.push({ label, id, dynamic: /\.\./.test(args[0] + args[1]), raw: args[2], ...tbl });
+    params.push({ label, id, dynamic: /\.\./.test(args[0] + args[1]), labelExpr: args[0], idExpr: args[1], raw: args[2], ...tbl });
   }
   return { name, category: relCategory, function: relFunction, file: filePath, regsDesc: regsDesc.trim(), params };
 }
@@ -271,6 +271,11 @@ function formatDefault(tbl, type) {
   return raw;
 }
 
+// Loop-built expression -> one pattern: `"Amplitude" .. i` becomes `AmplitudeN`, `"Input " .. i` becomes `Input N`.
+function dynamicPattern(expr) {
+  return String(expr).split('..').map((t) => { const q = t.trim().match(/^"(.*)"$/); return q ? q[1] : 'N'; }).join('').replace(/N+/g, 'N').trim();
+}
+
 function shouldSkipParam(p) {
   if (p.id === 'ConnectionLabel' || p.label === 'ConnectionLabel') return true;
   if (p.INPID_InputControl === 'LabelControl' || p.INPID_InputControl === 'SeparatorControl') return true;
@@ -279,4 +284,4 @@ function shouldSkipParam(p) {
   return false;
 }
 
-export { shouldSkipParam, paramType, formatDefault, extractButtons, parseLuaTable, CONTROL_TYPE };
+export { dynamicPattern, shouldSkipParam, paramType, formatDefault, extractButtons, parseLuaTable, CONTROL_TYPE };

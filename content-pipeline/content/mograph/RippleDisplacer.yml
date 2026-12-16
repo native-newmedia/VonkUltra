@@ -62,10 +62,14 @@ curated:
     OffsetMultiplier: Multiplies the time offsets of the outputs, not the displacement. Slider 0 to 2, default 0.3.
     DebugMode: Prints information to the console when on. Default off.
     ArrayA: Points to displace.
+    EnableArrayN: Turns output N on or off. Default on. Up to 5 outputs.
+    AmplitudeN: Amplitude of output N, multiplied with Amplitude. Slider 0 to 3. Default 1.0 plus 0.2 per output after the first.
+    FrequencyN: Frequency of output N, multiplied with Frequency. Slider 0.1 to 3. Default 1.0 plus 0.1 per output after the first.
+    TimeOffsetN: Time offset of output N, multiplied with Offset Multiplier. Slider 0 to 5. Default 0.3 per output after the first.
 status:
   source: ai
-  state: reviewed
-  reviewed_hash: b90f64c8ff92
+  state: ai
+  reviewed_hash: null
   prompt_version: '1'
   note: >-
     Changed in fix batch F1 (branch fix/findings-f1 of vonk-ultra-mograph), same change in all three

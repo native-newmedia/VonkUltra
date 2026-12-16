@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValAppendGroup
-description: "Append Array Groups to an array"
+description: "Append several arrays into one array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValAppendGroup
 
-Append Array Groups to an array
+Append several arrays into one array.
 
 <div className="node-badge-row">
   <span className="node-badge">Mograph / ScriptVal</span>
@@ -22,6 +22,8 @@ Append Array Groups to an array
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValAppendGroup.png" alt="vScriptValAppendGroup node" />
 </div>
 
+Joins the arrays of all connected inputs in order into one output array. A new input appears each time the last one is connected, up to 64.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
@@ -29,19 +31,11 @@ Append Array Groups to an array
 | Which | Integer | `—` | — |
 | Input 1 | DATATYPE | `—` | — |
 | Show Input | Integer | `1.0` | Shows the array input socket on the node. |
-| "Input " .. i | DATATYPE | `—` | — |
-| "Input " .. (inp_nr + 1) | DATATYPE | `—` | — |
+| Input N | DATATYPE | `—` | Array input N. A new input appears when the last one is connected. Up to 64 inputs. |
 
-## Related Nodes
 
-<div className="node-chip-row">
-  <a className="node-chip" href="./vScriptValAppend">vScriptValAppend</a>
-  <a className="node-chip" href="./vScriptValDataComposite">vScriptValDataComposite</a>
-  <a className="node-chip" href="./vScriptValFontArray">vScriptValFontArray</a>
-  <a className="node-chip" href="./vScriptValInfo">vScriptValInfo</a>
-</div>
+
 
 {/*
-Generated page — node: vScriptValAppendGroup (ScriptVal/Utility).
-Source: fuse vScriptValAppendGroup.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (imported). Some parameter text is pending.
 */}

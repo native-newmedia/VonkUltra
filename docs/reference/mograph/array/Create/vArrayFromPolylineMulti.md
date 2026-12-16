@@ -36,13 +36,17 @@ vArrayFromPolylineMulti outputs one array of XYZ points that holds the sampled p
 | Flip X | Integer | `1.0` | Negates X after sampling. Default on. |
 
 <details>
-<summary>+6 more parameters</summary>
+<summary>+10 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Aspect Correct | Integer | `1.0` | Divides Y by 16 / 9. Default on. |
 | Scale X | Float | `2.0` | Multiplier applied to X. Minimum 0, default 2. |
 | Scale Y | Float | `2.0` | Multiplier applied to Y. Minimum 0, default 2. |
+| Reset Path N | Integer | `0.0` | Button that resets path N. |
+| Override Count | Integer | `0.0` | Uses the Count of path N instead of Point Count when on. Default off. |
+| Count | Integer | `64` | Number of points taken from path N when Override Count is on. Minimum 2, slider up to 1000, default 64. |
+| Closed | Integer | `0.0` | Treats path N as closed when on. Default off. |
 | Canvas R | Float | `0.05` | Red level of the image the node creates. Range 0 to 1, default 0.05. |
 | Canvas G | Float | `0.05` | Green level of the image the node creates. Range 0 to 1, default 0.05. |
 | Canvas B | Float | `0.08` | Blue level of the image the node creates. Range 0 to 1, default 0.08. |
