@@ -3,7 +3,7 @@ datatype: Meta
 function: Text
 legacy_names: []
 curated:
-  tagline: Creates a Fusion Text object from an image's metadata filename
+  tagline: Creates a Fusion Text object from an image's metadata filename.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Creates a Fusion Text object from an image's metadata filename
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7cf2ed76bcbc

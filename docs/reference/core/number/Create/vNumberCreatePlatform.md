@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vNumberCreatePlatform
-description: "Creates a unique Fusion Number object per OS platform If the fuse is rendered on a macOS system a value of 1 is returned."
+description: "Creates a unique Fusion Number object per OS platform."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCreatePlatform
 
-Creates a unique Fusion Number object per OS platform If the fuse is rendered on a macOS system a value of 1 is returned. If the fuse is rendered on a Windows system a value of 2 is returned. If the fuse is rendered on a Linux system a value of 3 is returned.
+Creates a unique Fusion Number object per OS platform.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -20,6 +20,15 @@ Creates a unique Fusion Number object per OS platform If the fuse is rendered on
   <img src="/VonkUltra/img/reference/core/number/vNumberCreatePlatform.png" alt="vNumberCreatePlatform node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+If the fuse is rendered on a macOS system a value of 1 is returned.
+
+If the fuse is rendered on a Windows system a value of 2 is returned. If the fuse is rendered on a Linux system a value of 3 is returned.
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +41,5 @@ Creates a unique Fusion Number object per OS platform If the fuse is rendered on
 </div>
 
 {/*
-Generated page — node: vNumberCreatePlatform (Core/Number/Create).
-Source: fuse vNumberCreatePlatform.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

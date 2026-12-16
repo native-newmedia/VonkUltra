@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vVectorDivideNumber
-description: "Divides a vector by a number"
+description: "Divides a vector by a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorDivideNumber
 
-Divides a vector by a number
+Divides a vector by a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -25,8 +25,9 @@ Divides a vector by a number
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Vector | Text | `—` | Vector operand (encoded as text). |
-| Number | Float | `1` | Scalar divisor — each element of Vector is divided by this value. |
+| Number | Float | `1` | Scalar divisor. Each element of Vector is divided by this value. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Vector connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Divides a vector by a number
 </div>
 
 {/*
-Generated page — node: vVectorDivideNumber (Core/Vector/Operators).
-Source: fuse vVectorDivideNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: vTextFromNumber
-description: "Converts a number to text This node takes a number based input value that is converted automatically into a Text data type on the output."
+description: "Converts a number to text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromNumber
 
-Converts a number to text This node takes a number based input value that is converted automatically into a Text data type on the output. This makes it possible to supply a numerical value to a node like vTextSubFormat that only works with Text based inputs. The "Number" field holds the source numerical value. If the "Show Input" checkbox is enabled, the Number field based value can come from an external source.
+Converts a number to text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,6 +27,15 @@ Converts a number to text This node takes a number based input value that is con
 | Number | Float | `0` | The numeric value to convert to text. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node takes a number based input value that is converted automatically into a Text data type on the output.
+
+This makes it possible to supply a numerical value to a node like vTextSubFormat that only works with Text based inputs. The "Number" field holds the source numerical value. If the "Show Input" checkbox is enabled, the Number field based value can come from an external source.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Converts a number to text This node takes a number based input value that is con
 </div>
 
 {/*
-Generated page — node: vTextFromNumber (Core/Text/Create).
-Source: fuse vTextFromNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

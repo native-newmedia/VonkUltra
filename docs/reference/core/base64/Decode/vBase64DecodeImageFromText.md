@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64DecodeImageFromText
 
-Base64 decodes an image from a Fusion Text object. This node extracts a Base64 encoded image resource. A Base64 formatted image is extracted from a block of text, and converted into an image data type that can be displayed in the Fusion viewer window context. The "Text" field is used to specify a block of text that holds Base64 encoded image data. The "Show Input" checkbox allows you to source the Text information from an external Text based data node connection.
+Base64 decodes an image from a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -27,6 +27,13 @@ Base64 decodes an image from a Fusion Text object. This node extracts a Base64 e
 | Text | Text | `—` | Base64-encoded image data to decode into a displayable Image. |
 | Show Input | Integer | `0.0` | Reveals the Text control so it can be sourced from an external Text node connection. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node extracts a Base64 encoded image resource. A Base64 formatted image is extracted from a block of text, and converted into an image data type that can be displayed in the Fusion viewer window context. The "Text" field is used to specify a block of text that holds Base64 encoded image data. The "Show Input" checkbox allows you to source the Text information from an external Text based data node connection.
+
+</details>
+
 
 ## Related Nodes
 
@@ -36,6 +43,5 @@ Base64 decodes an image from a Fusion Text object. This node extracts a Base64 e
 </div>
 
 {/*
-Generated page — node: vBase64DecodeImageFromText (Core/Base64/Decode).
-Source: fuse vBase64DecodeImageFromText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

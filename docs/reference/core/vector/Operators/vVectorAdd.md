@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vVectorAdd
-description: "Adds two vectors"
+description: "Adds two vectors."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorAdd
 
-Adds two vectors
+Adds two vectors.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -25,8 +25,9 @@ Adds two vectors
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Vector1 | Text | `—` | First vector operand (encoded as text). |
-| Vector2 | Text | `—` | Second vector operand — added element-wise to Vector1. |
+| Vector2 | Text | `—` | Second vector operand. Added element-wise to Vector1. |
 | Show Input | Integer | `1.0` | Reveals the wires for the Vector1/Vector2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Adds two vectors
 </div>
 
 {/*
-Generated page — node: vVectorAdd (Core/Vector/Operators).
-Source: fuse vVectorAdd.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

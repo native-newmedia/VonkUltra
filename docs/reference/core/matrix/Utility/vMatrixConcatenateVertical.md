@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vMatrixConcatenateVertical
-description: "Concatenates two matrices vertically"
+description: "Concatenates two matrices vertically."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixConcatenateVertical
 
-Concatenates two matrices vertically
+Concatenates two matrices vertically.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -25,8 +25,9 @@ Concatenates two matrices vertically
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Matrix1 | Text | `—` | Top matrix. |
-| Matrix2 | Text | `—` | Bottom matrix — its rows are appended after Matrix1's, both matrices must have the same column count. |
+| Matrix2 | Text | `—` | Bottom matrix. Its rows are appended after Matrix1's, both matrices must have the same column count. |
 | Show Input | Integer | `1.0` | Reveals the wires for the Matrix1/Matrix2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Concatenates two matrices vertically
 </div>
 
 {/*
-Generated page — node: vMatrixConcatenateVertical (Core/Matrix/Utility).
-Source: fuse vMatrixConcatenateVertical.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

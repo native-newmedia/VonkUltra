@@ -3,7 +3,7 @@ datatype: Matrix
 function: Utility
 legacy_names: []
 curated:
-  tagline: Concatenates two matrices vertically
+  tagline: Concatenates two matrices vertically.
   overview: null
   description: []
   features: []
@@ -16,13 +16,13 @@ curated:
   params:
     Matrix1: Top matrix.
     Matrix2: >-
-      Bottom matrix — its rows are appended after Matrix1's, both matrices must have the same column
+      Bottom matrix. Its rows are appended after Matrix1's, both matrices must have the same column
       count.
     ShowInput: Reveals the wires for the Matrix1/Matrix2 connections in the Flow view.
 legacy_text: Concatenates two matrices vertically
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b2ad432a195b

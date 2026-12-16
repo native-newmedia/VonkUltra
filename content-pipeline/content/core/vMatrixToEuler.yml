@@ -3,7 +3,7 @@ datatype: Matrix
 function: Transform
 legacy_names: []
 curated:
-  tagline: Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
+  tagline: Converts a matrix to Euler angles.
   overview: null
   description: []
   features: []
@@ -15,11 +15,14 @@ curated:
     - name: vMatrixFromTranslation
     - name: vMatrixToRotation
   params:
-    Input: Matrix to decompose — Output is its rotation as X/Y/Z Euler angles.
+    Input: Matrix to decompose. Output is its rotation as X/Y/Z Euler angles.
+    Rotate.X: Displays the X rotation taken from the matrix. The value is also on the X Rotation output.
+    Rotate.Y: Displays the Y rotation taken from the matrix. The value is also on the Y Rotation output.
+    Rotate.Z: Displays the Z rotation taken from the matrix. The value is also on the Z Rotation output.
 legacy_text: Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: bc01a86926a9

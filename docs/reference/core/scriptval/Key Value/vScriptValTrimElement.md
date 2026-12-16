@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: vScriptValTrimElement
-description: "Extract a range of elements from a ScriptVal array as a table This node is useful for creating animated vector graphics that are revealed over time when your…"
+description: "Extract a range of elements from a ScriptVal array as a table."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValTrimElement
 
-Extract a range of elements from a ScriptVal array as a table This node is useful for creating animated vector graphics that are revealed over time when your 2D point data is encoded into a ScriptVal Lua table structure that represents a polyline shape.
+Extract a range of elements from a ScriptVal array as a table.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,8 +27,15 @@ Extract a range of elements from a ScriptVal array as a table This node is usefu
 | ScriptVal | DATATYPE | `—` | ScriptVal array to trim, e.g. a polyline's point list. |
 | From | Integer | `1` | 1-based index of the first element to keep. Animate together with To to reveal a shape over time. |
 | To | Integer | `1` | 1-based index of the last element to keep. |
-| Step | Integer | `1` | Interval between kept elements — 1 keeps every element, 2 keeps every other, and so on. |
+| Step | Integer | `1` | Interval between kept elements. 1 keeps every element, 2 keeps every other, and so on. |
 | Show Input | Integer | `1.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node is useful for creating animated vector graphics that are revealed over time when your 2D point data is encoded into a ScriptVal Lua table structure that represents a polyline shape.
+
+</details>
 
 
 ## Related Nodes
@@ -41,6 +48,5 @@ Extract a range of elements from a ScriptVal array as a table This node is usefu
 </div>
 
 {/*
-Generated page — node: vScriptValTrimElement (Core/ScriptVal/Key Value).
-Source: fuse vScriptValTrimElement.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

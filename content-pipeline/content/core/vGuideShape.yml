@@ -3,7 +3,7 @@ datatype: Guide
 function: Create
 legacy_names: []
 curated:
-  tagline: Create a new guide element
+  tagline: Create a new guide element.
   overview: null
   description: []
   features: []
@@ -48,11 +48,11 @@ curated:
     RedFill: Red channel of the fill colour (0–1). Rectangle mode only.
     GreenFill: Green channel of the fill colour (0–1). Rectangle mode only.
     BlueFill: Blue channel of the fill colour (0–1). Rectangle mode only.
-    AlphaFill: Alpha (opacity) of the fill colour (0–1). Rectangle mode only — default is fully transparent.
+    AlphaFill: Alpha (opacity) of the fill colour (0–1). Rectangle mode only. Default is fully transparent.
 legacy_text: Create a new guide element
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c0e2056ee052

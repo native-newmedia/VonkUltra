@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayTimeSpeed
-description: "Time based operation on Array"
+description: "Time based operation on Array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayTimeSpeed
 
-Time based operation on Array
+Time based operation on Array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -25,9 +25,10 @@ Time based operation on Array
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | JSON array text to re-time. |
-| Speed | Float | `0.0` | Playback rate multiplier applied when reading the value across frames — 1.0 is normal speed. |
+| Speed | Float | `0.0` | Playback rate multiplier applied when reading the value across frames. 1.0 is normal speed. |
 | Delay | Float | `0.0` | Time offset in frames applied before the speed change. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Time based operation on Array
 </div>
 
 {/*
-Generated page — node: vArrayTimeSpeed (Core/Array/Temporal).
-Source: fuse vArrayTimeSpeed.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMatrixLink
-description: "Links to a matrix This allows you to access a matrix that is stored using image metadata."
+description: "Links to a matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixLink
 
-Links to a matrix This allows you to access a matrix that is stored using image metadata.
+Links to a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -29,6 +29,13 @@ Links to a matrix This allows you to access a matrix that is stored using image 
 | Rows | Float | `—` | Number of rows to reshape the metadata array into. |
 | Columns | Float | `—` | Number of columns to reshape the metadata array into. |
 
+<details>
+<summary>Read the full description</summary>
+
+This allows you to access a matrix that is stored using image metadata.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +45,5 @@ Links to a matrix This allows you to access a matrix that is stored using image 
 </div>
 
 {/*
-Generated page — node: vMatrixLink (Core/Matrix/Flow).
-Source: fuse vMatrixLink.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

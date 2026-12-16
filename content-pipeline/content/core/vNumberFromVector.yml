@@ -3,7 +3,7 @@ datatype: Number
 function: Vector
 legacy_names: []
 curated:
-  tagline: Returns a number from a vector
+  tagline: Returns a number from a vector.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
 legacy_text: Returns a number from a vector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b91e6811a1d2

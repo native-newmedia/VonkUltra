@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vPointDivide
-description: "Returns the quotient of two Fusion Point objects This node can be used to apply a scale reducing effect to the origin of the 1st point by the 2nd point's displacement distance."
+description: "Returns the quotient of two Fusion Point objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointDivide
 
-Returns the quotient of two Fusion Point objects This node can be used to apply a scale reducing effect to the origin of the 1st point by the 2nd point's displacement distance.
+Returns the quotient of two Fusion Point objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -25,8 +25,15 @@ Returns the quotient of two Fusion Point objects This node can be used to apply 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Point1 | Point | `—` | First point operand (dividend). |
-| Point2 | Point | `—` | Second point operand (divisor) — Point1 is divided by it component-wise. |
+| Point2 | Point | `—` | Second point operand (divisor). Point1 is divided by it component-wise. |
 | Show Input | Integer | `1.0` | Reveals the wires for the Point1/Point2 connections in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node can be used to apply a scale reducing effect to the origin of the 1st point by the 2nd point's displacement distance.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +46,5 @@ Returns the quotient of two Fusion Point objects This node can be used to apply 
 </div>
 
 {/*
-Generated page — node: vPointDivide (Core/Point/Operators).
-Source: fuse vPointDivide.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,11 +3,12 @@ datatype: Number
 function: Resolve
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the Resolve Timeline frame rate This node is useful if you need to perform math
-    operations that need to be informed of the Resolve project's current frame rate value.
+  tagline: Returns the Resolve Timeline frame rate.
   overview: null
-  description: []
+  description:
+    - >-
+      This node is useful if you need to perform math operations that need to be informed of the
+      Resolve project's current frame rate value.
   features: []
   connections: []
   difficulty: null
@@ -19,7 +20,7 @@ legacy_text: >-
   that need to be informed of the Resolve project's current frame rate value.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 30
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: fd3ab54d95bc

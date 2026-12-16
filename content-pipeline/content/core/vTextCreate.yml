@@ -3,11 +3,10 @@ datatype: Text
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Text object This is the standard starting point for generating new Text data
-    type based content.
+  tagline: Creates a Fusion Text object.
   overview: null
-  description: []
+  description:
+    - This is the standard starting point for generating new Text data type based content.
   features: []
   connections: []
   difficulty: null
@@ -23,7 +22,7 @@ legacy_text: >-
   based content.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 19
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c2c224516698

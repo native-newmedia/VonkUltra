@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vNumberCompRenderStart
-description: "Returns the comp's Render Start This is the first renderable frame when a batch render is carried out."
+description: "Returns the comp's Render Start."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCompRenderStart
 
-Returns the comp's Render Start This is the first renderable frame when a batch render is carried out.
+Returns the comp's Render Start.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -20,6 +20,13 @@ Returns the comp's Render Start This is the first renderable frame when a batch 
   <img src="/VonkUltra/img/reference/core/number/vNumberCompRenderStart.png" alt="vNumberCompRenderStart node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+This is the first renderable frame when a batch render is carried out.
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +39,5 @@ Returns the comp's Render Start This is the first renderable frame when a batch 
 </div>
 
 {/*
-Generated page — node: vNumberCompRenderStart (Core/Number/Comp).
-Source: fuse vNumberCompRenderStart.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

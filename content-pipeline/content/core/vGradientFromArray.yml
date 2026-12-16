@@ -3,7 +3,7 @@ datatype: Gradient
 function: Array
 legacy_names: []
 curated:
-  tagline: Create a Gradient from an array
+  tagline: Create a Gradient from an array.
   overview: null
   description: []
   features: []
@@ -16,7 +16,7 @@ curated:
 legacy_text: Create a Gradient from an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: eb126c6d247a

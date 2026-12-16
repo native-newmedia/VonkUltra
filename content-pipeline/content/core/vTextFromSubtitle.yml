@@ -3,7 +3,7 @@ datatype: Text
 function: Subtitle
 legacy_names: []
 curated:
-  tagline: Creates a Fusion Text object by extracting text from SRT Subtitles
+  tagline: Creates a Fusion Text object by extracting text from SRT Subtitles.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
     RemoveHTML: Strips HTML markup (e.g. `<i>`) from the extracted subtitle text.
     RemoveHour: Subtracts the 1-hour offset some SRT exports add to their starting timecode.
     TimingMode: >-
-      Selects which subtitle line to return — by Timecode (matches the comp's current time) or by
+      Selects which subtitle line to return. By Timecode (matches the comp's current time) or by
       Index (a fixed line number).
     FPS: Frame rate used to convert SRT timecodes to frame numbers in Timecode mode.
     SequenceStartFrame: Shifts the frame numbering used for timecode matching forwards or backwards.
@@ -26,7 +26,7 @@ curated:
 legacy_text: Creates a Fusion Text object by extracting text from SRT Subtitles
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: df0b5edd28c1

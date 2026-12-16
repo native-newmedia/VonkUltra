@@ -3,11 +3,12 @@ datatype: ScriptVal
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Count the number of items in a Fusion ScriptVal object This node returns a number data type that
-    indicates how many array elements exist at this level in a ScriptVal hierarchy.
+  tagline: Count the number of items in a Fusion ScriptVal object.
   overview: null
   description:
+    - >-
+      This node returns a number data type that indicates how many array elements exist at this
+      level in a ScriptVal hierarchy.
     - >-
       This return value could be used to drive a vTextAccumulator node's EndFrame attribute if you
       wanted to increment through each of the array elements.
@@ -20,8 +21,8 @@ curated:
     - name: vScriptValViewer
   params:
     ScriptVal: >-
-      ScriptVal array to count. Output is the number of elements at this level of the hierarchy —
-      useful for driving a vTextAccumulator's EndFrame to step through each element.
+      ScriptVal array to count. Output is the number of elements at this level of the hierarchy.
+      Useful for driving a vTextAccumulator's EndFrame to step through each element.
 legacy_text: >-
   Count the number of items in a Fusion ScriptVal object This node returns a number data type that
   indicates how many array elements exist at this level in a ScriptVal hierarchy. This return value
@@ -29,7 +30,7 @@ legacy_text: >-
   through each of the array elements.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 55
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: a496cabb4cf0

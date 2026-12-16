@@ -3,7 +3,7 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: Creates Text from an array
+  tagline: Returns a slice of an array.
   overview: null
   description: []
   features: []
@@ -16,10 +16,13 @@ curated:
     - name: vArrayJoin
   params:
     Input: JSON array text to slice.
+    Start: Index of the first element to keep, starting at 1. Default 1.
+    Stop: Index of the last element to keep. Default 1.
+    ShowInput: Shows or hides the Start, Stop and Input connections in the Flow view.
 legacy_text: Creates Text from an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8f1eff4e1ce4

@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64DecodeFromText
 
-Base64 decodes text from a Fusion Text object. A Base64 formatted block of text is converted back into plain ASCII text that can be passed downstream via a text data type. The "Text" field is used to specify a block of text that is currently Base64 encoded. The "Show Input" checkbox allows you to source the Text information from an external Text based data node connection.
+Base64 decodes text from a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -27,6 +27,13 @@ Base64 decodes text from a Fusion Text object. A Base64 formatted block of text 
 | Text | Text | `—` | Base64-encoded text block to decode back to plain ASCII. |
 | Show Input | Integer | `0.0` | Reveals the Text control so it can be sourced from an external Text node connection. |
 
+<details>
+<summary>Read the full description</summary>
+
+A Base64 formatted block of text is converted back into plain ASCII text that can be passed downstream via a text data type. The "Text" field is used to specify a block of text that is currently Base64 encoded. The "Show Input" checkbox allows you to source the Text information from an external Text based data node connection.
+
+</details>
+
 
 ## Related Nodes
 
@@ -36,6 +43,5 @@ Base64 decodes text from a Fusion Text object. A Base64 formatted block of text 
 </div>
 
 {/*
-Generated page — node: vBase64DecodeFromText (Core/Base64/Decode).
-Source: fuse vBase64DecodeFromText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

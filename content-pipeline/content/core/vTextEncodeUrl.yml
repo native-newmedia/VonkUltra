@@ -3,7 +3,7 @@ datatype: Text
 function: Encode
 legacy_names: []
 curated:
-  tagline: URL-encodes a Fusion Text object
+  tagline: URL-encodes a Fusion Text object.
   overview: null
   description: []
   features: []
@@ -16,7 +16,7 @@ curated:
 legacy_text: URL-encodes a Fusion Text object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c116b5e814b0

@@ -3,11 +3,12 @@ datatype: Text
 function: Substring
 legacy_names: []
 curated:
-  tagline: >-
-    Returns a substring of a string This node is used to shorten a string by using the Start and End
-    numeric fields to define the number of characters to remove.
+  tagline: Returns a substring of a string.
   overview: null
   description:
+    - >-
+      This node is used to shorten a string by using the Start and End numeric fields to define the
+      number of characters to remove.
     - >-
       A positive number entered in the number input fields is used to define the removal of
       characters by starting the counting process at the left side of the input string. A negative
@@ -25,8 +26,8 @@ curated:
     - name: vTextSubJoin
   params:
     Text: The source string to extract a substring from.
-    Start: First character to keep — positive counts from the left, negative from the right.
-    End: Last character to keep — positive counts from the left, negative from the right.
+    Start: First character to keep. Positive counts from the left, negative from the right.
+    End: Last character to keep. Positive counts from the left, negative from the right.
     ShowInput: Reveals the wire for the Text connection in the Flow view.
 legacy_text: >-
   Returns a substring of a string This node is used to shorten a string by using the Start and End
@@ -39,7 +40,7 @@ legacy_text: >-
   length text string in a precise fashion.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 126
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 16c8e7aecbff

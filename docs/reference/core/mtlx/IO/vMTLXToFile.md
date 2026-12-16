@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMTLXToFile
-description: "Writes an XML string to a MaterialX file"
+description: "Writes an XML string to a MaterialX file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMTLXToFile
 
-Writes an XML string to a MaterialX file
+Writes an XML string to a MaterialX file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / MTLX</span>
@@ -41,7 +41,7 @@ Writes an XML string to a MaterialX file
 
 
 
+
 {/*
-Generated page — node: vMTLXToFile (Core/MTLX/IO).
-Source: fuse vMTLXToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

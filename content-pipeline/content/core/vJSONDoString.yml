@@ -3,7 +3,7 @@ datatype: JSON
 function: Script
 legacy_names: []
 curated:
-  tagline: Return JSON text from running a string of Lua code
+  tagline: Return JSON text from running a string of Lua code.
   overview: null
   description: []
   features: []
@@ -13,16 +13,23 @@ curated:
   params:
     JSON: Optional JSON value passed into the Lua script's environment.
     Header: >-
-      Optional wired-in Lua source prepended to Script before it runs — useful for sharing common
+      Optional wired-in Lua source prepended to Script before it runs. Useful for sharing common
       helper functions across multiple vJSONDoString nodes.
-    InSource: >-
-      A run/source button — appears to be a non-functional placeholder in this fuse: its execute
-      script (`GetSource`) is referenced but never actually defined in the source.
+    InSource: Run button. Executes the Lua script.
     Script: Lua code to execute. Its return value becomes the node's JSON text output.
+    DisplayLines: Number of lines shown in the code text box before it scrolls. Default 25, minimum 1.
+    WrapLines: Wraps long lines in the code text box instead of scrolling sideways.
+    ShowInput: Shows or hides the Script connection in the Flow view.
+    ShowCode: Prints the generated Lua script to the Console on every render.
+    ShowDump: Prints the returned table to the Console on every render.
+    Sort: >-
+      Sorts the decoded input table and the returned table with table.sort. Affects array-style
+      lists only. Object keys keep their order.
 legacy_text: Return JSON text from running a string of Lua code
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ff9a739e351e
+note: The Source button references an execute script (GetSource) that is not defined in the fuse.

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vJSONFromCBORFile
-description: "Casts a CBOR binary file into JSON text"
+description: "Casts a CBOR binary file into JSON text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vJSONFromCBORFile
 
-Casts a CBOR binary file into JSON text
+Casts a CBOR binary file into JSON text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / CBOR</span>
@@ -26,7 +26,8 @@ Casts a CBOR binary file into JSON text
 |---|---|---|---|
 | Input | Text | `—` | Path to the `.cbor` file to read and convert to JSON text. |
 | Show Input | Integer | `0.0` | Reveals the Input file-path control so a source can be chosen or typed. |
-| Sort List | Integer | `0.0` | Sorts keys alphabetically in the resulting JSON, instead of preserving source order. |
+| Sort List | Integer | `0.0` | Sorts the entries with table.sort before output. Affects array-style lists only. Object keys keep their order. |
+
 
 
 ## Related Nodes
@@ -36,6 +37,5 @@ Casts a CBOR binary file into JSON text
 </div>
 
 {/*
-Generated page — node: vJSONFromCBORFile (Core/CBOR/JSON).
-Source: fuse vJSONFromCBORFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

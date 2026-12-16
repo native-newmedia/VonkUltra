@@ -3,7 +3,7 @@ datatype: Image
 function: Shape
 legacy_names: []
 curated:
-  tagline: Creates a Line Shape object
+  tagline: Draws a line onto an image.
   overview: null
   description: []
   features: []
@@ -24,7 +24,7 @@ curated:
 legacy_text: Creates a Line Shape object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c537aa7aebe9

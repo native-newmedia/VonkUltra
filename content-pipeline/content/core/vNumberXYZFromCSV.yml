@@ -5,7 +5,7 @@ legacy_names: []
 curated:
   tagline: >-
     Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV formatted block
-    of text
+    of text.
   overview: null
   description: []
   features: []
@@ -33,7 +33,7 @@ legacy_text: >-
   text
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 19
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7c147b7bae50

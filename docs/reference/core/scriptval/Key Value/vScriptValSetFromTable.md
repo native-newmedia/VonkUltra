@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: vScriptValSetFromTable
-description: "Sets the value of a ScriptVal key from a ScriptVal Table object"
+description: "Sets the value of a ScriptVal key from a ScriptVal Table object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValSetFromTable
 
-Sets the value of a ScriptVal key from a ScriptVal Table object
+Sets the value of a ScriptVal key from a ScriptVal Table object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -30,6 +30,7 @@ Sets the value of a ScriptVal key from a ScriptVal Table object
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ Sets the value of a ScriptVal key from a ScriptVal Table object
 </div>
 
 {/*
-Generated page — node: vScriptValSetFromTable (Core/ScriptVal/Key Value).
-Source: fuse vScriptValSetFromTable.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

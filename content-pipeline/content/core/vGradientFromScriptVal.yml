@@ -3,7 +3,7 @@ datatype: Gradient
 function: ScriptVal
 legacy_names: []
 curated:
-  tagline: Create a Gradient from a ScriptVal object
+  tagline: Create a Gradient from a ScriptVal object.
   overview: null
   description: []
   features: []
@@ -12,11 +12,11 @@ curated:
   related:
     - name: vGradientToScriptVal
   params:
-    ScriptVal: ScriptVal table to convert — expects a list of `{P, R, G, B, A}` colour-stop entries.
+    ScriptVal: ScriptVal table to convert. Expects a list of `{P, R, G, B, A}` colour-stop entries.
 legacy_text: Create a Gradient from a ScriptVal object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 82e07b5aa8ac

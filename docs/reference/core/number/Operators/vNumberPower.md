@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: vNumberPower
-description: "Returns the power of a number"
+description: "Returns the power of a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberPower
 
-Returns the power of a number
+Returns the power of a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -25,8 +25,9 @@ Returns the power of a number
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Base | Float | `0` | Base value. |
-| Exponent | Float | `0` | Power Base is raised to — Output is `Base ^ Exponent`. |
+| Exponent | Float | `0` | Power Base is raised to. Output is `Base ^ Exponent`. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Base/Exponent connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Returns the power of a number
 </div>
 
 {/*
-Generated page — node: vNumberPower (Core/Number/Operators).
-Source: fuse vNumberPower.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

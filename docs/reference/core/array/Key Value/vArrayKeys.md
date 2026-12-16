@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vArrayKeys
-description: "Returns the keys present in an array"
+description: "Returns the keys present in an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayKeys
 
-Returns the keys present in an array
+Returns the keys present in an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,7 +24,8 @@ Returns the keys present in an array
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | JSON object text to inspect — Output lists its key names. |
+| Input | Text | `—` | JSON object text to inspect. Output lists its key names. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Returns the keys present in an array
 </div>
 
 {/*
-Generated page — node: vArrayKeys (Core/Array/Key Value).
-Source: fuse vArrayKeys.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

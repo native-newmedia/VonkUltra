@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vPointDelay
-description: "Creates a Delay while passing a Fusion Point object"
+description: "Creates a Delay while passing a Fusion Point object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointDelay
 
-Creates a Delay while passing a Fusion Point object
+Creates a Delay while passing a Fusion Point object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -29,6 +29,7 @@ Creates a Delay while passing a Fusion Point object
 | Show Input | Integer | `1.0` | Reveals the wire for the Point connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Creates a Delay while passing a Fusion Point object
 </div>
 
 {/*
-Generated page — node: vPointDelay (Core/Point/Utility).
-Source: fuse vPointDelay.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

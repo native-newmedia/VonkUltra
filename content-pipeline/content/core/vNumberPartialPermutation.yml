@@ -3,7 +3,7 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: Returns the sum of two numbers
+  tagline: Returns index combinations as JSON array text.
   overview: null
   description: []
   features: []
@@ -15,15 +15,18 @@ curated:
     - name: vNumberCeil
     - name: vNumberClamp
   params:
-    Possibilities: Total number of items to choose from (n).
+    Possibilities: Number of items to choose from. Passed to the combs helper as its second argument.
     Selection: >-
-      Number of items chosen, order mattering (k) — Output is the partial permutation `n! / (n −
-      k)!`.
+      Number of items in each combination. Passed to the combs helper as its first argument. The
+      output is JSON text listing index combinations, not the count of permutations.
     ShowInput: Reveals the wires for the Possibilities/Selection connections in the Flow view.
 legacy_text: Returns the sum of two numbers
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 124b935cbb23
+note: >-
+  The registered description says the node returns the sum of two numbers (copied from vNumberAdd).
+  Process() calls combs(Selection, Possibilities) and returns the result as JSON text.

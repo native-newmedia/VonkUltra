@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vJSONFromNet
-description: "Reads a JSON string from a network URL The network-based JSON resource downloading functionality provided by this node makes it possible to drive a composite from an external cloud based datasource."
+description: "Reads a JSON string from a network URL."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vJSONFromNet
 
-Reads a JSON string from a network URL The network-based JSON resource downloading functionality provided by this node makes it possible to drive a composite from an external cloud based datasource. This means IoT (Internet of Things) electronic sensors, sports statistics, financial data, or any other web enabled datasource can be used on-the-fly to supply Text, Number, Matrix, Array, or other values to nodes in the comp.
+Reads a JSON string from a network URL.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / JSON</span>
@@ -28,6 +28,15 @@ Reads a JSON string from a network URL The network-based JSON resource downloadi
 | View URL | Float | `—` | Opens Input's URL in the system's default web browser, for a quick sanity check of the source. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The network-based JSON resource downloading functionality provided by this node makes it possible to drive a composite from an external cloud based datasource.
+
+This means IoT (Internet of Things) electronic sensors, sports statistics, financial data, or any other web enabled datasource can be used on-the-fly to supply Text, Number, Matrix, Array, or other values to nodes in the comp.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Reads a JSON string from a network URL The network-based JSON resource downloadi
 </div>
 
 {/*
-Generated page — node: vJSONFromNet (Core/JSON/IO).
-Source: fuse vJSONFromNet.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

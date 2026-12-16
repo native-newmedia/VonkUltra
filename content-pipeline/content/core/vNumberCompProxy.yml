@@ -3,11 +3,12 @@ datatype: Number
 function: Comp
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the comp's Proxy state The True and False inputs on the node let you define a custom
-    value that is returned for the Proxy logic state.
+  tagline: Returns the comp's Proxy state.
   overview: null
   description:
+    - >-
+      The True and False inputs on the node let you define a custom value that is returned for the
+      Proxy logic state.
     - >-
       Setting the True and False inputs to a value of "True = 2" & "False = 1" makes it easier to
       directly connect the vNumberCompProxy output to a Switch node's Which input that starts the
@@ -37,7 +38,7 @@ legacy_text: >-
   solution to this issue is being explored.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 111
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 54f1febbcdc8

@@ -3,11 +3,10 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: >-
-    Expands a PathMap This node automatically converts a relative filepath into an absolute filepath
-    on the output.
+  tagline: Expands a PathMap.
   overview: null
   description:
+    - This node automatically converts a relative filepath into an absolute filepath on the output.
     - >-
       This is useful if you want to supply an executable program name, or a filename to an operation
       like the ProcessOpen node that carries out command-line tasks.
@@ -28,7 +27,7 @@ legacy_text: >-
   an operation like the ProcessOpen node that carries out command-line tasks.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 44
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: db66afcff9d5

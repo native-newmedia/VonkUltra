@@ -3,11 +3,10 @@ datatype: Text
 function: Case
 legacy_names: []
 curated:
-  tagline: >-
-    Changes the case of a Fusion Text object in a random fashion A Text based input of "hello
-    world!" would be converted to an output like "hellO WoRlD!".
+  tagline: Changes the case of a Fusion Text object in a random fashion.
   overview: null
-  description: []
+  description:
+    - A Text based input of "hello world!" would be converted to an output like "hellO WoRlD!".
   features: []
   connections: []
   difficulty: null
@@ -17,14 +16,14 @@ curated:
     - name: vTextCaseLower
     - name: vTextCaseSentence
   params:
-    Text: Text to convert — each letter's case is randomized.
+    Text: Text to convert. Each letter's case is randomized.
     ShowInput: Reveals the wire for the Text connection in the Flow view.
 legacy_text: >-
   Changes the case of a Fusion Text object in a random fashion A Text based input of "hello world!"
   would be converted to an output like "hellO WoRlD!".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 28
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3212f39ec29d

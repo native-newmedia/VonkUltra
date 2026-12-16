@@ -3,9 +3,10 @@ datatype: Image
 function: Utility
 legacy_names: []
 curated:
-  tagline: Creates a Delay while passing a Fusion Image object The delay effect is measured in seconds.
+  tagline: Creates a Delay while passing a Fusion Image object.
   overview: null
   description:
+    - The delay effect is measured in seconds.
     - >-
       This node is implemented internally using the "`bmd.wait()`" function. Among several use cases
       one can find for a tool that can momentarily pause rendering; it can be used to simulate a
@@ -31,7 +32,7 @@ legacy_text: >-
   task via the Vonk ProcessOpen node and the system requires a momentary pause.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 80
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 80120af722d1

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vNumberFloor
-description: "Returns the integer no less than a number This provides a way to round a floating point number to a whole number (an integer value) by rounding downwards to…"
+description: "Returns the integer no less than a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFloor
 
-Returns the integer no less than a number This provides a way to round a floating point number to a whole number (an integer value) by rounding downwards to remove the digits to the right of the decimal place.
+Returns the integer no less than a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -27,6 +27,13 @@ Returns the integer no less than a number This provides a way to round a floatin
 | Number | Float | `0` | Value to round down to the nearest integer. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Number connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This provides a way to round a floating point number to a whole number (an integer value) by rounding downwards to remove the digits to the right of the decimal place.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +45,5 @@ Returns the integer no less than a number This provides a way to round a floatin
 </div>
 
 {/*
-Generated page — node: vNumberFloor (Core/Number/Operators).
-Source: fuse vNumberFloor.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

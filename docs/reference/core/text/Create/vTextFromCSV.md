@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: vTextFromCSV
-description: "Creates a Fusion Text object by extracting a single cell from a CSV formatted block of text The \"Row\" control is used to define the CSV line number to read."
+description: "Creates a Fusion Text object by extracting a single cell from a CSV formatted block of text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromCSV
 
-Creates a Fusion Text object by extracting a single cell from a CSV formatted block of text The "Row" control is used to define the CSV line number to read. The "Column" control is used to increment through each set of comma separated entries on a single line of CSV input data. The "Ignore Header Row" checkbox will offset the first index position to start at line 2 in the CSV file. This will skip over a labelled header row in the source document to avoid that information being accessed as part of the ingested data.
+Creates a Fusion Text object by extracting a single cell from a CSV formatted block of text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -38,7 +38,16 @@ Creates a Fusion Text object by extracting a single cell from a CSV formatted bl
 | Wrap Lines | Integer | `0.0` | Wraps long lines in the Input text box instead of scrolling horizontally. |
 | Expand Escaped Characters | Integer | `0.0` | Converts literal `\n`/`\r`/`\t` sequences in the result into real newline/return/tab characters. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
-| Get Heading | Float | `—` | Renames this node to `csv_<value>`, using the Row/Column cell as the new name. |
+| Get Heading | Float | `—` | Renames this node to `csv_&lt;value>`, using the Row/Column cell as the new name. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+The "Row" control is used to define the CSV line number to read.
+
+The "Column" control is used to increment through each set of comma separated entries on a single line of CSV input data. The "Ignore Header Row" checkbox will offset the first index position to start at line 2 in the CSV file. This will skip over a labelled header row in the source document to avoid that information being accessed as part of the ingested data.
 
 </details>
 
@@ -53,6 +62,5 @@ Creates a Fusion Text object by extracting a single cell from a CSV formatted bl
 </div>
 
 {/*
-Generated page — node: vTextFromCSV (Core/Text/Create).
-Source: fuse vTextFromCSV.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

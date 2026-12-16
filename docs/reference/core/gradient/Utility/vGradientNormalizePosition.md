@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vGradientNormalizePosition
-description: "Normalizes the position of colors in a Gradient to a uniform spacing from 0-1"
+description: "Normalizes the position of colors in a Gradient to a uniform spacing from 0-1."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientNormalizePosition
 
-Normalizes the position of colors in a Gradient to a uniform spacing from 0-1
+Normalizes the position of colors in a Gradient to a uniform spacing from 0-1.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -28,6 +28,7 @@ Normalizes the position of colors in a Gradient to a uniform spacing from 0-1
 | Show Dump | Integer | `0.0` | Prints the normalized gradient to the console each frame. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Normalizes the position of colors in a Gradient to a uniform spacing from 0-1
 </div>
 
 {/*
-Generated page — node: vGradientNormalizePosition (Core/Gradient/Utility).
-Source: fuse vGradientNormalizePosition.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

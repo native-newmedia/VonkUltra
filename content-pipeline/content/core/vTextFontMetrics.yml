@@ -3,7 +3,7 @@ datatype: Text
 function: Font
 legacy_names: []
 curated:
-  tagline: Return font measurements as Fusion Number objects
+  tagline: Return font measurements as Fusion Number objects.
   overview: null
   description: []
   features: []
@@ -18,7 +18,7 @@ curated:
 legacy_text: Return font measurements as Fusion Number objects
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 1574546cad71

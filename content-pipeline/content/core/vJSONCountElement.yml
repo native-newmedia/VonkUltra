@@ -3,11 +3,10 @@ datatype: JSON
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Counts the elements in a JSON array The node expects a text based JSON array object as the
-    input.
+  tagline: Counts the elements in a JSON array.
   overview: null
   description:
+    - The node expects a text based JSON array object as the input.
     - >-
       This node returns a number data type that indicates how many array elements exist at this
       level in a JSON hierarchy. This return value could be used to drive a vTextAccumulator node's
@@ -19,8 +18,8 @@ curated:
     - name: vJSONViewer
   params:
     Input: >-
-      JSON array text to count. Output is the number of elements at this level of the hierarchy —
-      useful for driving a vTextAccumulator's EndFrame to step through each element.
+      JSON array text to count. Output is the number of elements at this level of the hierarchy.
+      Useful for driving a vTextAccumulator's EndFrame to step through each element.
 legacy_text: >-
   Counts the elements in a JSON array The node expects a text based JSON array object as the input.
   This node returns a number data type that indicates how many array elements exist at this level in
@@ -28,7 +27,7 @@ legacy_text: >-
   attribute if you wanted to increment through each of the array elements.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 64
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e7aaa24e9736

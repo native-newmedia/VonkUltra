@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64EncodeFromText
 
-Base64 encodes text into a Fusion Text object. This node converts a block of ASCII text into a Base64 format. The "Text" input field is used to specify the source ASCII string to process.
+Base64 encodes text into a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -27,6 +27,13 @@ Base64 encodes text into a Fusion Text object. This node converts a block of ASC
 | Text | Text | `—` | ASCII text to Base64-encode. |
 | Show Input | Integer | `0.0` | Reveals the Text control for editing or wiring. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node converts a block of ASCII text into a Base64 format. The "Text" input field is used to specify the source ASCII string to process.
+
+</details>
+
 
 ## Related Nodes
 
@@ -35,6 +42,5 @@ Base64 encodes text into a Fusion Text object. This node converts a block of ASC
 </div>
 
 {/*
-Generated page — node: vBase64EncodeFromText (Core/Base64/Encode).
-Source: fuse vBase64EncodeFromText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vScriptValFromCSV
-description: "Creates a ScriptVal Lua table from a CSV row or column"
+description: "Creates a ScriptVal Lua table from a CSV row or column."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromCSV
 
-Creates a ScriptVal Lua table from a CSV row or column
+Creates a ScriptVal Lua table from a CSV row or column.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -41,6 +41,7 @@ Creates a ScriptVal Lua table from a CSV row or column
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -51,6 +52,5 @@ Creates a ScriptVal Lua table from a CSV row or column
 </div>
 
 {/*
-Generated page — node: vScriptValFromCSV (Core/ScriptVal/Create).
-Source: fuse vScriptValFromCSV.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

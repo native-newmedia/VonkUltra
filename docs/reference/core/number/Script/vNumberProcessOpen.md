@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vNumberProcessOpen
-description: "Launch a command-line process via popen"
+description: "Launch a command-line process via popen."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberProcessOpen
 
-Launch a command-line process via popen
+Launch a command-line process via popen.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,9 +24,10 @@ Launch a command-line process via popen
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Float | `—` | Command exit/return code from the launched process. |
-| Text | Text | `—` | The command-line command to run via popen. |
+| Number | Float | `—` | Number passed through to the Number output unchanged. |
+| Text | Text | `—` | The command line to run via popen. The command output is on the Text output. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Text connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Launch a command-line process via popen
 </div>
 
 {/*
-Generated page — node: vNumberProcessOpen (Core/Number/Script).
-Source: fuse vNumberProcessOpen.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

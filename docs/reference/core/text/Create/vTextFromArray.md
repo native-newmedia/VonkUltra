@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vTextFromArray
-description: "Creates Text from an array The \"Index\" control is used to extract an individual element from a JSON based array."
+description: "Creates Text from an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromArray
 
-Creates Text from an array The "Index" control is used to extract an individual element from a JSON based array. The output is a text based data type.
+Creates Text from an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -28,6 +28,15 @@ Creates Text from an array The "Index" control is used to extract an individual 
 | Index | Integer | `1` | Array element to extract as text. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Index" control is used to extract an individual element from a JSON based array.
+
+The output is a text based data type.
+
+</details>
+
 
 ## Related Nodes
 
@@ -39,6 +48,5 @@ Creates Text from an array The "Index" control is used to extract an individual 
 </div>
 
 {/*
-Generated page — node: vTextFromArray (Core/Text/Create).
-Source: fuse vTextFromArray.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

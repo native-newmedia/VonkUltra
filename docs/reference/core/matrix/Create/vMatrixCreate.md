@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMatrixCreate
-description: "Creates a 4x4 matrix"
+description: "Creates a 4x4 matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixCreate
 
-Creates a 4x4 matrix
+Creates a 4x4 matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -51,7 +51,7 @@ Creates a 4x4 matrix
 
 
 
+
 {/*
-Generated page — node: vMatrixCreate (Core/Matrix/Create).
-Source: fuse vMatrixCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

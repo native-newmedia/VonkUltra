@@ -3,11 +3,10 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads an EXR image from a file The "Filename" control is used to define the image filename to
-    load.
+  tagline: Reads an EXR image from a file.
   overview: null
   description:
+    - The "Filename" control is used to define the image filename to load.
     - >-
       It can be driven externally by a Text data type connection to the node. The "EXR Part Number"
       control allows you to select another part element from a multi-part image document. This
@@ -24,6 +23,12 @@ curated:
     - name: vImageFromFile
   params:
     Filename: Path to the EXR file to load. Can be driven externally by a Text data type connection.
+    Part: EXR part number to read. Default 1.
+    TimeMode: >-
+      How the frame to read is chosen: Static Frame, Current Frame (the comp time), Request Time
+      (the render time) or Time (the Time control).
+    Time: Frame used when Time Mode is Time. Default 0.
+    ShowInput: Shows or hides the Filename and Time connections in the Flow view.
 legacy_text: >-
   Reads an EXR image from a file The "Filename" control is used to define the image filename to
   load. It can be driven externally by a Text data type connection to the node. The "EXR Part
@@ -33,7 +38,7 @@ legacy_text: >-
   adjust how the frame number for image sequences is processed.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 95
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 0a2a28753a80

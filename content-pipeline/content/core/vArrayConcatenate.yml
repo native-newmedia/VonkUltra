@@ -3,7 +3,7 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: Concatenates an array
+  tagline: Concatenates an array.
   overview: null
   description: []
   features: []
@@ -15,12 +15,17 @@ curated:
     - name: vArrayJoin
     - name: vArrayMatch
   params:
-    Input: A JSON array-of-arrays — Output flattens its sub-arrays into a single top-level array.
+    Input: >-
+      JSON array text. The elements are joined with no separator into one value (table.concat) and
+      returned as array text.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Concatenates an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b8c10384def0
+note: >-
+  The old text said the node flattens an array of arrays. Process() calls table.concat on the
+  elements, which joins them into one string and fails on sub-arrays.

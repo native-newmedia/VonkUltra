@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: vNumberSquareRoot
-description: "Returns the square root of a number"
+description: "Returns the square root of a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberSquareRoot
 
-Returns the square root of a number
+Returns the square root of a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,7 @@ Returns the square root of a number
 | Show Input | Integer | `0.0` | Reveals the wire for the Radicand connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Returns the square root of a number
 </div>
 
 {/*
-Generated page — node: vNumberSquareRoot (Core/Number/Operators).
-Source: fuse vNumberSquareRoot.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vImageFromColor
-description: "Creates an image from a color This node can act as a fuse based alternative to a Background node if you need to create a fixed size image and fill the image canvas with a flat color."
+description: "Creates an image from a color."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageFromColor
 
-Creates an image from a color This node can act as a fuse based alternative to a Background node if you need to create a fixed size image and fill the image canvas with a flat color.
+Creates an image from a color.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -40,6 +40,13 @@ Creates an image from a color This node can act as a fuse based alternative to a
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+This node can act as a fuse based alternative to a Background node if you need to create a fixed size image and fill the image canvas with a flat color.
+
+</details>
+
 
 ## Related Nodes
 
@@ -51,6 +58,5 @@ Creates an image from a color This node can act as a fuse based alternative to a
 </div>
 
 {/*
-Generated page — node: vImageFromColor (Core/Image/IO).
-Source: fuse vImageFromColor.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

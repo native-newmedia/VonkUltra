@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMetadataViewer
-description: "View the image metadata in the Inspector"
+description: "View the image metadata in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataViewer
 
-View the image metadata in the Inspector
+View the image metadata in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -31,7 +31,7 @@ View the image metadata in the Inspector
 
 
 
+
 {/*
-Generated page — node: vMetadataViewer (Core/Meta/Utility).
-Source: fuse vMetadataViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

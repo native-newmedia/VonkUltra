@@ -3,11 +3,10 @@ datatype: Array
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a JSON array from a CSV row or column The "Array Mode" control provides two options:
-    "Extract Row", and "Extract Column".
+  tagline: Creates a JSON array from a CSV row or column.
   overview: null
   description:
+    - 'The "Array Mode" control provides two options: "Extract Row", and "Extract Column".'
     - >-
       This makes it easy to select which axis of CSV data you would like to grab a sample from. The
       "Ignore Header Row" checkbox will offset the first index position to start at line 2 in the
@@ -41,7 +40,7 @@ legacy_text: >-
   an individual cell of data.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 107
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 1cef00205a56

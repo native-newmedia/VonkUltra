@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vTextSortLines
-description: "Sorts a multi-line block of text The \"Sort List\" checkbox will break apart a multi-line block of text and alphabetically sort the content on a line-by-line basis."
+description: "Sorts a multi-line block of text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextSortLines
 
-Sorts a multi-line block of text The "Sort List" checkbox will break apart a multi-line block of text and alphabetically sort the content on a line-by-line basis. The "Remove Duplicates" checkbox is used to remove any line entry that is a duplicate entry, meaning the content is not unique.
+Sorts a multi-line block of text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,6 +29,15 @@ Sorts a multi-line block of text The "Sort List" checkbox will break apart a mul
 | Remove Duplicates | Integer | `0.0` | Drops any line that duplicates one already in the results. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Sort List" checkbox will break apart a multi-line block of text and alphabetically sort the content on a line-by-line basis.
+
+The "Remove Duplicates" checkbox is used to remove any line entry that is a duplicate entry, meaning the content is not unique.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Sorts a multi-line block of text The "Sort List" checkbox will break apart a mul
 </div>
 
 {/*
-Generated page — node: vTextSortLines (Core/Text/Utility).
-Source: fuse vTextSortLines.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

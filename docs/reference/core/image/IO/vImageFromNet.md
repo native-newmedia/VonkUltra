@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vImageFromNet
-description: "Reads an Image object from a network URL The \"Input\" control is used to define the image URL such as an http://, https://, or file:/// based resource."
+description: "Reads an Image object from a network URL."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageFromNet
 
-Reads an Image object from a network URL The "Input" control is used to define the image URL such as an http://, https://, or file:/// based resource. The URL can be driven externally by a Text data type connection to the node. The "File Type" ComboBox control helps Fusion decode the exact type of content being downloaded when the media is loaded into the Fusion viewer window context. An example image you can use to test this node is an Eastern Canada weather satellite URL: https://weather.gc.ca/data/satellite/goes_ecan_1070_100.jpg
+Reads an Image object from a network URL.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -29,6 +29,15 @@ Reads an Image object from a network URL The "Input" control is used to define t
 | View URL | Float | `—` | Opens Input's URL in the system's default web browser, for a quick sanity check of the source. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Input" control is used to define the image URL such as an http://, https://, or file:/// based resource.
+
+The URL can be driven externally by a Text data type connection to the node. The "File Type" ComboBox control helps Fusion decode the exact type of content being downloaded when the media is loaded into the Fusion viewer window context. An example image you can use to test this node is an Eastern Canada weather satellite URL: https://weather.gc.ca/data/satellite/goes_ecan_1070_100.jpg
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Reads an Image object from a network URL The "Input" control is used to define t
 </div>
 
 {/*
-Generated page — node: vImageFromNet (Core/Image/IO).
-Source: fuse vImageFromNet.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

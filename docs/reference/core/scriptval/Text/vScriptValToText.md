@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValToText
-description: "Convert a Fusion ScriptVal object into Text The Text based multi-line output from this node can be displayed in the Inspector view with the vTextViewer node."
+description: "Convert a Fusion ScriptVal object into Text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToText
 
-Convert a Fusion ScriptVal object into Text The Text based multi-line output from this node can be displayed in the Inspector view with the vTextViewer node.
+Convert a Fusion ScriptVal object into Text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,8 +24,15 @@ Convert a Fusion ScriptVal object into Text The Text based multi-line output fro
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| ScriptVal | ScriptVal | `—` | ScriptVal value to convert to multi-line Text — pair with a vTextViewer downstream to inspect it in the Inspector. |
+| ScriptVal | ScriptVal | `—` | ScriptVal value to convert to multi-line Text. Pair with a vTextViewer downstream to inspect it in the Inspector. |
 | Show Input | Integer | `1.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The Text based multi-line output from this node can be displayed in the Inspector view with the vTextViewer node.
+
+</details>
 
 
 ## Related Nodes
@@ -35,6 +42,5 @@ Convert a Fusion ScriptVal object into Text The Text based multi-line output fro
 </div>
 
 {/*
-Generated page — node: vScriptValToText (Core/ScriptVal/Text).
-Source: fuse vScriptValToText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValToXML
-description: "Casts a ScriptVal object into XML text"
+description: "Casts a ScriptVal object into XML text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToXML
 
-Casts a ScriptVal object into XML text
+Casts a ScriptVal object into XML text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -25,7 +25,8 @@ Casts a ScriptVal object into XML text
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | ScriptVal | ScriptVal | `—` | ScriptVal Lua table to cast into XML text. |
-| Sort List | Integer | `0.0` | Sorts keys alphabetically in the resulting XML, instead of preserving source order. |
+| Sort List | Integer | `0.0` | Sorts the entries with table.sort before output. Affects array-style lists only. Object keys keep their order. |
+
 
 
 ## Related Nodes
@@ -35,6 +36,5 @@ Casts a ScriptVal object into XML text
 </div>
 
 {/*
-Generated page — node: vScriptValToXML (Core/ScriptVal/XML).
-Source: fuse vScriptValToXML.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,11 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Unifies the slash direction on filepaths The "Slash Direction" multi-button control allows you
-    to choose if you want Windows (\\) or Linux (/) style slashes for your output text.
+  tagline: Unifies the slash direction on filepaths.
   overview: null
   description:
+    - >-
+      The "Slash Direction" multi-button control allows you to choose if you want Windows (\\) or
+      Linux (/) style slashes for your output text.
     - >-
       The "Remove Duplicate Slashes" checkbox will replace any occurrence for two adjacent slashes
       with a single slash. This option is something you might not want to use if UNC file paths are
@@ -22,8 +23,8 @@ curated:
     - name: vTextFromCSVViewer
   params:
     Text: The filepath text to normalize.
-    SlashDirection: Output slash style — Windows (`\\`) or Linux (`/`).
-    RemoveDuplicates: Collapses adjacent double slashes into one — avoid this if UNC paths are in use.
+    SlashDirection: Output slash style. Windows (`\\`) or Linux (`/`).
+    RemoveDuplicates: Collapses adjacent double slashes into one. Avoid this if UNC paths are in use.
 legacy_text: >-
   Unifies the slash direction on filepaths The "Slash Direction" multi-button control allows you to
   choose if you want Windows (\\) or Linux (/) style slashes for your output text. The "Remove
@@ -32,7 +33,7 @@ legacy_text: >-
   filenames used in your pipeline.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 68
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ea1101b1d13e

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vNumberFromText
-description: "Returns a number from a Fusion Text object This node converts an ASCII text based string that holds numerical content like \"5\" into an actual number data type…"
+description: "Returns a number from a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFromText
 
-Returns a number from a Fusion Text object This node converts an ASCII text based string that holds numerical content like "5" into an actual number data type that can have math operations performed on the value. This is a useful step if you need to connect a numerical value to an Inspector based attribute on another node.
+Returns a number from a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,8 +24,15 @@ Returns a number from a Fusion Text object This node converts an ASCII text base
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | The text string to convert — its content must be numeric (e.g. "5"). |
+| Text | Text | `—` | The text string to convert. Its content must be numeric (e.g. "5"). |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node converts an ASCII text based string that holds numerical content like "5" into an actual number data type that can have math operations performed on the value. This is a useful step if you need to connect a numerical value to an Inspector based attribute on another node.
+
+</details>
 
 
 ## Related Nodes
@@ -36,6 +43,5 @@ Returns a number from a Fusion Text object This node converts an ASCII text base
 </div>
 
 {/*
-Generated page — node: vNumberFromText (Core/Number/Text).
-Source: fuse vNumberFromText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

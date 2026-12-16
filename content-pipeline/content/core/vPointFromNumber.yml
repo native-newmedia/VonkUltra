@@ -3,7 +3,7 @@ datatype: Point
 function: Number
 legacy_names: []
 curated:
-  tagline: Return a Fusion Point object from two numbers
+  tagline: Return a Fusion Point object from two numbers.
   overview: null
   description: []
   features: []
@@ -18,7 +18,7 @@ curated:
 legacy_text: Return a Fusion Point object from two numbers
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3ab19e38f59a

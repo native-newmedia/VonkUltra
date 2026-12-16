@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Point
 legacy_names: []
 curated:
-  tagline: Return a Fusion Point object from a ScriptVal
+  tagline: Return a Fusion Point object from a ScriptVal.
   overview: null
   description: []
   features: []
@@ -16,7 +16,7 @@ curated:
 legacy_text: Return a Fusion Point object from a ScriptVal
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 54ca468ce318

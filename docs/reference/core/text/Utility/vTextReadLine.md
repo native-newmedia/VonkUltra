@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vTextReadLine
-description: "Creates a Fusion Text object by extracting a single line of text from a multi-line text block The \"Index\" control accepts integer based number input connections."
+description: "Creates a Fusion Text object by extracting a single line of text from a multi-line text block."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextReadLine
 
-Creates a Fusion Text object by extracting a single line of text from a multi-line text block The "Index" control accepts integer based number input connections. Typically a vNumberCompReqTime or vNumberCompCurrentTime node will be used to scan through the text input contents one frame at a time. If your timeline start frame is not frame 1, you can use a vNumberAdd / vNumberSubtract node to shift the frame incrementing value that is fed into the "Index" control. This allows your starting frame of either frame 0, frame 1000, or frame 1001 to be accessed effortlessly as an index value of 1 (meaning line one). The counterpoint to the vTextReadLine node is the vTextAccumulator node that combines single line elements of text into a multi-line text block of text. The "Display Lines" control is used to adjust how many visible lines of text are shown in the preview area at once. This number can be lowered if you want to have the vTextViewer node shortened to reduce the amount of vertical screen space used in the Inspector. The "Wrap Lines" checkbox makes it possible to enable/disable line wrapping in the Input field preview area.
+Creates a Fusion Text object by extracting a single line of text from a multi-line text block.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,11 +24,20 @@ Creates a Fusion Text object by extracting a single line of text from a multi-li
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Index | Integer | `1` | Line number to extract — typically driven by vNumberCompReqTime or vNumberCompCurrentTime to scan through Input one frame at a time. |
+| Index | Integer | `1` | Line number to extract. Typically driven by vNumberCompReqTime or vNumberCompCurrentTime to scan through Input one frame at a time. |
 | Input | Text | `—` | The multi-line text block to read a line from. |
 | Display Lines | Integer | `10` | Number of lines shown in the Input text box in the Inspector. |
 | Wrap Lines | Integer | `0.0` | Wraps long lines in the Input text box instead of scrolling horizontally. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Index" control accepts integer based number input connections.
+
+Typically a vNumberCompReqTime or vNumberCompCurrentTime node will be used to scan through the text input contents one frame at a time. If your timeline start frame is not frame 1, you can use a vNumberAdd / vNumberSubtract node to shift the frame incrementing value that is fed into the "Index" control. This allows your starting frame of either frame 0, frame 1000, or frame 1001 to be accessed as an index value of 1 (meaning line one). The counterpoint to the vTextReadLine node is the vTextAccumulator node that combines single line elements of text into a multi-line text block of text. The "Display Lines" control is used to adjust how many visible lines of text are shown in the preview area at once. This number can be lowered if you want to have the vTextViewer node shortened to reduce the amount of vertical screen space used in the Inspector. The "Wrap Lines" checkbox makes it possible to enable/disable line wrapping in the Input field preview area.
+
+</details>
 
 
 ## Related Nodes
@@ -41,6 +50,5 @@ Creates a Fusion Text object by extracting a single line of text from a multi-li
 </div>
 
 {/*
-Generated page — node: vTextReadLine (Core/Text/Utility).
-Source: fuse vTextReadLine.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

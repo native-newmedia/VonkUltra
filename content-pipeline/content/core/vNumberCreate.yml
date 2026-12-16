@@ -3,11 +3,10 @@ datatype: Number
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Number object This node is the starting point for most number data type based
-    node graphs.
+  tagline: Creates a Fusion Number object.
   overview: null
   description:
+    - This node is the starting point for most number data type based node graphs.
     - The output is a floating point number that can go up to "1e+38".
   features: []
   connections: []
@@ -24,7 +23,7 @@ legacy_text: >-
   node graphs. The output is a floating point number that can go up to "1e+38".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 32
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 30529cf4b7c4

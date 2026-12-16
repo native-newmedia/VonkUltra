@@ -3,11 +3,12 @@ datatype: Text
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads text strings from a Fusion .comp file This node tunnels inside of an external Fusion .comp
-    file on disk and extracts string elements.
+  tagline: Reads text strings from a Fusion .comp file.
   overview: null
   description:
+    - >-
+      This node tunnels inside of an external Fusion .comp file on disk and extracts string
+      elements.
     - >-
       These text strings are typically filepaths. The "File" text field specifies which .comp file
       should be parsed. The "Match" text field helps sort the content returned to filter the
@@ -45,7 +46,7 @@ legacy_text: >-
   line entry that is a duplicate entry, meaning the content is not unique.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 138
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c15ae1dca6ca

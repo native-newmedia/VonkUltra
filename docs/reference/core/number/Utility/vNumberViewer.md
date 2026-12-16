@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberViewer
-description: "View the Fusion number object in the Inspector"
+description: "View the Fusion number object in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberViewer
 
-View the Fusion number object in the Inspector
+View the Fusion number object in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -27,6 +27,7 @@ View the Fusion number object in the Inspector
 | Number | Float | `0` | The connected number value, shown read-only in the Inspector. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -35,6 +36,5 @@ View the Fusion number object in the Inspector
 </div>
 
 {/*
-Generated page — node: vNumberViewer (Core/Number/Utility).
-Source: fuse vNumberViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

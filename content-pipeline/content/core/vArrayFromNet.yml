@@ -18,7 +18,7 @@ curated:
 legacy_text: Reads JSON from a network URL and outputs a JSON array object.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 12
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f5b7362205f0

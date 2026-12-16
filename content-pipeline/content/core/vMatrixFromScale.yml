@@ -3,7 +3,7 @@ datatype: Matrix
 function: Transform
 legacy_names: []
 curated:
-  tagline: Creates a scale matrix
+  tagline: Creates a scale matrix.
   overview: null
   description: []
   features: []
@@ -14,11 +14,15 @@ curated:
     - name: vMatrixFromTranslation
     - name: vMatrixToEuler
     - name: vMatrixToRotation
-  params: {}
+  params:
+    Scale.X: Scale factor along X. Default 1.
+    Scale.Y: Scale factor along Y. Default 1.
+    Scale.Z: Scale factor along Z. Default 1.
+    ShowInput: Shows or hides the X Scale, Y Scale and Z Scale connections in the Flow view.
 legacy_text: Creates a scale matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5c68722910bf

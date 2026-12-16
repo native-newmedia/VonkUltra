@@ -3,7 +3,7 @@ datatype: JSON
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operation on JSON
+  tagline: Time based operation on JSON.
   overview: null
   description: []
   features: []
@@ -13,13 +13,13 @@ curated:
     - name: vJSONTimeStretch
   params:
     Input: JSON text to re-time.
-    Speed: Playback rate multiplier applied when reading the value across frames — 1.0 is normal speed.
+    Speed: Playback rate multiplier applied when reading the value across frames. 1.0 is normal speed.
     Delay: Time offset in frames applied before the speed change.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Time based operation on JSON
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b7344586ef66

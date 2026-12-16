@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValGetElementToNumber
-description: "Gets an element from a ScriptVal array"
+description: "Gets an element from a ScriptVal array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValGetElementToNumber
 
-Gets an element from a ScriptVal array
+Gets an element from a ScriptVal array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -29,6 +29,7 @@ Gets an element from a ScriptVal array
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Gets an element from a ScriptVal array
 </div>
 
 {/*
-Generated page — node: vScriptValGetElementToNumber (Core/ScriptVal/Key Value).
-Source: fuse vScriptValGetElementToNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

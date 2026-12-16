@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vTextCreatePlatformBrowse
-description: "Creates a unique Fusion Text object per OS platform This node provides a series of Browse buttons and text fields that allow you to enter three different string values."
+description: "Creates a unique Fusion Text object per OS platform."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCreatePlatformBrowse
 
-Creates a unique Fusion Text object per OS platform This node provides a series of Browse buttons and text fields that allow you to enter three different string values. The correct string that matches the current operating system platform will be returned when the comp is rendered. This node is a handy way to define the correct parameters to use with a vTextSubFormat or ProcessOpen node.
+Creates a unique Fusion Text object per OS platform.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,10 +24,19 @@ Creates a unique Fusion Text object per OS platform This node provides a series 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Mac | Text | `—` | String used when rendering on macOS — click Browse to fill it in via a file picker dialog. |
-| Windows | Text | `—` | String used when rendering on Windows — click Browse to fill it in via a file picker dialog. |
-| Linux | Text | `—` | String used when rendering on Linux — click Browse to fill it in via a file picker dialog. |
+| Mac | Text | `—` | String used when rendering on macOS. Click Browse to fill it in via a file picker dialog. |
+| Windows | Text | `—` | String used when rendering on Windows. Click Browse to fill it in via a file picker dialog. |
+| Linux | Text | `—` | String used when rendering on Linux. Click Browse to fill it in via a file picker dialog. |
 | Expand PathMaps | Integer | `0.0` | Converts a relative PathMap-based filepath into an absolute path on the output. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node provides a series of Browse buttons and text fields that allow you to enter three different string values.
+
+The correct string that matches the current operating system platform will be returned when the comp is rendered. This node is a handy way to define the correct parameters to use with a vTextSubFormat or ProcessOpen node.
+
+</details>
 
 
 ## Related Nodes
@@ -40,6 +49,5 @@ Creates a unique Fusion Text object per OS platform This node provides a series 
 </div>
 
 {/*
-Generated page — node: vTextCreatePlatformBrowse (Core/Text/Create).
-Source: fuse vTextCreatePlatformBrowse.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,7 +3,7 @@ datatype: Gradient
 function: Utility
 legacy_names: []
 curated:
-  tagline: View a Gradient object in the Inspector
+  tagline: View a Gradient object in the Inspector.
   overview: null
   description: []
   features: []
@@ -17,13 +17,15 @@ curated:
   params:
     Gradient: Gradient to preview as a strip of colour swatches.
     ShowDump: Prints the gradient's colour stops to the console each frame.
+    Low: Index of the first gradient color shown. Default 1.
+    High: Index of the last gradient color shown. Default 50.
 legacy_text: View a Gradient object in the Inspector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5fb6ce933b97
   page_only_params:
     - Low
     - High

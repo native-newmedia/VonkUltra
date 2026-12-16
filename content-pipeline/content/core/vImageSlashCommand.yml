@@ -3,7 +3,7 @@ datatype: Image
 function: Script
 legacy_names: []
 curated:
-  tagline: Run a Console Fuse SlashCommand as a node
+  tagline: Run a Console Fuse SlashCommand as a node.
   overview: null
   description: []
   features: []
@@ -17,12 +17,13 @@ curated:
     DisplayLines: Number of visible lines in the Text editor before scrolling.
     WrapLines: Wraps long lines in the Text editor instead of scrolling horizontally.
     ShowInput: Reveals the wire for the Text connection in the Flow view.
+    'N': Read-only list of example SlashCommands.
 legacy_text: Run a Console Fuse SlashCommand as a node
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b43aa1007f66
   page_only_params:
     - '[=[SlashCommand Examples: /footage list  /for (selected|visible|all) [tooltype['

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vNumberMax
-description: "Returns the maximum of two numbers"
+description: "Returns the maximum of two numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberMax
 
-Returns the maximum of two numbers
+Returns the maximum of two numbers.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -25,8 +25,9 @@ Returns the maximum of two numbers
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Number1 | Float | `0` | First value to compare. |
-| Number2 | Float | `0` | Second value to compare — Output is whichever of Number1/Number2 is larger. |
+| Number2 | Float | `0` | Second value to compare. Output is whichever of Number1/Number2 is larger. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Number1/Number2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Returns the maximum of two numbers
 </div>
 
 {/*
-Generated page — node: vNumberMax (Core/Number/Operators).
-Source: fuse vNumberMax.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

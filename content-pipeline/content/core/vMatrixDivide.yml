@@ -3,13 +3,9 @@ datatype: Matrix
 function: Operators
 legacy_names: []
 curated:
-  tagline: Divides two matrices, element-wise.
+  tagline: Divides one matrix by another.
   overview: null
-  description:
-    - >-
-      (The old Docsify source text said "Divides a matrix by a number" — a copy-paste leftover from
-      vMatrixDivideNumber; the fuse's own `REGS_OpDescription` and its two-matrix
-      `Matrix1`/`Matrix2` inputs confirm it actually operates on two matrices.)
+  description: []
   features: []
   connections: []
   difficulty: null
@@ -20,7 +16,7 @@ curated:
     - name: vMatrixMultiply
   params:
     Matrix1: First matrix operand.
-    Matrix2: Second matrix operand — Matrix1 is divided by it, element-wise.
+    Matrix2: Second matrix operand. Matrix1 is divided by it with the matrix module's div function.
     ShowInput: Reveals the wires for the Matrix1/Matrix2 connections in the Flow view.
 legacy_text: >-
   Divides two matrices, element-wise. (The old Docsify source text said "Divides a matrix by a
@@ -28,7 +24,11 @@ legacy_text: >-
   its two-matrix `Matrix1`/`Matrix2` inputs confirm it actually operates on two matrices.)
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 38
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f13893628dbb
+note: >-
+  The registered description (REGS_OpDescription) says "Divides two matrices" and the old Docsify
+  text said "Divides a matrix by a number", which belongs to vMatrixDivideNumber. The node takes
+  Matrix1 and Matrix2.

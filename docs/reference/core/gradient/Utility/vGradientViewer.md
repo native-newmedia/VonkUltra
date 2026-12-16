@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vGradientViewer
-description: "View a Gradient object in the Inspector"
+description: "View a Gradient object in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientViewer
 
-View a Gradient object in the Inspector
+View a Gradient object in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -30,6 +30,7 @@ View a Gradient object in the Inspector
 | ScriptVal | ScriptVal | `—` | Read-only tree view of the gradient's colour stops. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ View a Gradient object in the Inspector
 </div>
 
 {/*
-Generated page — node: vGradientViewer (Core/Gradient/Utility).
-Source: fuse vGradientViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberFromMatrix
-description: "Returns a number from a matrix"
+description: "Returns a number from a matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFromMatrix
 
-Returns a number from a matrix
+Returns a number from a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -30,6 +30,7 @@ Returns a number from a matrix
 | Show Input | Integer | `0.0` | Reveals the wire for the Matrix connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Returns a number from a matrix
 </div>
 
 {/*
-Generated page — node: vNumberFromMatrix (Core/Number/Matrix).
-Source: fuse vNumberFromMatrix.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

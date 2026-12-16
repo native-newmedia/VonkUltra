@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vVectorSlice
-description: "Slices a vector"
+description: "Slices a vector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorSlice
 
-Slices a vector
+Slices a vector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -29,6 +29,7 @@ Slices a vector
 | Show Input | Integer | `1.0` | Reveals the wire for the Vector connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Slices a vector
 </div>
 
 {/*
-Generated page — node: vVectorSlice (Core/Vector/Operators).
-Source: fuse vVectorSlice.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

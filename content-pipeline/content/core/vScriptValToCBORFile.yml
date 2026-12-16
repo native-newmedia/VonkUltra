@@ -3,7 +3,7 @@ datatype: CBOR
 function: ScriptVal
 legacy_names: []
 curated:
-  tagline: Writes a Fusion ScriptVal object to a CBOR binary file
+  tagline: Writes a Fusion ScriptVal object to a CBOR binary file.
   overview: null
   description: []
   features: []
@@ -18,7 +18,7 @@ curated:
 legacy_text: Writes a Fusion ScriptVal object to a CBOR binary file
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6099f4df45bc

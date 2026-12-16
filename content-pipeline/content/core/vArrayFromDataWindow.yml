@@ -3,7 +3,7 @@ datatype: Array
 function: Create
 legacy_names: []
 curated:
-  tagline: Casts DataWindow to an array
+  tagline: Casts the metadata of an image to a JSON array.
   overview: null
   description: []
   features: []
@@ -15,12 +15,15 @@ curated:
     - name: vArrayFromLuaTable
     - name: vArrayFromMediaIn
   params:
-    Input: Image whose DataWindow (the image's active pixel bounding box) is converted to an array.
+    Input: Image whose Metadata record is converted to a JSON array.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Casts DataWindow to an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 94709fe5f808
+note: >-
+  The registered description says the node casts the DataWindow to an array. Process() reads the
+  image Metadata (the DataWindow value is unused), so the output is the metadata.

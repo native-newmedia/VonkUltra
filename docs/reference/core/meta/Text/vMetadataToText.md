@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vMetadataToText
-description: "Creates a Fusion Text object from metadata This node is similar to the GetMetadata.fuse with the addition of a \"Key\" input connection on the node that accepts a Text data type."
+description: "Creates a Fusion Text object from metadata."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataToText
 
-Creates a Fusion Text object from metadata This node is similar to the GetMetadata.fuse with the addition of a "Key" input connection on the node that accepts a Text data type. The "Key" field is used to specify the metadata record. An example of an image metadata record "Key" entry would be the Loader node added attribute of "Filename".
+Creates a Fusion Text object from metadata.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -28,6 +28,15 @@ Creates a Fusion Text object from metadata This node is similar to the GetMetada
 | Key | Text | `—` | Metadata field name to look up, e.g. the Loader node's `Filename` attribute. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node is similar to the GetMetadata.fuse with the addition of a "Key" input connection on the node that accepts a Text data type.
+
+The "Key" field is used to specify the metadata record. An example of an image metadata record "Key" entry would be the Loader node added attribute of "Filename".
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Creates a Fusion Text object from metadata This node is similar to the GetMetada
 </div>
 
 {/*
-Generated page — node: vMetadataToText (Core/Meta/Text).
-Source: fuse vMetadataToText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMetadataFromMediaIn
-description: "Creates a Fusion image with MediaIn MediaProps metadata This node is connected directly to a MediaIn node."
+description: "Creates a Fusion image with MediaIn MediaProps metadata."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataFromMediaIn
 
-Creates a Fusion image with MediaIn MediaProps metadata This node is connected directly to a MediaIn node. It extracts the MediaProps record from a MediaIn node and places that data into the image's metadata Lua table. The MediaProps based Metadata Lua table output is formatted like: \{ "MEDIA_FORMAT_TYPE":"PNG", "MEDIA_HEIGHT":64, "MEDIA_IS_SOURCE_RES":true, "MEDIA_LAYER_DESC":[], "MEDIA_MARK_IN":0, "MEDIA_MARK_OUT":0, "MEDIA_NAME":"Fusion-Logo.png" "MEDIA_NUM_FRAMES":1, "MEDIA_NUM_LAYERS":0, "MEDIA_PAR":1, "MEDIA_PATH":"/Users/vfx/Reactor/Deploy/Comps/Kartaverse/Vonk Ultra/Media/Fusion-Logo.png", "MEDIA_SRC_FRAME_RATE":24, "MEDIA_START_FRAME":0, "MEDIA_WIDTH":64, \}
+Creates a Fusion image with MediaIn MediaProps metadata.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -24,12 +24,20 @@ Creates a Fusion image with MediaIn MediaProps metadata This node is connected d
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| MediaIn Input | Image | `—` | The image connected directly from a MediaIn node — its MediaProps record is extracted and written into this node's output metadata. |
+| MediaIn Input | Image | `—` | The image connected directly from a MediaIn node. Its MediaProps record is extracted and written into this node's output metadata. |
 | Show Input | Integer | `1.0` | Reveals the wire for the MediaIn Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node is connected directly to a MediaIn node.
+
+It extracts the MediaProps record from a MediaIn node and places that data into the image's metadata Lua table. The MediaProps based Metadata Lua table output is formatted like: \&#123; "MEDIA_FORMAT_TYPE":"PNG", "MEDIA_HEIGHT":64, "MEDIA_IS_SOURCE_RES":true, "MEDIA_LAYER_DESC":[], "MEDIA_MARK_IN":0, "MEDIA_MARK_OUT":0, "MEDIA_NAME":"Fusion-Logo.png" "MEDIA_NUM_FRAMES":1, "MEDIA_NUM_LAYERS":0, "MEDIA_PAR":1, "MEDIA_PATH":"/Users/vfx/Reactor/Deploy/Comps/Kartaverse/Vonk Ultra/Media/Fusion-Logo.png", "MEDIA_SRC_FRAME_RATE":24, "MEDIA_START_FRAME":0, "MEDIA_WIDTH":64, \&#125;
+
+</details>
 
 
 
 {/*
-Generated page — node: vMetadataFromMediaIn (Core/Meta/Resolve).
-Source: fuse vMetadataFromMediaIn.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

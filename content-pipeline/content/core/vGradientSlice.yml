@@ -3,7 +3,7 @@ datatype: Gradient
 function: Utility
 legacy_names: []
 curated:
-  tagline: Extracts a range of color indexes from a Gradient
+  tagline: Extracts a range of color indexes from a Gradient.
   overview: null
   description: []
   features: []
@@ -16,14 +16,19 @@ curated:
     - name: vGradientSort
   params:
     Gradient: Gradient to slice.
-    Start: 1-based index of the first colour stop to keep.
-    Stop: 1-based index of the last colour stop to keep.
+    Start: >-
+      Index of the first colour stop to keep. The value goes straight to GetColor, which counts from
+      0, so 0 is the first stop. Default 1.
+    Stop: Index of the last colour stop to keep. Counts from 0 like Start. Default 1.
     ShowDump: Prints the sliced gradient to the console each frame.
     ShowInput: Reveals the wire for the Gradient connection in the Flow view.
 legacy_text: Extracts a range of color indexes from a Gradient
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 25d5af93a8c4
+note: >-
+  The old text said Start and Stop are 1-based. Process() passes them to gradient:GetColor, which is
+  0-based, so the default Start 1 skips the first stop.

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vArrayViewer
-description: "View a JSON array in the Inspector"
+description: "View a JSON array in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayViewer
 
-View a JSON array in the Inspector
+View a JSON array in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -26,9 +26,10 @@ View a JSON array in the Inspector
 |---|---|---|---|
 | Text | DATATYPE | `—` | JSON array text to inspect. |
 | Show Dump | Integer | `0.0` | Prints the parsed array structure to the console each frame, in addition to the tree view below. |
-| Sort List | Integer | `0.0` | Sorts keys alphabetically in the tree view below, instead of showing them in source order. |
+| Sort List | Integer | `0.0` | Sorts the entries with table.sort before output. Affects array-style lists only. Object keys keep their order. |
 | Display Lines | Integer | `25` | Number of visible lines in the tree view before scrolling. |
 | JSON | ScriptVal | `—` | Read-only tree view of the parsed array structure. |
+
 
 
 ## Related Nodes
@@ -41,6 +42,5 @@ View a JSON array in the Inspector
 </div>
 
 {/*
-Generated page — node: vArrayViewer (Core/Array/Utility).
-Source: fuse vArrayViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

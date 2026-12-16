@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vNumberEase
-description: "Performs a specific interpolation between two numbers during a defined time duration"
+description: "Performs a specific interpolation between two numbers during a defined time duration."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberEase
 
-Performs a specific interpolation between two numbers during a defined time duration
+Performs a specific interpolation between two numbers during a defined time duration.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -31,6 +31,7 @@ Performs a specific interpolation between two numbers during a defined time dura
 | Show Input | Integer | `0.0` | Reveals the wire for the Target Start Time connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -41,6 +42,5 @@ Performs a specific interpolation between two numbers during a defined time dura
 </div>
 
 {/*
-Generated page — node: vNumberEase (Core/Number/Operators).
-Source: fuse vNumberEase.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

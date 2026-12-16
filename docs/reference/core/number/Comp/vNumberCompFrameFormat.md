@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberCompFrameFormat
-description: "Returns the comp's frame format This node outputs a Width and Height parameter derived from the current comp's FrameFormat settings."
+description: "Returns the comp's frame format."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCompFrameFormat
 
-Returns the comp's frame format This node outputs a Width and Height parameter derived from the current comp's FrameFormat settings.
+Returns the comp's frame format.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,8 +24,15 @@ Returns the comp's frame format This node outputs a Width and Height parameter d
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Width | Float | `—` | Read-only — the comp's current Frame Format width, in pixels. |
-| Height | Float | `—` | Read-only — the comp's current Frame Format height, in pixels. |
+| Width | Float | `—` | Read-only. The comp's current Frame Format width, in pixels. |
+| Height | Float | `—` | Read-only. The comp's current Frame Format height, in pixels. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node outputs a Width and Height parameter derived from the current comp's FrameFormat settings.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Returns the comp's frame format This node outputs a Width and Height parameter d
 </div>
 
 {/*
-Generated page — node: vNumberCompFrameFormat (Core/Number/Comp).
-Source: fuse vNumberCompFrameFormat.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

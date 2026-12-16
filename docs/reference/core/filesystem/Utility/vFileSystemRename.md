@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemRename
 
-Rename a file or folder. This node can also be used to move files on disk.
+Rename a file or folder.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -25,9 +25,16 @@ Rename a file or folder. This node can also be used to move files on disk.
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Source | Text | `—` | Path to the file or folder to rename or move. |
-| Destination | Text | `—` | New path — a different filename renames in place; a different folder moves it. |
+| Destination | Text | `—` | New path. A different filename renames in place; a different folder moves it. |
 | Create Destination Directory | Integer | `1.0` | Creates the destination folder automatically if it doesn't already exist. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Source connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node can also be used to move files on disk.
+
+</details>
 
 
 ## Related Nodes
@@ -40,6 +47,5 @@ Rename a file or folder. This node can also be used to move files on disk.
 </div>
 
 {/*
-Generated page — node: vFileSystemRename (Core/FileSystem/Utility).
-Source: fuse vFileSystemRename.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

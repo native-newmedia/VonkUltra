@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vScriptValGetToNumber
-description: "Gets the value of a ScriptVal key as a Fusion Number The output from the vScriptValGetToNumber node is a Number based data type that can be used to drive…"
+description: "Gets the value of a ScriptVal key as a Fusion Number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValGetToNumber
 
-Gets the value of a ScriptVal key as a Fusion Number The output from the vScriptValGetToNumber node is a Number based data type that can be used to drive number based controls in the Inspector view like transforms, rotations, scale, angle, or other parameters. You can also use the Number based output from the vScriptValGetToNumber node to carry out further node-based math operations with nodes like vNumberAdd, vNumberSubtract, vNumberMultiply, vNumberDivide, etc..
+Gets the value of a ScriptVal key as a Fusion Number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,7 +27,14 @@ Gets the value of a ScriptVal key as a Fusion Number The output from the vScript
 | ScriptVal | ScriptVal | `—` | ScriptVal object to query. |
 | Key | Text | `—` | The key to look up, returned as a Number for driving Inspector controls or downstream math nodes. |
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
-| Get Key | Float | `—` | Renames this node to `scriptval_<Key>`, making it easy to identify which key it reads at a glance. |
+| Get Key | Float | `—` | Renames this node to `scriptval_&lt;Key>`, making it easy to identify which key it reads at a glance. |
+
+<details>
+<summary>Read the full description</summary>
+
+The output from the vScriptValGetToNumber node is a Number based data type that can be used to drive number based controls in the Inspector view like transforms, rotations, scale, angle, or other parameters. You can also use the Number based output from the vScriptValGetToNumber node to carry out further node-based math operations with nodes like vNumberAdd, vNumberSubtract, vNumberMultiply, vNumberDivide, etc..
+
+</details>
 
 
 ## Related Nodes
@@ -40,6 +47,5 @@ Gets the value of a ScriptVal key as a Fusion Number The output from the vScript
 </div>
 
 {/*
-Generated page — node: vScriptValGetToNumber (Core/ScriptVal/Key Value).
-Source: fuse vScriptValGetToNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

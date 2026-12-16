@@ -3,7 +3,7 @@ datatype: Number
 function: Matrix
 legacy_names: []
 curated:
-  tagline: Returns a matrix from a number
+  tagline: Returns a matrix from a number.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Returns a matrix from a number
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: d64be7c46ab7

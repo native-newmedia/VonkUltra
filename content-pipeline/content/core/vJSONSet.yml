@@ -3,11 +3,10 @@ datatype: JSON
 function: Key Value
 legacy_names: []
 curated:
-  tagline: >-
-    Sets a new key value pair in a JSON table The "Key" text-field lets you enter the name of the
-    JSON element to be modified/inserted.
+  tagline: Sets a new key value pair in a JSON table.
   overview: null
   description:
+    - The "Key" text-field lets you enter the name of the JSON element to be modified/inserted.
     - >-
       The 2nd text field is used for the "Value" field which holds the actual data you want to
       store. The vJSONSet node makes it possible to create new JSON data structures that can be
@@ -31,7 +30,7 @@ legacy_text: >-
   structures that can be saved to disk using a vJSONToFile node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 66
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2dda8d0756f5

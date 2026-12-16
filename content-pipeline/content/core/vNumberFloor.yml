@@ -3,12 +3,12 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the integer no less than a number This provides a way to round a floating point number
-    to a whole number (an integer value) by rounding downwards to
+  tagline: Returns the integer no less than a number.
   overview: null
   description:
-    - remove the digits to the right of the decimal place.
+    - >-
+      This provides a way to round a floating point number to a whole number (an integer value) by
+      rounding downwards to remove the digits to the right of the decimal place.
   features: []
   connections: []
   difficulty: null
@@ -26,7 +26,7 @@ legacy_text: >-
   decimal place.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 39
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2d0788322368

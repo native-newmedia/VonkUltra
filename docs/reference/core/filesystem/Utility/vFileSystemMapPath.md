@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vFileSystemMapPath
-description: "Expands a PathMap This node automatically converts a relative filepath into an absolute filepath on the output."
+description: "Expands a PathMap."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemMapPath
 
-Expands a PathMap This node automatically converts a relative filepath into an absolute filepath on the output. This is useful if you want to supply an executable program name, or a filename to an operation like the ProcessOpen node that carries out command-line tasks.
+Expands a PathMap.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -27,6 +27,15 @@ Expands a PathMap This node automatically converts a relative filepath into an a
 | Text | Text | `—` | Relative path (e.g. using a `Comp:/` PathMap) to expand into an absolute filepath. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node automatically converts a relative filepath into an absolute filepath on the output.
+
+This is useful if you want to supply an executable program name, or a filename to an operation like the ProcessOpen node that carries out command-line tasks.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Expands a PathMap This node automatically converts a relative filepath into an a
 </div>
 
 {/*
-Generated page — node: vFileSystemMapPath (Core/FileSystem/Utility).
-Source: fuse vFileSystemMapPath.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vPointCreate
-description: "Create a Fusion Point object"
+description: "Create a Fusion Point object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointCreate
 
-Create a Fusion Point object
+Create a Fusion Point object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -24,9 +24,10 @@ Create a Fusion Point object
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Point | Point | `—` | On-screen position picker — drag directly in the viewer or type X/Y values in the Inspector. |
+| Point | Point | `—` | On-screen position picker. Drag directly in the viewer or type X/Y values in the Inspector. |
 | Flip Horiz | Integer | `0.0` | Mirrors the X value around the center of the frame (X → 1 − X). |
 | Flip Vert | Integer | `0.0` | Mirrors the Y value around the center of the frame (Y → 1 − Y). |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Create a Fusion Point object
 </div>
 
 {/*
-Generated page — node: vPointCreate (Core/Point/Create).
-Source: fuse vPointCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

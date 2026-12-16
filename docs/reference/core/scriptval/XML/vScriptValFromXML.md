@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromXML
-description: "Creates a ScriptVal object from XML This node accepts a text based input in an XML format."
+description: "Creates a ScriptVal object from XML."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromXML
 
-Creates a ScriptVal object from XML This node accepts a text based input in an XML format. The result is translated into a ScriptVal object on the output.
+Creates a ScriptVal object from XML.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -26,6 +26,15 @@ Creates a ScriptVal object from XML This node accepts a text based input in an X
 |---|---|---|---|
 | Input | Text | `—` | XML text to convert into a ScriptVal Lua table. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node accepts a text based input in an XML format.
+
+The result is translated into a ScriptVal object on the output.
+
+</details>
+
 
 ## Related Nodes
 
@@ -34,6 +43,5 @@ Creates a ScriptVal object from XML This node accepts a text based input in an X
 </div>
 
 {/*
-Generated page — node: vScriptValFromXML (Core/ScriptVal/XML).
-Source: fuse vScriptValFromXML.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vImageCreateLine
-description: "Creates a Line Shape object"
+description: "Draws a line onto an image."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageCreateLine
 
-Creates a Line Shape object
+Draws a line onto an image.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -45,7 +45,7 @@ Creates a Line Shape object
 
 
 
+
 {/*
-Generated page — node: vImageCreateLine (Core/Image/Shape).
-Source: fuse vImageCreateLine.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

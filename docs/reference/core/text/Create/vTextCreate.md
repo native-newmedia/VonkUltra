@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextCreate
-description: "Creates a Fusion Text object This is the standard starting point for generating new Text data type based content."
+description: "Creates a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCreate
 
-Creates a Fusion Text object This is the standard starting point for generating new Text data type based content.
+Creates a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,13 @@ Creates a Fusion Text object This is the standard starting point for generating 
 |---|---|---|---|
 | Text | Text | `—` | The text string to output. |
 
+<details>
+<summary>Read the full description</summary>
+
+This is the standard starting point for generating new Text data type based content.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +44,5 @@ Creates a Fusion Text object This is the standard starting point for generating 
 </div>
 
 {/*
-Generated page — node: vTextCreate (Core/Text/Create).
-Source: fuse vTextCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

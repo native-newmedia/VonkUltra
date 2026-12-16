@@ -17,6 +17,7 @@ curated:
     - name: vBase64EncodeFromText
   params:
     File: Path to the file to Base64-encode.
+    ShowInput: Shows or hides the File connection in the Flow view.
 legacy_text: >-
   Base64 encodes a file into a Fusion Text object. This node converts the contents of an external
   file into a Base64 format. This can help with tasks like creating PNG format imagery that can be
@@ -24,7 +25,7 @@ legacy_text: >-
   specify the filepath to a document.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 60
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: bfab96207dfb

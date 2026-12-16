@@ -3,7 +3,7 @@ datatype: Array
 function: Substring
 legacy_names: []
 curated:
-  tagline: Concatenates an array
+  tagline: Returns a sub-range of an array.
   overview: null
   description: []
   features: []
@@ -14,13 +14,17 @@ curated:
     Input: JSON array text to slice.
     Start: 1-based index of the first element to keep.
     End: >-
-      Index of the last element to keep. -1 means the last element, -2 the second-to-last, and so
-      on.
+      Index of the last element to keep. The value goes straight to table.unpack, so a negative
+      value returns no elements. Default -1.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Concatenates an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2e1460bb8422
+note: >-
+  End defaults to -1. Process() passes it to table.unpack(array, Start, End), which returns nothing
+  for a negative End, so the default output is an empty array. The old text said -1 means the last
+  element.

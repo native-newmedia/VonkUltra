@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberCreate
-description: "Creates a Fusion Number object This node is the starting point for most number data type based node graphs."
+description: "Creates a Fusion Number object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCreate
 
-Creates a Fusion Number object This node is the starting point for most number data type based node graphs. The output is a floating point number that can go up to "1e+38".
+Creates a Fusion Number object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -26,6 +26,15 @@ Creates a Fusion Number object This node is the starting point for most number d
 |---|---|---|---|
 | Number | Float | `0` | The number value to output. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node is the starting point for most number data type based node graphs.
+
+The output is a floating point number that can go up to "1e+38".
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Creates a Fusion Number object This node is the starting point for most number d
 </div>
 
 {/*
-Generated page — node: vNumberCreate (Core/Number/Create).
-Source: fuse vNumberCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vNumberCompGlobalStart
-description: "Returns the comp's Global Start This is the first frame of the full Fusion timeline range."
+description: "Returns the comp's Global Start."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCompGlobalStart
 
-Returns the comp's Global Start This is the first frame of the full Fusion timeline range. This number is not always set to the same range as the render start timeline control.
+Returns the comp's Global Start.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,7 +24,16 @@ Returns the comp's Global Start This is the first frame of the full Fusion timel
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Global Start Time | Float | `—` | Read-only — the first frame of the full Fusion timeline range. |
+| Global Start Time | Float | `—` | Read-only. The first frame of the full Fusion timeline range. |
+
+<details>
+<summary>Read the full description</summary>
+
+This is the first frame of the full Fusion timeline range.
+
+This number is not always set to the same range as the render start timeline control.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +46,5 @@ Returns the comp's Global Start This is the first frame of the full Fusion timel
 </div>
 
 {/*
-Generated page — node: vNumberCompGlobalStart (Core/Number/Comp).
-Source: fuse vNumberCompGlobalStart.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

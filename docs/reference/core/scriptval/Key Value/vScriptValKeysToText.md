@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vScriptValKeysToText
-description: "Returns the keys present in a ScriptVal object"
+description: "Returns the keys present in a ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValKeysToText
 
-Returns the keys present in a ScriptVal object
+Returns the keys present in a ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,7 +24,8 @@ Returns the keys present in a ScriptVal object
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| ScriptVal | ScriptVal | `—` | ScriptVal object to inspect — Output lists its key names as Text. |
+| ScriptVal | ScriptVal | `—` | ScriptVal object to inspect. Output lists its key names as Text. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Returns the keys present in a ScriptVal object
 </div>
 
 {/*
-Generated page — node: vScriptValKeysToText (Core/ScriptVal/Key Value).
-Source: fuse vScriptValKeysToText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

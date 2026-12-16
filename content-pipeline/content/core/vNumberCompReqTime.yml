@@ -3,11 +3,10 @@ datatype: Number
 function: Comp
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the comp's request time This is the currently requested frame that is being processed at
-    render time.
+  tagline: Returns the comp's request time.
   overview: null
   description:
+    - This is the currently requested frame that is being processed at render time.
     - >-
       It supports temporal effects like the vTextAccumulator node that iterates over a frame
       duration.
@@ -28,7 +27,7 @@ legacy_text: >-
   frame duration.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 32
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 1eeb9d0e1d83

@@ -3,14 +3,13 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Create a Fusion ScriptVal object from a Fusion ping hosts subnet scan The ScriptVal formatted
-    Lua table output looks like this: \{ \{ Platform = "Windows",
+  tagline: Create a Fusion ScriptVal object from a Fusion ping hosts subnet scan.
   overview: null
   description:
     - >-
-      Version = "18.0", Hosts = \{ "FusionServer", "Fusion", "Fusion", "Fusion" \}, HostName = "R1",
-      IP = "10.20.30.1", UserName = "R1$" \}, \}
+      The ScriptVal formatted Lua table output looks like this: \{ \{ Platform = "Windows", Version
+      = "18.0", Hosts = \{ "FusionServer", "Fusion", "Fusion", "Fusion" \}, HostName = "R1", IP =
+      "10.20.30.1", UserName = "R1$" \}, \}
   features: []
   connections: []
   difficulty: null
@@ -27,7 +26,7 @@ legacy_text: >-
   "R1$" \}, \}
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 48
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 459faaed842d

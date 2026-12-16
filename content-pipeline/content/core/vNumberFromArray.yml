@@ -3,11 +3,12 @@ datatype: Number
 function: Array
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Number from an array The "Index" control allows you to select the array item (cell) to
-    return as a number based value.
+  tagline: Creates a Number from an array.
   overview: null
-  description: []
+  description:
+    - >-
+      The "Index" control allows you to select the array item (cell) to return as a number based
+      value.
   features: []
   connections: []
   difficulty: null
@@ -20,7 +21,7 @@ legacy_text: >-
   return as a number based value.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 24
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 83fb66551901

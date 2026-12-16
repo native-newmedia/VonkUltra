@@ -5,11 +5,7 @@ legacy_names: []
 curated:
   tagline: Computes the dot product of two vectors.
   overview: null
-  description:
-    - >-
-      (The source fuse's own description string says "Adds two vectors" — a copy-paste leftover from
-      vVectorAdd; the node's actual output, confirmed from its `Process` function, is the dot
-      product.)
+  description: []
   features: []
   connections: []
   difficulty: null
@@ -20,7 +16,7 @@ curated:
     - name: vVectorMultiplyNumber
   params:
     Vector1: First vector operand (encoded as text).
-    Vector2: Second vector operand — Output is the scalar dot product Vector1 · Vector2.
+    Vector2: Second vector operand. Output is the scalar dot product Vector1 · Vector2.
     ShowInput: Reveals the wires for the Vector1/Vector2 connections in the Flow view.
 legacy_text: >-
   Computes the dot product of two vectors. (The source fuse's own description string says "Adds two
@@ -28,7 +24,10 @@ legacy_text: >-
   `Process` function, is the dot product.)
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 36
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c9a5e0f19f53
+note: >-
+  The registered description says "Adds two vectors", copied from vVectorAdd. Process() computes the
+  dot product.

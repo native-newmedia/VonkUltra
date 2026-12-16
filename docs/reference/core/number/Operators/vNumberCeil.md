@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberCeil
-description: "Returns the integer no greater than a number This provides a way to round a floating point number to a whole number (an integer value) by rounding upwards to…"
+description: "Returns the integer no greater than a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCeil
 
-Returns the integer no greater than a number This provides a way to round a floating point number to a whole number (an integer value) by rounding upwards to remove the digits to the right of the decimal place. Ceil (ceiling) is the counterpoint to the floor rounding method.
+Returns the integer no greater than a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -27,6 +27,13 @@ Returns the integer no greater than a number This provides a way to round a floa
 | Number | Float | `0` | Value to round up to the nearest integer. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Number connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This provides a way to round a floating point number to a whole number (an integer value) by rounding upwards to remove the digits to the right of the decimal place. Ceil (ceiling) is the counterpoint to the floor rounding method.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +45,5 @@ Returns the integer no greater than a number This provides a way to round a floa
 </div>
 
 {/*
-Generated page — node: vNumberCeil (Core/Number/Operators).
-Source: fuse vNumberCeil.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

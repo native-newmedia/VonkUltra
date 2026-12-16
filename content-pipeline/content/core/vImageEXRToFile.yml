@@ -3,11 +3,10 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Saves an EXR image to disk The "Filename" control can be driven externally by a Text data type
-    connection to the node.
+  tagline: Saves an EXR image to disk.
   overview: null
-  description: []
+  description:
+    - The "Filename" control can be driven externally by a Text data type connection to the node.
   features: []
   connections: []
   difficulty: null
@@ -19,12 +18,15 @@ curated:
   params:
     Input: Image to save as EXR.
     Filename: Destination path for the saved file. Can be driven externally by a Text data type connection.
+    Compression: >-
+      EXR compression: None, RLE, ZIP Scanline, ZIP, Piz (wavelet), Pxr24, B44, B44A, DWA or DWAB.
+      Default ZIP Scanline.
 legacy_text: >-
   Saves an EXR image to disk The "Filename" control can be driven externally by a Text data type
   connection to the node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 22
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 61c96d7948e9

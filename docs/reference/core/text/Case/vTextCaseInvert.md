@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vTextCaseInvert
-description: "Inverts the case of a Fusion Text object A Text based input of \"Hello World!\" would be converted to \"hELLO wORLD!\"."
+description: "Inverts the case of a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseInvert
 
-Inverts the case of a Fusion Text object A Text based input of "Hello World!" would be converted to "hELLO wORLD!". Every uppercase letter in the output becomes lower case, and every lowercase letter becomes an uppercase letter.
+Inverts the case of a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,17 @@ Inverts the case of a Fusion Text object A Text based input of "Hello World!" wo
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Text to convert — uppercase and lowercase letters are swapped. |
+| Text | Text | `—` | Text to convert. Uppercase and lowercase letters are swapped. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "Hello World!" would be converted to "hELLO wORLD!".
+
+Every uppercase letter in the output becomes lower case, and every lowercase letter becomes an uppercase letter.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +47,5 @@ Inverts the case of a Fusion Text object A Text based input of "Hello World!" wo
 </div>
 
 {/*
-Generated page — node: vTextCaseInvert (Core/Text/Case).
-Source: fuse vTextCaseInvert.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,7 +3,7 @@ datatype: Text
 function: IO
 legacy_names: []
 curated:
-  tagline: Send text to the clipboard
+  tagline: Send text to the clipboard.
   overview: null
   description: []
   features: []
@@ -19,7 +19,7 @@ curated:
 legacy_text: Send text to the clipboard
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 888f735f2684

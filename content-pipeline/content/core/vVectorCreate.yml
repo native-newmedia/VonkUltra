@@ -3,18 +3,24 @@ datatype: Vector
 function: Create
 legacy_names: []
 curated:
-  tagline: Creates a vector from an array
+  tagline: Creates a vector from X, Y, Z and W values.
   overview: null
   description: []
   features: []
   connections: []
   difficulty: null
   related: []
-  params: {}
+  params:
+    Elements: Number of elements in the vector, 2 to 4. Default 3.
+    X: X element of the vector. Default 0.
+    'Y': Y element of the vector. Default 0.
+    Z: Z element of the vector. Used when Elements is 3 or 4. Default 0.
+    W: W element of the vector. Used when Elements is 4. Default 0.
+    ShowInput: Shows or hides the X, Y, Z and W connections in the Flow view.
 legacy_text: Creates a vector from an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ff41376f0678

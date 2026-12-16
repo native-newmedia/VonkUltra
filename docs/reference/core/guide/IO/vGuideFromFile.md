@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGuideFromFile
-description: "Reads a vGuide object from a file"
+description: "Reads a vGuide object from a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGuideFromFile
 
-Reads a vGuide object from a file
+Reads a vGuide object from a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Guide</span>
@@ -28,6 +28,7 @@ Reads a vGuide object from a file
 | Show Input | Integer | `0.0` | Shows or hides the Input file-path control in the Inspector. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -35,6 +36,5 @@ Reads a vGuide object from a file
 </div>
 
 {/*
-Generated page — node: vGuideFromFile (Core/Guide/IO).
-Source: fuse vGuideFromFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vFileSystemListFiles
-description: "Creates a Fusion Text object with a list of the folder contents This node scans the contents of a folder path defined in the \"Text\" field."
+description: "Creates a Fusion Text object with a list of the folder contents."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemListFiles
 
-Creates a Fusion Text object with a list of the folder contents This node scans the contents of a folder path defined in the "Text" field. The output is created as a text based multi-line list of files or folders. The "Pattern" field is used to enter part of the filename that you would like to match in the output. An asterisk character is supported as a wildcard symbol to help with partial filename entry. The Pattern field is typically used to help find files by their extension by entering a value like "`*.exr`", "`*.png`", "`*.mov`", "`*.mp4`", etc. The Mode control can be set to "List Files" or "List Directories". This allows you to filter the output. If you enable the "Export Fullpath" checkbox the full absolute filepath for each item is returned. If the checkbox is disabled, only the filename of the resource is returned without any folder path elements included. The "Expand PathMaps" checkbox will automatically convert any relative filepaths into absolute filepaths on the output. The "Skip Hidden Files" checkbox is used to ignore hidden files like "`.DS_Store`" and "Thumbs.db" documents, along with UNIX style filenames that start with a period. This helps reduce clutter on file listing based outputs.
+Creates a Fusion Text object with a list of the folder contents.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -40,6 +40,15 @@ Creates a Fusion Text object with a list of the folder contents This node scans 
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+This node scans the contents of a folder path defined in the "Text" field.
+
+The output is created as a text based multi-line list of files or folders. The "Pattern" field is used to enter part of the filename that you would like to match in the output. An asterisk character is supported as a wildcard symbol to help with partial filename entry. The Pattern field is typically used to help find files by their extension by entering a value like "`*.exr`", "`*.png`", "`*.mov`", "`*.mp4`", etc. The Mode control can be set to "List Files" or "List Directories". This allows you to filter the output. If you enable the "Export Fullpath" checkbox the full absolute filepath for each item is returned. If the checkbox is disabled, only the filename of the resource is returned without any folder path elements included. The "Expand PathMaps" checkbox will automatically convert any relative filepaths into absolute filepaths on the output. The "Skip Hidden Files" checkbox is used to ignore hidden files like "`.DS_Store`" and "Thumbs.db" documents, along with UNIX style filenames that start with a period. This helps reduce clutter on file listing based outputs.
+
+</details>
+
 
 ## Related Nodes
 
@@ -51,6 +60,5 @@ Creates a Fusion Text object with a list of the folder contents This node scans 
 </div>
 
 {/*
-Generated page — node: vFileSystemListFiles (Core/FileSystem/Utility).
-Source: fuse vFileSystemListFiles.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

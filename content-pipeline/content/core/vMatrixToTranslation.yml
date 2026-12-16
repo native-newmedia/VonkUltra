@@ -6,7 +6,7 @@ curated:
   tagline: Decomposes translation from a matrix.
   overview: null
   description:
-    - This returns XYZ rotation values from a 4x4 vMatrix input.
+    - This returns XYZ translation values from a 4x4 vMatrix input.
   features: []
   connections: []
   difficulty: null
@@ -23,7 +23,7 @@ curated:
 legacy_text: Decomposes translation from a matrix. This returns XYZ rotation values from a 4x4 vMatrix input.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 15
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2fa546986a36

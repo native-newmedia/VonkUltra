@@ -27,7 +27,7 @@ legacy_text: >-
   to source the Text information from an external Text based data node connection.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 66
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8ef276e85bf4

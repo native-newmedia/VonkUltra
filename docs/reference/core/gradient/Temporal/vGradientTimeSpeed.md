@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vGradientTimeSpeed
-description: "Time based operation on Gradient objects"
+description: "Time based operation on Gradient objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientTimeSpeed
 
-Time based operation on Gradient objects
+Time based operation on Gradient objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -25,9 +25,10 @@ Time based operation on Gradient objects
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Gradient | Gradient | `—` | Gradient to re-time. |
-| Speed | Float | `0.0` | Playback rate multiplier applied when reading the value across frames — 1.0 is normal speed. |
+| Speed | Float | `0.0` | Playback rate multiplier applied when reading the value across frames. 1.0 is normal speed. |
 | Delay | Float | `0.0` | Time offset in frames applied before the speed change. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Gradient connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Time based operation on Gradient objects
 </div>
 
 {/*
-Generated page — node: vGradientTimeSpeed (Core/Gradient/Temporal).
-Source: fuse vGradientTimeSpeed.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

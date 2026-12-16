@@ -3,11 +3,10 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: >-
-    Change a file/folder's access permissions The "File" textfield is used to specify a file or
-    folder path.
+  tagline: Change a file/folder's access permissions.
   overview: null
   description:
+    - The "File" textfield is used to specify a file or folder path.
     - >-
       The "Mode" control is used to specify the file mode (access permission) as an integer number.
       This is typically an octal value like "777", "755", etc. The "Recursive" checkbox allows you
@@ -34,7 +33,7 @@ legacy_text: >-
   macOS and Linux systems only due to the use of the UNIX "chmod" utility.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 78
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9835cfeda6cf

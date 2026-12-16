@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextExpandEscapedCharacters
-description: "Process escaped newline, return and tab characters in a Fusion Text object"
+description: "Process escaped newline, return and tab characters in a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextExpandEscapedCharacters
 
-Process escaped newline, return and tab characters in a Fusion Text object
+Process escaped newline, return and tab characters in a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,6 +29,7 @@ Process escaped newline, return and tab characters in a Fusion Text object
 | Show Input | Integer | `1.0` | Reveals the wire for the Text connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Process escaped newline, return and tab characters in a Fusion Text object
 </div>
 
 {/*
-Generated page — node: vTextExpandEscapedCharacters (Core/Text/Utility).
-Source: fuse vTextExpandEscapedCharacters.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

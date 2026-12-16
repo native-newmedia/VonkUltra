@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextFromSubtitle
-description: "Creates a Fusion Text object by extracting text from SRT Subtitles"
+description: "Creates a Fusion Text object by extracting text from SRT Subtitles."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromSubtitle
 
-Creates a Fusion Text object by extracting text from SRT Subtitles
+Creates a Fusion Text object by extracting text from SRT Subtitles.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,7 +27,7 @@ Creates a Fusion Text object by extracting text from SRT Subtitles
 | Input | Text | `—` | The SRT subtitle file content to extract text from. |
 | Display Lines | Integer | `20` | Number of lines shown in the Input text box in the Inspector. |
 | Wrap Lines | Integer | `0.0` | Wraps long lines in the Input text box instead of scrolling horizontally. |
-| Remove HTML Tags | Integer | `1.0` | Strips HTML markup (e.g. `<i>`) from the extracted subtitle text. |
+| Remove HTML Tags | Integer | `1.0` | Strips HTML markup (e.g. `&lt;i>`) from the extracted subtitle text. |
 | Remove +1 Hour Starting Timecode | Integer | `1.0` | Subtracts the 1-hour offset some SRT exports add to their starting timecode. |
 
 <details>
@@ -35,7 +35,7 @@ Creates a Fusion Text object by extracting text from SRT Subtitles
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Timing Mode | Dropdown | `Timecode` | Selects which subtitle line to return — by Timecode (matches the comp's current time) or by Index (a fixed line number). |
+| Timing Mode | Dropdown | `Timecode` | Selects which subtitle line to return. By Timecode (matches the comp's current time) or by Index (a fixed line number). |
 | FPS | Dropdown | `30` | Frame rate used to convert SRT timecodes to frame numbers in Timecode mode. |
 | Sequence Offset | Integer | `0` | Shifts the frame numbering used for timecode matching forwards or backwards. |
 | Index | Integer | `1` | Subtitle line number to return, used in Index timing mode. |
@@ -45,7 +45,7 @@ Creates a Fusion Text object by extracting text from SRT Subtitles
 
 
 
+
 {/*
-Generated page — node: vTextFromSubtitle (Core/Text/Subtitle).
-Source: fuse vTextFromSubtitle.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

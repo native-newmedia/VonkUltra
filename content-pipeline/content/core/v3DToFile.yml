@@ -25,7 +25,7 @@ curated:
   related: []
   params:
     Input: >-
-      PointCloud3D data to export — connect a PointCloud3D node's output directly, or use a wireless
+      PointCloud3D data to export. Connect a PointCloud3D node's output directly, or use a wireless
       link. Hidden until Show 3D Input is enabled.
     ShowSource: Selects the connected upstream 3D node in the Nodes view, so it opens in the Inspector.
     Format: >-
@@ -54,7 +54,7 @@ legacy_text: >-
   you want to use per--timeline-frame numbered folders in the output filepath.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 173
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 837d451b5e76

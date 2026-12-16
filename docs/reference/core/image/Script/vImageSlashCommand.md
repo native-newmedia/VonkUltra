@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vImageSlashCommand
-description: "Run a Console Fuse SlashCommand as a node"
+description: "Run a Console Fuse SlashCommand as a node."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageSlashCommand
 
-Run a Console Fuse SlashCommand as a node
+Run a Console Fuse SlashCommand as a node.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -35,9 +35,10 @@ Run a Console Fuse SlashCommand as a node
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| [=[SlashCommand Examples: /footage list  /for (selected\|visible\|all) [tooltype[ | Float | `—` | Example SlashCommand syntax shown for reference — not an editable control. (This row's label is a source-fuse quirk: the example text itself was passed as the parameter's display name, not a separate real parameter.) |
+| N | Float | `—` | Read-only list of example SlashCommands. |
 
 </details>
+
 
 
 ## Related Nodes
@@ -47,6 +48,5 @@ Run a Console Fuse SlashCommand as a node
 </div>
 
 {/*
-Generated page — node: vImageSlashCommand (Core/Image/Script).
-Source: fuse vImageSlashCommand.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

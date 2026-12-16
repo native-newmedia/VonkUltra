@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vNumberDegreesToRadians
-description: "Returns the radian value as a number in degrees"
+description: "Converts degrees to radians."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberDegreesToRadians
 
-Returns the radian value as a number in degrees
+Converts degrees to radians.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,7 @@ Returns the radian value as a number in degrees
 | Show Input | Integer | `0.0` | Reveals the wire for the Degrees connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Returns the radian value as a number in degrees
 </div>
 
 {/*
-Generated page — node: vNumberDegreesToRadians (Core/Number/Trigonometry).
-Source: fuse vNumberDegreesToRadians.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

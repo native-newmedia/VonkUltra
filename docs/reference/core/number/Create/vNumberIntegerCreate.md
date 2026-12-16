@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vNumberIntegerCreate
-description: "Creates an integer Fusion Number object This node creates whole number based values with no floating point decimal based component."
+description: "Creates an integer Fusion Number object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberIntegerCreate
 
-Creates an integer Fusion Number object This node creates whole number based values with no floating point decimal based component. This node is an excellent choice if you want to drive the "Which" attribute on any of the Switch nodes available in Vonk.
+Creates an integer Fusion Number object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -26,6 +26,15 @@ Creates an integer Fusion Number object This node creates whole number based val
 |---|---|---|---|
 | Integer | Integer | `0` | The whole-number value to output. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node creates whole number based values with no floating point decimal based component.
+
+This node is an excellent choice if you want to drive the "Which" attribute on any of the Switch nodes available in Vonk.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Creates an integer Fusion Number object This node creates whole number based val
 </div>
 
 {/*
-Generated page — node: vNumberIntegerCreate (Core/Number/Create).
-Source: fuse vNumberIntegerCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vTextFromNet
-description: "Reads a Text string from a network URL The \"Input\" text-field is used to supply the http://, https://, or file:// based URL."
+description: "Reads a Text string from a network URL."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromNet
 
-Reads a Text string from a network URL The "Input" text-field is used to supply the http://, https://, or file:// based URL. The network-based text resource downloading functionality provided by this node makes it possible to drive a composite from an external cloud based datasource like a CSV (Comma Separated Value), TSV (Tab Separated Value), SVG (Scalable Vector Graphics), Fusion Macro .setting, Fusion .comp, etc. This means IoT (Internet of Things) electronic sensors, sports statistics, financial data, or any other web enabled datasource can be used on-the-fly to supply Text, Number, Matrix, Array, or other values to nodes in the comp.
+Reads a Text string from a network URL.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,8 +25,17 @@ Reads a Text string from a network URL The "Input" text-field is used to supply 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | The http://, https://, or file:// URL to download text from. |
-| View URL | Float | `—` | Button — opens the Input URL in your default browser. |
+| View URL | Float | `—` | Button. Opens the Input URL in your default browser. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Input" text-field is used to supply the http://, https://, or file:// based URL.
+
+The network-based text resource downloading functionality provided by this node makes it possible to drive a composite from an external cloud based datasource like a CSV (Comma Separated Value), TSV (Tab Separated Value), SVG (Scalable Vector Graphics), Fusion Macro .setting, Fusion .comp, etc. This means IoT (Internet of Things) electronic sensors, sports statistics, financial data, or any other web enabled datasource can be used on-the-fly to supply Text, Number, Matrix, Array, or other values to nodes in the comp.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +48,5 @@ Reads a Text string from a network URL The "Input" text-field is used to supply 
 </div>
 
 {/*
-Generated page — node: vTextFromNet (Core/Text/IO).
-Source: fuse vTextFromNet.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

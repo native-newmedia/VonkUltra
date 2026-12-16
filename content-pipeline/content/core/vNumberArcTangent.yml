@@ -3,7 +3,7 @@ datatype: Number
 function: Trigonometry
 legacy_names: []
 curated:
-  tagline: Returns the inverse tangent for a number in radians
+  tagline: Returns the inverse tangent for a number in radians.
   overview: null
   description: []
   features: []
@@ -15,14 +15,13 @@ curated:
     - name: vNumberCosine
     - name: vNumberDegreesToRadians
   params:
-    Radians: >-
-      Tangent ratio to compute the arc tangent of. Output is in radians. (The field is labeled
-      "Radians" in the source fuse, which is inaccurate — the input here is a ratio, not an angle.)
+    Radians: Tangent ratio to compute the arc tangent of. Output is in radians.
     ShowInput: Reveals the wire for the Radians connection in the Flow view.
 legacy_text: Returns the inverse tangent for a number in radians
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 42133299fc2b
+note: The input control is labelled "Radians", but the value is a ratio, not an angle.

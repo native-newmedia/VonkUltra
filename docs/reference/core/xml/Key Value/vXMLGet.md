@@ -27,7 +27,8 @@ Gets the value of a XML key.
 | Input | Text | `—` | XML text to query. |
 | Key | Text | `—` | The XML key/tag name to look up. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
-| Get Key | Float | `—` | Renames this node to `xml_<Key>`, making it easy to identify which key it reads at a glance. |
+| Get Key | Float | `—` | Renames this node to `xml_&lt;Key>`, making it easy to identify which key it reads at a glance. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Gets the value of a XML key.
 </div>
 
 {/*
-Generated page — node: vXMLGet (Core/XML/Key Value).
-Source: fuse vXMLGet.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

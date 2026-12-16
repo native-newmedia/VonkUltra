@@ -3,11 +3,12 @@ datatype: Text
 function: Order
 legacy_names: []
 curated:
-  tagline: >-
-    Reverses the order of a Fusion Text object The "Text" field contents will be output
-    letter-by-letter in a right-to-left mirrored fashion that reverses the text's placement.
+  tagline: Reverses the order of a Fusion Text object.
   overview: null
   description:
+    - >-
+      The "Text" field contents will be output letter-by-letter in a right-to-left mirrored fashion
+      that reverses the text's placement.
     - If you typed in "Hello Shuffle World!" the output would be "!dlroW elffuhS olleH".
   features: []
   connections: []
@@ -23,7 +24,7 @@ legacy_text: >-
   typed in "Hello Shuffle World!" the output would be "!dlroW elffuhS olleH".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 40
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b64a55ed4a53

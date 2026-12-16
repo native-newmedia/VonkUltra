@@ -3,11 +3,10 @@ datatype: Text
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Return a Text object from running a string of Lua code The node automatically creates new text
-    input connections as needed.
+  tagline: Return a Text object from running a string of Lua code.
   overview: null
   description:
+    - The node automatically creates new text input connections as needed.
     - >-
       The text based input data can be accessed in the script using a Lua table variable named
       "tbl". The text based output connection on the node receives the data that is defined by the
@@ -32,13 +31,22 @@ curated:
   params:
     Which: Reserved input, referenced by name from inside the Lua Script.
     Text1: >-
-      Auto-created text input, referenced from the script as part of the `tbl` table — more are
-      added automatically as each prior one gets wired.
+      Auto-created text input, referenced from the script as part of the `tbl` table. More are added
+      automatically as each prior one gets wired.
     Header: >-
       Optional Text input wired in as a header/preamble script, prepended to the Script field's code
-      when run — typically sourced from a vTextCreateMultiline or vTextFromFile node.
-    InSource: Run button — executes the Lua Script and returns its result as this node's output.
-    Script: The Lua code to execute — its `return` value becomes the node's Text output.
+      when run. Typically sourced from a vTextCreateMultiline or vTextFromFile node.
+    InSource: Run button. Executes the Lua Script and returns its result as this node's output.
+    Script: The Lua code to execute. Its `return` value becomes the node's Text output.
+    DisplayLines: Number of lines shown in the code text box before it scrolls. Default 25, minimum 1.
+    WrapLines: Wraps long lines in the code text box instead of scrolling sideways.
+    Separator: >-
+      Text placed between the entries when the script returns a table. The escapes \n, \t and \r are
+      converted. Default \n.
+    ShowInput: Shows or hides the Script connection in the Flow view.
+    ShowCode: Prints the generated Lua script to the Console on every render.
+    ShowDump: Prints the returned table to the Console on every render.
+    TextN: Additional input. A new input is added each time the last one is connected.
 legacy_text: >-
   Return a Text object from running a string of Lua code The node automatically creates new text
   input connections as needed. The text based input data can be accessed in the script using a Lua
@@ -55,7 +63,7 @@ legacy_text: >-
   logging overhead.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 198
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 94168c0d23f8

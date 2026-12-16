@@ -3,12 +3,12 @@ datatype: Text
 function: Case
 legacy_names: []
 curated:
-  tagline: >-
-    Converts the case of a Fusion Text object to sentence A Text based input of "hello world!" would
-    be converted to "Hello world!" with the initial letter in each sentence having a capitalized
-    letter.
+  tagline: Converts the case of a Fusion Text object to sentence.
   overview: null
-  description: []
+  description:
+    - >-
+      A Text based input of "hello world!" would be converted to "Hello world!" with the initial
+      letter in each sentence having a capitalized letter.
   features: []
   connections: []
   difficulty: null
@@ -18,7 +18,7 @@ curated:
     - name: vTextCaseLower
     - name: vTextCaseRandom
   params:
-    Text: Text to convert — capitalizes the first letter of each sentence.
+    Text: Text to convert. Capitalizes the first letter of each sentence.
     ShowInput: Reveals the wire for the Text connection in the Flow view.
 legacy_text: >-
   Converts the case of a Fusion Text object to sentence A Text based input of "hello world!" would
@@ -26,7 +26,7 @@ legacy_text: >-
   letter.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 34
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: '593272988421'

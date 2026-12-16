@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: IO
 legacy_names: []
 curated:
-  tagline: Send a ScriptVal Lua table to the clipboard
+  tagline: Send a ScriptVal Lua table to the clipboard.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Send a ScriptVal Lua table to the clipboard
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8c90368d2648

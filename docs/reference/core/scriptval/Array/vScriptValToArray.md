@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValToArray
-description: "Casts a ScriptVal object into a JSON array This node takes a ScriptVal datatype as the input which is translated into a Text based JSON array output."
+description: "Casts a ScriptVal object into a JSON array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToArray
 
-Casts a ScriptVal object into a JSON array This node takes a ScriptVal datatype as the input which is translated into a Text based JSON array output.
+Casts a ScriptVal object into a JSON array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -26,6 +26,13 @@ Casts a ScriptVal object into a JSON array This node takes a ScriptVal datatype 
 |---|---|---|---|
 | ScriptVal | ScriptVal | `—` | ScriptVal Lua table to cast into JSON array text. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node takes a ScriptVal datatype as the input which is translated into a Text based JSON array output.
+
+</details>
+
 
 ## Related Nodes
 
@@ -34,6 +41,5 @@ Casts a ScriptVal object into a JSON array This node takes a ScriptVal datatype 
 </div>
 
 {/*
-Generated page — node: vScriptValToArray (Core/ScriptVal/Array).
-Source: fuse vScriptValToArray.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

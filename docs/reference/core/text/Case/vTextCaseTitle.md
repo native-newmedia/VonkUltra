@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vTextCaseTitle
-description: "Converts the case of a Fusion Text object to title A Text based input of \"hello world!\" would be converted to \"Hello World!\"."
+description: "Converts the case of a Fusion Text object to title."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseTitle
 
-Converts the case of a Fusion Text object to title A Text based input of "hello world!" would be converted to "Hello World!".
+Converts the case of a Fusion Text object to title.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,15 @@ Converts the case of a Fusion Text object to title A Text based input of "hello 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Text to convert — capitalizes the first letter of each word. |
+| Text | Text | `—` | Text to convert. Capitalizes the first letter of each word. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "hello world!" would be converted to "Hello World!".
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Converts the case of a Fusion Text object to title A Text based input of "hello 
 </div>
 
 {/*
-Generated page — node: vTextCaseTitle (Core/Text/Case).
-Source: fuse vTextCaseTitle.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vArrayJoin
-description: "Gets the value of a key in an array"
+description: "Joins the elements of an array into one string."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayJoin
 
-Gets the value of a key in an array
+Joins the elements of an array into one string.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -29,6 +29,7 @@ Gets the value of a key in an array
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Gets the value of a key in an array
 </div>
 
 {/*
-Generated page — node: vArrayJoin (Core/Array/Utility).
-Source: fuse vArrayJoin.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

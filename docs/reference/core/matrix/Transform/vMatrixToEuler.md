@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vMatrixToEuler
-description: "Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)"
+description: "Converts a matrix to Euler angles."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixToEuler
 
-Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
+Converts a matrix to Euler angles.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -24,7 +24,11 @@ Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | Matrix to decompose — Output is its rotation as X/Y/Z Euler angles. |
+| Input | Text | `—` | Matrix to decompose. Output is its rotation as X/Y/Z Euler angles. |
+| X Rotation | Float | `—` | Displays the X rotation taken from the matrix. The value is also on the X Rotation output. |
+| Y Rotation | Float | `—` | Displays the Y rotation taken from the matrix. The value is also on the Y Rotation output. |
+| Z Rotation | Float | `—` | Displays the Z rotation taken from the matrix. The value is also on the Z Rotation output. |
+
 
 
 ## Related Nodes
@@ -37,6 +41,5 @@ Converts a matrix to [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
 </div>
 
 {/*
-Generated page — node: vMatrixToEuler (Core/Matrix/Transform).
-Source: fuse vMatrixToEuler.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

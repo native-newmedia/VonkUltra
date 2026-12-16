@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: vTextFromNumberPadded
-description: "Converts a number to a leading zero padded text This node is excellent for creating fixed length numbers thanks to the built-in \"Padding\" control."
+description: "Converts a number to a leading zero padded text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromNumberPadded
 
-Converts a number to a leading zero padded text This node is excellent for creating fixed length numbers thanks to the built-in "Padding" control.
+Converts a number to a leading zero padded text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,8 +25,15 @@ Converts a number to a leading zero padded text This node is excellent for creat
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Number | Float | `0` | The numeric value to convert to text. |
-| Padding | Integer | `1` | Minimum digit count — zero-pads the output string (e.g. 3 → "007"). |
+| Padding | Integer | `1` | Minimum digit count. Zero-pads the output string (e.g. 3 → "007"). |
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node is excellent for creating fixed length numbers thanks to the built-in "Padding" control.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +46,5 @@ Converts a number to a leading zero padded text This node is excellent for creat
 </div>
 
 {/*
-Generated page — node: vTextFromNumberPadded (Core/Text/Create).
-Source: fuse vTextFromNumberPadded.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

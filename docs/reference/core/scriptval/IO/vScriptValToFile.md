@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vScriptValToFile
-description: "Writes a Fusion ScriptVal object to a file This node writes a text formatted version of a Lua table structure to disk."
+description: "Writes a Fusion ScriptVal object to a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToFile
 
-Writes a Fusion ScriptVal object to a file This node writes a text formatted version of a Lua table structure to disk.
+Writes a Fusion ScriptVal object to a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -26,6 +26,14 @@ Writes a Fusion ScriptVal object to a file This node writes a text formatted ver
 |---|---|---|---|
 | ScriptVal | ScriptVal | `—` | ScriptVal Lua table to write out. |
 | File | Text | `—` | Destination path for the saved text file. |
+| Show Input | Integer | `0.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node writes a text formatted version of a Lua table structure to disk.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +46,5 @@ Writes a Fusion ScriptVal object to a file This node writes a text formatted ver
 </div>
 
 {/*
-Generated page — node: vScriptValToFile (Core/ScriptVal/IO).
-Source: fuse vScriptValToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextTernary
-description: "Compare a value and return one of two possible strings as the result"
+description: "Compare a value and return one of two possible strings as the result."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextTernary
 
-Compare a value and return one of two possible strings as the result
+Compare a value and return one of two possible strings as the result.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,21 +24,21 @@ Compare a value and return one of two possible strings as the result
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Term 1 | Float | `0` | Condition — treated as false when 0, true otherwise. |
-| Term1Separator | Float | `—` | A UI separator, not a real setting. |
+| Term 1 | Float | `0` | Condition. It counts as true when it is 1 or greater. Values below 1, including 0, count as false. |
 | True | Text | `—` | String output when Term 1 is true. |
 | False | Text | `—` | String output when Term 1 is false. |
 | Display Lines | Integer | `5` | Number of lines shown in the True/False text boxes in the Inspector. |
+| Wrap Lines | Integer | `1.0` | Wraps long lines in the True/False text boxes instead of scrolling horizontally. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+1 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Wrap Lines | Integer | `1.0` | Wraps long lines in the True/False text boxes instead of scrolling horizontally. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Term 1 connection in the Flow view. |
 
 </details>
+
 
 
 ## Related Nodes
@@ -49,6 +49,5 @@ Compare a value and return one of two possible strings as the result
 </div>
 
 {/*
-Generated page — node: vTextTernary (Core/Text/Logic).
-Source: fuse vTextTernary.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

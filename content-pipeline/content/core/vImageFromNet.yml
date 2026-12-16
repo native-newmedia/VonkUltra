@@ -3,11 +3,12 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads an Image object from a network URL The "Input" control is used to define the image URL
-    such as an http://, https://, or file:/// based resource.
+  tagline: Reads an Image object from a network URL.
   overview: null
   description:
+    - >-
+      The "Input" control is used to define the image URL such as an http://, https://, or file:///
+      based resource.
     - >-
       The URL can be driven externally by a Text data type connection to the node. The "File Type"
       ComboBox control helps Fusion decode the exact type of content being downloaded when the media
@@ -40,7 +41,7 @@ legacy_text: >-
   https://weather.gc.ca/data/satellite/goes_ecan_1070_100.jpg
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 86
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 28d075eda178

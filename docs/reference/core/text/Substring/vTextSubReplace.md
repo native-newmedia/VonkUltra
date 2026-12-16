@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vTextSubReplace
-description: "Replaces substrings of a string The \"Pattern\" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to parse the string."
+description: "Replaces substrings of a string."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextSubReplace
 
-Replaces substrings of a string The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to parse the string. Additional information about patterns can be read in the [Lua manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). The 2nd text field represents the "Replace" text that will be substituted.
+Replaces substrings of a string.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,6 +29,15 @@ Replaces substrings of a string The "Pattern" text field uses [Lua Patterns](htt
 | Replace | Text | `—` | Text that replaces each match of Pattern. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to parse the string.
+
+Additional information about patterns can be read in the [Lua manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). The 2nd text field represents the "Replace" text that will be substituted.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Replaces substrings of a string The "Pattern" text field uses [Lua Patterns](htt
 </div>
 
 {/*
-Generated page — node: vTextSubReplace (Core/Text/Substring).
-Source: fuse vTextSubReplace.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

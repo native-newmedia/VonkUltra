@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64EncodeFromFile
 
-Base64 encodes a file into a Fusion Text object. This node converts the contents of an external file into a Base64 format. This can help with tasks like creating PNG format imagery that can be embedded inside a Fuse GUI as a block of base64 encoded data. The "File" input field is used to specify the filepath to a document.
+Base64 encodes a file into a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -25,6 +25,14 @@ Base64 encodes a file into a Fusion Text object. This node converts the contents
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | File | Text | `—` | Path to the file to Base64-encode. |
+| Show Input | Integer | `0.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node converts the contents of an external file into a Base64 format. This can help with tasks like creating PNG format imagery that can be embedded inside a Fuse GUI as a block of base64 encoded data. The "File" input field is used to specify the filepath to a document.
+
+</details>
 
 
 ## Related Nodes
@@ -34,6 +42,5 @@ Base64 encodes a file into a Fusion Text object. This node converts the contents
 </div>
 
 {/*
-Generated page — node: vBase64EncodeFromFile (Core/Base64/Encode).
-Source: fuse vBase64EncodeFromFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

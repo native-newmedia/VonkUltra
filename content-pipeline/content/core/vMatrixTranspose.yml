@@ -3,7 +3,7 @@ datatype: Matrix
 function: Transform
 legacy_names: []
 curated:
-  tagline: Transposes a matrix
+  tagline: Transposes a matrix.
   overview: null
   description: []
   features: []
@@ -15,12 +15,12 @@ curated:
     - name: vMatrixFromTranslation
     - name: vMatrixToEuler
   params:
-    Matrix: Matrix to transpose — Output has its rows and columns swapped.
+    Matrix: Matrix to transpose. Output has its rows and columns swapped.
     ShowInput: Reveals the wire for the Matrix connection in the Flow view.
 legacy_text: Transposes a matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 81b83b117677

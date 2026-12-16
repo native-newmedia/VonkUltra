@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vTextDate
-description: "Creates a date and time based Fusion Text object The \"Text\" field is used to enter the string formatting pattern used to generate a date based output."
+description: "Creates a date and time based Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextDate
 
-Creates a date and time based Fusion Text object The "Text" field is used to enter the string formatting pattern used to generate a date based output. The default value is "`%Y-%m-%d`" which creates a result like "2022-05-24". The Lua documentation on the [Date function](https://www.lua.org/pil/22.1.html) provides more details about the supported values you can enter into the Text field in this node.
+Creates a date and time based Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,15 @@ Creates a date and time based Fusion Text object The "Text" field is used to ent
 |---|---|---|---|
 | Text | Text | `—` | Date/time format pattern (Lua `os.date` syntax), e.g. `%Y-%m-%d` → "2022-05-24". |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Text" field is used to enter the string formatting pattern used to generate a date based output.
+
+The default value is "`%Y-%m-%d`" which creates a result like "2022-05-24". The Lua documentation on the [Date function](https://www.lua.org/pil/22.1.html) provides more details about the supported values you can enter into the Text field in this node.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Creates a date and time based Fusion Text object The "Text" field is used to ent
 </div>
 
 {/*
-Generated page — node: vTextDate (Core/Text/Create).
-Source: fuse vTextDate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

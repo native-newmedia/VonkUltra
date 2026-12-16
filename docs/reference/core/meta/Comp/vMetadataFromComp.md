@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMetadataFromComp
-description: "Creates a Fusion image with metadata added from a Fusion Studio comp"
+description: "Creates a Fusion image with metadata added from a Fusion Studio comp."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataFromComp
 
-Creates a Fusion image with metadata added from a Fusion Studio comp
+Creates a Fusion image with metadata added from a Fusion Studio comp.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -28,6 +28,7 @@ Creates a Fusion image with metadata added from a Fusion Studio comp
 | Base64 Encode | Integer | `0` | Base64-encodes the comp data before storing it in the metadata, instead of storing it as plain text. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -35,6 +36,5 @@ Creates a Fusion image with metadata added from a Fusion Studio comp
 </div>
 
 {/*
-Generated page — node: vMetadataFromComp (Core/Meta/Comp).
-Source: fuse vMetadataFromComp.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

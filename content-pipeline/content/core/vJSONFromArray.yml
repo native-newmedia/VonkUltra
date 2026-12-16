@@ -3,7 +3,7 @@ datatype: JSON
 function: Array
 legacy_names: []
 curated:
-  tagline: Casts a JSON Array to JSON Text
+  tagline: Casts a JSON Array to JSON Text.
   overview: null
   description: []
   features: []
@@ -11,12 +11,12 @@ curated:
   difficulty: null
   related: []
   params:
-    Input: JSON array text to cast — typically fed from a vArray node's text-encoded output.
+    Input: JSON array text to cast. Typically fed from a vArray node's text-encoded output.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Casts a JSON Array to JSON Text
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c7f977ce1587

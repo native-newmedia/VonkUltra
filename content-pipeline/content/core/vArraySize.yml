@@ -3,7 +3,7 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: Gets the size of an array
+  tagline: Gets the size of an array.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Gets the size of an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7c81a00e0ee1

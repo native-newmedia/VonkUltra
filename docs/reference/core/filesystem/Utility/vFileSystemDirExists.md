@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vFileSystemDirExists
-description: "Check if a directory exists"
+description: "Check if a directory exists."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemDirExists
 
-Check if a directory exists
+Check if a directory exists.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -27,6 +27,7 @@ Check if a directory exists
 | Text | Text | `—` | Directory path to check. Output is 0 if it doesn't exist, 1 if it does. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Check if a directory exists
 </div>
 
 {/*
-Generated page — node: vFileSystemDirExists (Core/FileSystem/Utility).
-Source: fuse vFileSystemDirExists.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

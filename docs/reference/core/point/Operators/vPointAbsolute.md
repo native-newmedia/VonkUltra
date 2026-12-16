@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vPointAbsolute
-description: "Returns a Fusion Point object with an absolute value This will remove a negative sign from any point value that is below 0."
+description: "Returns a Fusion Point object with an absolute value."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointAbsolute
 
-Returns a Fusion Point object with an absolute value This will remove a negative sign from any point value that is below 0.
+Returns a Fusion Point object with an absolute value.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -24,8 +24,15 @@ Returns a Fusion Point object with an absolute value This will remove a negative
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Point | Point | `—` | Point operand — Output has the sign removed from any negative X/Y value. |
+| Point | Point | `—` | Point operand. Output has the sign removed from any negative X/Y value. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Point connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This will remove a negative sign from any point value that is below 0.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Returns a Fusion Point object with an absolute value This will remove a negative
 </div>
 
 {/*
-Generated page — node: vPointAbsolute (Core/Point/Operators).
-Source: fuse vPointAbsolute.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

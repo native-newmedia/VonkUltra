@@ -3,11 +3,10 @@ datatype: Text
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Writes a Text string to a file The "Input" text-field holds the textual content that is saved to
-    disk.
+  tagline: Writes a Text string to a file.
   overview: null
   description:
+    - The "Input" text-field holds the textual content that is saved to disk.
     - >-
       The "File" text-field specifies the filename for the document. Both of these controls can be
       driven externally by enabling the "Show Input" checkbox. You would then connect vTextCreate or
@@ -23,6 +22,7 @@ curated:
   params:
     Input: The text content to save to disk.
     File: Destination filename for the saved text file.
+    ShowInput: Shows or hides the File connection in the Flow view.
 legacy_text: >-
   Writes a Text string to a file The "Input" text-field holds the textual content that is saved to
   disk. The "File" text-field specifies the filename for the document. Both of these controls can be
@@ -30,7 +30,7 @@ legacy_text: >-
   vTextSubFormat like text based data nodes to the input connections on the vTextToFile node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 62
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 49b4aa526e0a

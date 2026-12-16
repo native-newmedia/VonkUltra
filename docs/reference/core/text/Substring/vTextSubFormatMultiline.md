@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextSubFormatMultiline
-description: "Formats a multi-line template string with input values Each input connection on the vTextSubFormat node can be placed exactly where it is needed using a token approach."
+description: "Formats a multi-line template string with input values."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextSubFormatMultiline
 
-Formats a multi-line template string with input values Each input connection on the vTextSubFormat node can be placed exactly where it is needed using a token approach. A token value is entered using curly braces that surround an integer number like "`\{1\}`" or "`\{2\}`" that represent an input connection number on the node.
+Formats a multi-line template string with input values.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,18 +25,26 @@ Formats a multi-line template string with input values Each input connection on 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Which | Integer | `—` | Reserved input, referenced by name from inside the node's internal script. |
-| Text1 | Text | `—` | The first token value, inserted wherever `{1}` appears in Format. |
-| Format | Text | `—` | Multi-line template string containing `{1}`, `{2}`, etc. tokens for each connected input. |
+| Text1 | Text | `—` | The first token value, inserted wherever `&#123;1&#125;` appears in Format. |
+| Format | Text | `—` | Multi-line template string containing `&#123;1&#125;`, `&#123;2&#125;`, etc. tokens for each connected input. |
 | Display Lines | Integer | `25` | Number of lines shown in the Format text box in the Inspector. |
 | Wrap Lines | Integer | `1.0` | Wraps long lines in the Format text box instead of scrolling horizontally. |
 
 <details>
-<summary>+2 more parameters</summary>
+<summary>+1 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| "Text" .. i | Text | `—` | Additional token value, added automatically as each prior input gets wired — appears in the UI as Text2, Text3, and so on. (The literal `"Text" .. i` label is a known display quirk in how this dynamically-generated input's name is parsed for these docs, not something visible in Fusion itself.) |
-| "Text" .. (inp_nr + 1) | Text | `—` | The next available token slot, added automatically once the one before it is connected. Same display quirk as above — shows in Fusion as Text3, Text4, etc. |
+| TextN | Text | `—` | Additional input. A new input is added each time the last one is connected. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+Each input connection on the vTextSubFormat node can be placed exactly where it is needed using a token approach.
+
+A token value is entered using curly braces that surround an integer number like "`\&#123;1\&#125;`" or "`\&#123;2\&#125;`" that represent an input connection number on the node.
 
 </details>
 
@@ -51,6 +59,5 @@ Formats a multi-line template string with input values Each input connection on 
 </div>
 
 {/*
-Generated page — node: vTextSubFormatMultiline (Core/Text/Substring).
-Source: fuse vTextSubFormatMultiline.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

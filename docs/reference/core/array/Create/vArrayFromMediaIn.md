@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vArrayFromMediaIn
-description: "Casts a Resolve MediaIn MediaProps to an array This makes it possible to read MediaPool/Edit page timeline information provided by a MediaIn node."
+description: "Casts a Resolve MediaIn MediaProps to an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayFromMediaIn
 
-Casts a Resolve MediaIn MediaProps to an array This makes it possible to read MediaPool/Edit page timeline information provided by a MediaIn node.
+Casts a Resolve MediaIn MediaProps to an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,8 +24,15 @@ Casts a Resolve MediaIn MediaProps to an array This makes it possible to read Me
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| MediaIn Input | Image | `—` | The image connected directly from a MediaIn node — its MediaProps record is converted into this node's output array. |
+| MediaIn Input | Image | `—` | The image connected directly from a MediaIn node. Its MediaProps record is converted into this node's output array. |
 | Show Input | Integer | `1.0` | Reveals the wire for the MediaIn Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This makes it possible to read MediaPool/Edit page timeline information provided by a MediaIn node.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Casts a Resolve MediaIn MediaProps to an array This makes it possible to read Me
 </div>
 
 {/*
-Generated page — node: vArrayFromMediaIn (Core/Array/Create).
-Source: fuse vArrayFromMediaIn.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

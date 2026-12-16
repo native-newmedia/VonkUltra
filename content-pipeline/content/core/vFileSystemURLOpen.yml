@@ -3,9 +3,10 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Opens a file This node opens a URL in an external web-browser.
+  tagline: Opens a URL in the default web browser.
   overview: null
   description:
+    - This node opens a URL in an external web-browser.
     - >-
       This is useful if you need to display reference material, or assist a user in checking out an
       asset from a web-based content management system.
@@ -26,7 +27,7 @@ legacy_text: >-
   management system.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 37
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 708d78e1854d

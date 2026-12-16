@@ -3,11 +3,10 @@ datatype: Text
 function: Case
 legacy_names: []
 curated:
-  tagline: >-
-    Converts the case of a Fusion Text object to lower A Text based input of "Hello World!" would be
-    converted to "hello world!".
+  tagline: Converts the case of a Fusion Text object to lower.
   overview: null
-  description: []
+  description:
+    - A Text based input of "Hello World!" would be converted to "hello world!".
   features: []
   connections: []
   difficulty: null
@@ -24,7 +23,7 @@ legacy_text: >-
   converted to "hello world!".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 23
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ab689a247ac3

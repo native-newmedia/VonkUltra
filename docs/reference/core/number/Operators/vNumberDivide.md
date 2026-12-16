@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vNumberDivide
-description: "Returns the quotient of two numbers"
+description: "Returns the quotient of two numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberDivide
 
-Returns the quotient of two numbers
+Returns the quotient of two numbers.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -25,9 +25,9 @@ Returns the quotient of two numbers
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Numerator | Float | `0` | Value to be divided. |
-| NumeratorSeparator | Float | `—` | A UI separator, not a real setting. |
 | Denominator | Float | `0` | Value to divide by. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Numerator/Denominator connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -40,6 +40,5 @@ Returns the quotient of two numbers
 </div>
 
 {/*
-Generated page — node: vNumberDivide (Core/Number/Operators).
-Source: fuse vNumberDivide.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

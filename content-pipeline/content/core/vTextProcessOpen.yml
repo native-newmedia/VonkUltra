@@ -3,11 +3,12 @@ datatype: Text
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Launches a command-line process via popen The "Text" field is used to define the executable
-    program name and the command-line arguments you want to run from a shell session.
+  tagline: Launches a command-line process via popen.
   overview: null
   description:
+    - >-
+      The "Text" field is used to define the executable program name and the command-line arguments
+      you want to run from a shell session.
     - >-
       The output from the shell session is returned to the node's output connection as a text data
       type result. Typically a vTextSubFormat node is used to build the executable command line
@@ -49,7 +50,7 @@ legacy_text: >-
   Vonk World!
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 187
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 0c717eafff3e

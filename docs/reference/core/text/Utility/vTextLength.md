@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vTextLength
-description: "Returns the length of a string The vTextLength node counts the number of characters present in a string."
+description: "Returns the length of a string."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextLength
 
-Returns the length of a string The vTextLength node counts the number of characters present in a string. It returns the text length value as an integer based Number data type. If the text "Hello" was input to the vTextLength node, the output would be a string length measurement of the number 5.
+Returns the length of a string.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,15 @@ Returns the length of a string The vTextLength node counts the number of charact
 |---|---|---|---|
 | Text | Text | `—` | The string to measure. |
 
+<details>
+<summary>Read the full description</summary>
+
+The vTextLength node counts the number of characters present in a string.
+
+It returns the text length value as an integer based Number data type. If the text "Hello" was input to the vTextLength node, the output would be a string length measurement of the number 5.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Returns the length of a string The vTextLength node counts the number of charact
 </div>
 
 {/*
-Generated page — node: vTextLength (Core/Text/Utility).
-Source: fuse vTextLength.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

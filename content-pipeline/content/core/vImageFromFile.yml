@@ -3,11 +3,10 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads an Image object from a file The "Input" control is used to define the image filename to
-    load.
+  tagline: Reads an Image object from a file.
   overview: null
   description:
+    - The "Input" control is used to define the image filename to load.
     - >-
       It can be driven externally by a Text data type connection to the node. The "Time Mode"
       control allows you to adjust how the frame number for image sequences is processed.
@@ -24,17 +23,18 @@ curated:
       Path to the image (or image sequence) to load. Can be driven externally by a Text data type
       connection.
     TimeMode: >-
-      How the sequence frame number is resolved: Static Frame (always use Time below), Current Frame
-      (follow the comp's playhead), Request Time (follow the incoming render request), or Time (an
-      explicit, wireable frame number).
-    Time: Frame number to load, used when Time Mode is Static Frame or Time.
+      How the frame number of an image sequence is chosen. Static Frame uses the number parsed from
+      the file name (0 if there is none). Current Frame follows the comp playhead. Request Time
+      follows the time of the render request. Time uses the frame number set in the Time control.
+    Time: Frame number to load. Used only when Time Mode is Time.
+    ShowInput: Shows or hides the Input and Time connections in the Flow view.
 legacy_text: >-
   Reads an Image object from a file The "Input" control is used to define the image filename to
   load. It can be driven externally by a Text data type connection to the node. The "Time Mode"
   control allows you to adjust how the frame number for image sequences is processed.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 50
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 64d4b6290307

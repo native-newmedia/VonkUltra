@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vJSONToFile
-description: "Writes a JSON string into a file The \"File\" text field is used to specify the filename of the JSON document to be written to disk."
+description: "Writes a JSON string into a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vJSONToFile
 
-Writes a JSON string into a file The "File" text field is used to specify the filename of the JSON document to be written to disk. The JSON file will be saved when the node is viewed/rendered. The contents of the JSON file is sourced from the text based input connection on the node.
+Writes a JSON string into a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / JSON</span>
@@ -26,6 +26,16 @@ Writes a JSON string into a file The "File" text field is used to specify the fi
 |---|---|---|---|
 | Input | Text | `—` | JSON text to write out. |
 | File | Text | `—` | Destination path for the saved JSON file. Written when the node is viewed or rendered. |
+| Show Input | Integer | `0.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "File" text field is used to specify the filename of the JSON document to be written to disk.
+
+The JSON file will be saved when the node is viewed/rendered. The contents of the JSON file is sourced from the text based input connection on the node.
+
+</details>
 
 
 ## Related Nodes
@@ -36,6 +46,5 @@ Writes a JSON string into a file The "File" text field is used to specify the fi
 </div>
 
 {/*
-Generated page — node: vJSONToFile (Core/JSON/IO).
-Source: fuse vJSONToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

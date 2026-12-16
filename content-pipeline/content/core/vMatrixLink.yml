@@ -3,9 +3,10 @@ datatype: Matrix
 function: Flow
 legacy_names: []
 curated:
-  tagline: Links to a matrix This allows you to access a matrix that is stored using image metadata.
+  tagline: Links to a matrix.
   overview: null
-  description: []
+  description:
+    - This allows you to access a matrix that is stored using image metadata.
   features: []
   connections: []
   difficulty: null
@@ -20,7 +21,7 @@ curated:
 legacy_text: Links to a matrix This allows you to access a matrix that is stored using image metadata.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 17
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b8fb3d4e5316

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vArrayFromJSON
-description: "Casts JSON text into a JSON array"
+description: "Casts JSON text into a JSON array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayFromJSON
 
-Casts JSON text into a JSON array
+Casts JSON text into a JSON array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -25,7 +25,8 @@ Casts JSON text into a JSON array
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Text | DATATYPE | `—` | JSON text to cast into a JSON array. |
-| Sort List | Integer | `0.0` | Sorts keys alphabetically, instead of preserving source order. |
+| Sort List | Integer | `0.0` | Sorts the entries with table.sort before output. Affects array-style lists only. Object keys keep their order. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Casts JSON text into a JSON array
 </div>
 
 {/*
-Generated page — node: vArrayFromJSON (Core/Array/Create).
-Source: fuse vArrayFromJSON.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

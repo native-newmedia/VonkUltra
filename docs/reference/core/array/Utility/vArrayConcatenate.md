@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayConcatenate
-description: "Concatenates an array"
+description: "Concatenates an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayConcatenate
 
-Concatenates an array
+Concatenates an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,8 +24,9 @@ Concatenates an array
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | A JSON array-of-arrays — Output flattens its sub-arrays into a single top-level array. |
+| Input | Text | `—` | JSON array text. The elements are joined with no separator into one value (table.concat) and returned as array text. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Concatenates an array
 </div>
 
 {/*
-Generated page — node: vArrayConcatenate (Core/Array/Utility).
-Source: fuse vArrayConcatenate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

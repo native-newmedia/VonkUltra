@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: Key Value
 legacy_names: []
 curated:
-  tagline: >-
-    Gets an element from a ScriptVal array as a table The "Index" control is used to access
-    individual entries from a ScriptVal array like object.
+  tagline: Gets an element from a ScriptVal array as a table.
   overview: null
   description:
+    - The "Index" control is used to access individual entries from a ScriptVal array like object.
     - >-
       The first item is accessed at Index position 1. The output from the
       vScriptValGetElementToTable node is a ScriptVal based data type.
@@ -29,7 +28,7 @@ legacy_text: >-
   output from the vScriptValGetElementToTable node is a ScriptVal based data type.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 46
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: d496bd6ab4e5

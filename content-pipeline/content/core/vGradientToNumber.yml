@@ -3,7 +3,7 @@ datatype: Gradient
 function: Number
 legacy_names: []
 curated:
-  tagline: Return the Gradient color as Numbers
+  tagline: Return the Gradient color as Numbers.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
 legacy_text: Return the Gradient color as Numbers
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e76b2220e3b0

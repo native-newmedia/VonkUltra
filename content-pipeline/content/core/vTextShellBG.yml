@@ -3,15 +3,14 @@ datatype: Text
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Launch a command-line shell task in the background via `bmd.executebg()` The "Wait" checkbox can
-    be used to make the node act in a blocking fashion that will
+  tagline: Launch a command-line shell task in the background via `bmd.executebg()`
   overview: null
   description:
     - >-
-      pause the rendering of this branch of the comp until the launched process has completed and
-      exited. Note: Make sure to write in the absolute filepath for the executable program you want
-      to run. You can discover this by typing "which SomeProgramName" into the Terminal window on
+      The "Wait" checkbox can be used to make the node act in a blocking fashion that will pause the
+      rendering of this branch of the comp until the launched process has completed and exited.
+      Note: Make sure to write in the absolute filepath for the executable program you want to run.
+      You can discover this by typing "which SomeProgramName" into the Terminal window on
       macOS/Linux: which open /usr/bin/open Also, the vTextShellBG node is used to launch a program
       with its command line arguments specified. It is not a full terminal environment so shell
       redirection approaches and expanding environment variable tokens in the command string are not
@@ -28,6 +27,7 @@ curated:
   params:
     File: Absolute path to the executable to launch, plus any command-line arguments.
     Wait: Blocks rendering of this branch until the launched process exits.
+    ShowInput: Shows or hides the File connection in the Flow view.
 legacy_text: >-
   Launch a command-line shell task in the background via `bmd.executebg()` The "Wait" checkbox can
   be used to make the node act in a blocking fashion that will pause the rendering of this branch of
@@ -41,7 +41,7 @@ legacy_text: >-
   script.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 141
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2886dc13e656

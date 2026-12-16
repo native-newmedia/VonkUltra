@@ -3,9 +3,7 @@ datatype: ScriptVal
 function: Temporal
 legacy_names: []
 curated:
-  tagline: >-
-    Temporally concatenateScriptVal elements into one table This node can be thought of as a
-    ScriptVal based merge node that works across a time range.
+  tagline: Temporally concatenates ScriptVal elements into one table.
   overview: null
   description:
     - >-
@@ -29,11 +27,13 @@ curated:
     ScriptVal: >-
       ScriptVal sampled once per frame across the Start/End range and concatenated into a single
       table.
-    StartFrame: First frame to sample — often driven by vNumberCompRenderStart or vNumberCompGlobalStart.
-    EndFrame: Last frame to sample — often driven by vNumberCompRenderEnd or vNumberCompGlobalEnd.
-    Step: Frame increment between samples — use a value above 1 to sample more sparsely.
-    Sort: Sorts each line of the result alphabetically.
+    StartFrame: First frame to sample. Often driven by vNumberCompRenderStart or vNumberCompGlobalStart.
+    EndFrame: Last frame to sample. Often driven by vNumberCompRenderEnd or vNumberCompGlobalEnd.
+    Step: Frame increment between samples. Use a value above 1 to sample more sparsely.
+    Sort: Sorts the accumulated list with table.sort and the sortValueLessThan helper before output.
     ShowInput: Reveals the wire for the ScriptVal connection in the Flow view.
+    UseRenderStart: When on, Start Frame is replaced by the comp Render Start.
+    UseRenderEnd: When on, End Frame is replaced by the comp Render End.
 legacy_text: >-
   Temporally concatenateScriptVal elements into one table This node can be thought of as a ScriptVal
   based merge node that works across a time range. It can be used to create Lua Table based array
@@ -48,7 +48,7 @@ legacy_text: >-
   items using the vScriptValGetElementToTable node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 156
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9bc98a878afb

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vTextCreatePlatform
-description: "Creates a unique Fusion Text object per OS platform This node provides a series of text fields that allow you to enter three different string values."
+description: "Creates a unique Fusion Text object per OS platform."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCreatePlatform
 
-Creates a unique Fusion Text object per OS platform This node provides a series of text fields that allow you to enter three different string values. The correct string that matches the current operating system platform will be returned when the comp is rendered. This node is a handy way to define the correct parameters to use with a vTextSubFormat or ProcessOpen node.
+Creates a unique Fusion Text object per OS platform.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,6 +29,15 @@ Creates a unique Fusion Text object per OS platform This node provides a series 
 | Linux | Text | `—` | String returned when rendering on Linux. |
 | Expand PathMaps | Integer | `0.0` | Converts a relative PathMap-based filepath into an absolute path on the output. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node provides a series of text fields that allow you to enter three different string values.
+
+The correct string that matches the current operating system platform will be returned when the comp is rendered. This node is a handy way to define the correct parameters to use with a vTextSubFormat or ProcessOpen node.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Creates a unique Fusion Text object per OS platform This node provides a series 
 </div>
 
 {/*
-Generated page — node: vTextCreatePlatform (Core/Text/Create).
-Source: fuse vTextCreatePlatform.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

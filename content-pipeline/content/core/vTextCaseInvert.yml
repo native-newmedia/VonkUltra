@@ -3,11 +3,10 @@ datatype: Text
 function: Case
 legacy_names: []
 curated:
-  tagline: >-
-    Inverts the case of a Fusion Text object A Text based input of "Hello World!" would be converted
-    to "hELLO wORLD!".
+  tagline: Inverts the case of a Fusion Text object.
   overview: null
   description:
+    - A Text based input of "Hello World!" would be converted to "hELLO wORLD!".
     - >-
       Every uppercase letter in the output becomes lower case, and every lowercase letter becomes an
       uppercase letter.
@@ -20,7 +19,7 @@ curated:
     - name: vTextCaseRandom
     - name: vTextCaseSentence
   params:
-    Text: Text to convert — uppercase and lowercase letters are swapped.
+    Text: Text to convert. Uppercase and lowercase letters are swapped.
     ShowInput: Reveals the wire for the Text connection in the Flow view.
 legacy_text: >-
   Inverts the case of a Fusion Text object A Text based input of "Hello World!" would be converted
@@ -28,7 +27,7 @@ legacy_text: >-
   letter becomes an uppercase letter.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 38
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: bb4ca83bea38

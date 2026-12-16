@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextEncodeUrl
-description: "URL-encodes a Fusion Text object"
+description: "URL-encodes a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextEncodeUrl
 
-URL-encodes a Fusion Text object
+URL-encodes a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,7 +29,7 @@ URL-encodes a Fusion Text object
 
 
 
+
 {/*
-Generated page — node: vTextEncodeUrl (Core/Text/Encode).
-Source: fuse vTextEncodeUrl.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

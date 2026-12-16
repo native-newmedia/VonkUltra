@@ -3,11 +3,10 @@ datatype: Text
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Converts a Base16 Hex encoded string to ASCII text The "Input" field is used to supply the block
-    of HEX encoded content.
+  tagline: Converts a Base16 Hex encoded string to ASCII text.
   overview: null
   description:
+    - The "Input" field is used to supply the block of HEX encoded content.
     - >-
       The "Separator" text field allows you to enter a value like a space, a tab, a dash, a
       semicolon, or other character that is present between the Base16 encoded number groups. This
@@ -28,7 +27,9 @@ curated:
   params:
     Input: The Base16 (hex) encoded text to decode.
     Separator: Character(s) between each hex byte group in Input (e.g. a space or dash).
-    RemoveNonPrintableCharacters: Strips ASCII control characters from the decoded output.
+    RemoveNonPrintableCharacters: >-
+      Removes ASCII control characters (except tab, line feed and carriage return) and every
+      character from byte 127 up from the decoded output.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: >-
   Converts a Base16 Hex encoded string to ASCII text The "Input" field is used to supply the block
@@ -41,7 +42,7 @@ legacy_text: >-
   Gremlins". A sample Hex string that says "Hello World!" is "48656C6C6F20576F726C6421".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 121
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4cbab67dec3c

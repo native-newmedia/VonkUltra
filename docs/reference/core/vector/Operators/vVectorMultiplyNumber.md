@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vVectorMultiplyNumber
-description: "Multiplies a vector by a number"
+description: "Multiplies a vector by a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorMultiplyNumber
 
-Multiplies a vector by a number
+Multiplies a vector by a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -25,8 +25,9 @@ Multiplies a vector by a number
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Vector | Text | `—` | Vector operand (encoded as text). |
-| Number | Float | `1` | Scalar multiplier — each element of Vector is multiplied by this value. |
+| Number | Float | `1` | Scalar multiplier. Each element of Vector is multiplied by this value. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Vector connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Multiplies a vector by a number
 </div>
 
 {/*
-Generated page — node: vVectorMultiplyNumber (Core/Vector/Operators).
-Source: fuse vVectorMultiplyNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

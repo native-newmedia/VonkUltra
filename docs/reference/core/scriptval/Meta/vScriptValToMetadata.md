@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValToMetadata
-description: "Creates a Fusion image with metadata added from a ScriptVal object This node has two input connections which are used for connecting an image and a ScriptVal data type."
+description: "Creates a Fusion image with metadata added from a ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToMetadata
 
-Creates a Fusion image with metadata added from a ScriptVal object This node has two input connections which are used for connecting an image and a ScriptVal data type. The output from the node is the image with metadata added.
+Creates a Fusion image with metadata added from a ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -28,6 +28,15 @@ Creates a Fusion image with metadata added from a ScriptVal object This node has
 | ScriptVal | ScriptVal | `—` | ScriptVal value to write into the image's metadata. |
 | Key | Text | `—` | Metadata field name to store ScriptVal under. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node has two input connections which are used for connecting an image and a ScriptVal data type.
+
+The output from the node is the image with metadata added.
+
+</details>
+
 
 ## Related Nodes
 
@@ -36,6 +45,5 @@ Creates a Fusion image with metadata added from a ScriptVal object This node has
 </div>
 
 {/*
-Generated page — node: vScriptValToMetadata (Core/ScriptVal/Meta).
-Source: fuse vScriptValToMetadata.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

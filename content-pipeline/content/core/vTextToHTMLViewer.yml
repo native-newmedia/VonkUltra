@@ -3,7 +3,7 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: View HTML code in the Inspector
+  tagline: View HTML code in the Inspector.
   overview: null
   description: []
   features: []
@@ -23,9 +23,9 @@ curated:
 legacy_text: View HTML code in the Inspector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c71f81b7bbc1
   page_only_params:
     - Separator

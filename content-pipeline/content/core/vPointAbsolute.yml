@@ -3,11 +3,10 @@ datatype: Point
 function: Operators
 legacy_names: []
 curated:
-  tagline: >-
-    Returns a Fusion Point object with an absolute value This will remove a negative sign from any
-    point value that is below 0.
+  tagline: Returns a Fusion Point object with an absolute value.
   overview: null
-  description: []
+  description:
+    - This will remove a negative sign from any point value that is below 0.
   features: []
   connections: []
   difficulty: null
@@ -17,14 +16,14 @@ curated:
     - name: vPointDivide
     - name: vPointMix
   params:
-    Point: Point operand — Output has the sign removed from any negative X/Y value.
+    Point: Point operand. Output has the sign removed from any negative X/Y value.
     ShowInput: Reveals the wire for the Point connection in the Flow view.
 legacy_text: >-
   Returns a Fusion Point object with an absolute value This will remove a negative sign from any
   point value that is below 0.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 23
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 49ec2c4e6c7a

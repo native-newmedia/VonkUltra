@@ -3,11 +3,12 @@ datatype: Text
 function: Substring
 legacy_names: []
 curated:
-  tagline: >-
-    Strips a trailing substring of a string The "Strip" text field is used to define the text you
-    would like to remove from the (right side) of the input text data that is connected to the node.
+  tagline: Strips a trailing substring of a string.
   overview: null
   description:
+    - >-
+      The "Strip" text field is used to define the text you would like to remove from the (right
+      side) of the input text data that is connected to the node.
     - >-
       This type of text editing would sometimes be called removing a trailing postfix element from a
       string.
@@ -30,7 +31,7 @@ legacy_text: >-
   string.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 54
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 371eed2d56f6

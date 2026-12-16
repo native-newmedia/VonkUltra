@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberXYZFromCSV
-description: "Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV formatted block of text"
+description: "Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV formatted block of text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberXYZFromCSV
 
-Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV formatted block of text
+Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV formatted block of text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -47,6 +47,7 @@ Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV 
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -55,6 +56,5 @@ Creates a set of XYZ Fusion Number objects by extracting three cells from a CSV 
 </div>
 
 {/*
-Generated page — node: vNumberXYZFromCSV (Core/Number/Text).
-Source: fuse vNumberXYZFromCSV.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

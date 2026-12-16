@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vFileSystemFileSize
-description: "Returns the file size This node takes a single filename as a text based input."
+description: "Returns the file size."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemFileSize
 
-Returns the file size This node takes a single filename as a text based input. It checks the file size of the document and returns the value in the unit of measure you specify. The Unit field supports a wide range of file size output scales including: "Byte (B)", "Kilobyte (KB)", "Kibibyte (KiB)", "Megabyte (MB)", "Mebibyte (MiB)", "Gigabyte (GB)", "Gibibyte (GiB)", "Terabyte (TB)", and "Tebibyte (TiB)". The node has two output connections labelled "Output" and "OutputUnit". The "OutputUnit" connection is handy if you need to create a visual overlay with a Text+ node of file size and want to indicate the scale of measure.
+Returns the file size.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -27,6 +27,15 @@ Returns the file size This node takes a single filename as a text based input. I
 | Text | Text | `—` | Path to the file to measure. |
 | Unit | Dropdown | `Byte (B)` | Unit for the Output value: Byte, Kilobyte/Kibibyte, Megabyte/Mebibyte, Gigabyte/Gibibyte, or Terabyte/Tebibyte. The node also has an OutputUnit connection carrying the unit's label text, handy for a Text+ overlay. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node takes a single filename as a text based input.
+
+It checks the file size of the document and returns the value in the unit of measure you specify. The Unit field supports a wide range of file size output scales including: "Byte (B)", "Kilobyte (KB)", "Kibibyte (KiB)", "Megabyte (MB)", "Mebibyte (MiB)", "Gigabyte (GB)", "Gibibyte (GiB)", "Terabyte (TB)", and "Tebibyte (TiB)". The node has two output connections labelled "Output" and "OutputUnit". The "OutputUnit" connection is handy if you need to create a visual overlay with a Text+ node of file size and want to indicate the scale of measure.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Returns the file size This node takes a single filename as a text based input. I
 </div>
 
 {/*
-Generated page — node: vFileSystemFileSize (Core/FileSystem/Utility).
-Source: fuse vFileSystemFileSize.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

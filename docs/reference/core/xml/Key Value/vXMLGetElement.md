@@ -27,7 +27,8 @@ Gets the value of a XML key.
 | Input | Text | `—` | XML text to query. |
 | Index | Integer | `1` | 1-based position of the element to retrieve when the XML contains repeated/sibling elements. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
-| Get Key | Float | `—` | Attempts to rename this node using a `Key` value, but this node has no Key input (only Index) — a leftover copy-paste from vXMLGet's identical button. Clicking it renames the node to `xml_nil` rather than anything useful. |
+| Get Key | Float | `—` | Button that renames this node from a Key value. See the note. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Gets the value of a XML key.
 </div>
 
 {/*
-Generated page — node: vXMLGetElement (Core/XML/Key Value).
-Source: fuse vXMLGetElement.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vGradientSlice
-description: "Extracts a range of color indexes from a Gradient"
+description: "Extracts a range of color indexes from a Gradient."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientSlice
 
-Extracts a range of color indexes from a Gradient
+Extracts a range of color indexes from a Gradient.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -25,10 +25,11 @@ Extracts a range of color indexes from a Gradient
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Gradient | Gradient | `—` | Gradient to slice. |
-| Start | Integer | `1` | 1-based index of the first colour stop to keep. |
-| Stop | Integer | `1` | 1-based index of the last colour stop to keep. |
+| Start | Integer | `1` | Index of the first colour stop to keep. The value goes straight to GetColor, which counts from 0, so 0 is the first stop. Default 1. |
+| Stop | Integer | `1` | Index of the last colour stop to keep. Counts from 0 like Start. Default 1. |
 | Show Dump | Integer | `0.0` | Prints the sliced gradient to the console each frame. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Gradient connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -41,6 +42,5 @@ Extracts a range of color indexes from a Gradient
 </div>
 
 {/*
-Generated page — node: vGradientSlice (Core/Gradient/Utility).
-Source: fuse vGradientSlice.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

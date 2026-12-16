@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextCreateBrowse
-description: "Creates a Fusion Text object with a file browser dialog This node is used to create filepath based Text data type content."
+description: "Creates a Fusion Text object with a file browser dialog."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCreateBrowse
 
-Creates a Fusion Text object with a file browser dialog This node is used to create filepath based Text data type content. The Browse button displays a file picker dialog.
+Creates a Fusion Text object with a file browser dialog.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,17 @@ Creates a Fusion Text object with a file browser dialog This node is used to cre
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | The filepath text — click Browse to fill it in via a file picker dialog. |
+| Text | Text | `—` | The filepath text. Click Browse to fill it in via a file picker dialog. |
 | Expand PathMaps | Integer | `0.0` | Converts a relative PathMap-based filepath into an absolute path on the output. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node is used to create filepath based Text data type content.
+
+The Browse button displays a file picker dialog.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +47,5 @@ Creates a Fusion Text object with a file browser dialog This node is used to cre
 </div>
 
 {/*
-Generated page — node: vTextCreateBrowse (Core/Text/Create).
-Source: fuse vTextCreateBrowse.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

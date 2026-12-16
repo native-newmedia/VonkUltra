@@ -3,7 +3,7 @@ datatype: Text
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operation on text
+  tagline: Time based operation on text.
   overview: null
   description: []
   features: []
@@ -15,12 +15,12 @@ curated:
   params:
     Input: The text value to resample at the stretched time.
     Time: The frame Input is read at, regardless of the comp's actual current time.
-    SetSourceTime: Button — copies the comp's current time into the Time control.
+    SetSourceTime: Button. Copies the comp's current time into the Time control.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Time based operation on text
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6c4e758e5b91

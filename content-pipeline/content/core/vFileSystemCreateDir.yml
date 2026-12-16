@@ -3,9 +3,10 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Creates a new directory This node will create a new directory.
+  tagline: Creates a new directory.
   overview: null
   description:
+    - This node will create a new directory.
     - >-
       The "Text" field is used to define the desired folder path. Any required intermediate
       subfolders are created at the same time. When enabled, the "\[x\] Use Parent Directory"
@@ -32,7 +33,7 @@ legacy_text: >-
   field. The base folder path for the specified file will be used for the directory creation task.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 66
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c7d2f7f12df9

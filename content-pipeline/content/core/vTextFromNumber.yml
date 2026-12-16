@@ -3,11 +3,12 @@ datatype: Text
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Converts a number to text This node takes a number based input value that is converted
-    automatically into a Text data type on the output.
+  tagline: Converts a number to text.
   overview: null
   description:
+    - >-
+      This node takes a number based input value that is converted automatically into a Text data
+      type on the output.
     - >-
       This makes it possible to supply a numerical value to a node like vTextSubFormat that only
       works with Text based inputs. The "Number" field holds the source numerical value. If the
@@ -32,7 +33,7 @@ legacy_text: >-
   value can come from an external source.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 72
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: db29f9db20e9

@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: Create a Fusion ScriptVal object from the Fusion registry
+  tagline: Create a Fusion ScriptVal object from the Fusion registry.
   overview: null
   description: []
   features: []
@@ -18,7 +18,7 @@ curated:
 legacy_text: Create a Fusion ScriptVal object from the Fusion registry
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 250bbf08902f

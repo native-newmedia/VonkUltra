@@ -3,11 +3,10 @@ datatype: Text
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Executes Fusion actions The "Action Name" text field is where the action you want to run is
-    entered.
+  tagline: Executes Fusion actions.
   overview: null
   description:
+    - The "Action Name" text field is where the action you want to run is entered.
     - >-
       The "Action Params" text field contents are placed inside a Lua table like element \{\}. This
       information is used to specify any extra attributes you would like to pass along to the action
@@ -23,7 +22,7 @@ curated:
     - name: vTextProcessOpen
     - name: vTextRunScript
   params:
-    Text: Output preview — shows the text result once the action runs.
+    Text: Output preview. Shows the text result once the action runs.
     ActionName: Name of the Fusion action to run.
     ActionParams: Extra attributes to pass to the action, written as the contents of a Lua table `{}`.
     WrapLines: Wraps long lines in the text preview instead of scrolling horizontally.
@@ -36,7 +35,7 @@ legacy_text: >-
   asynchronously.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 83
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2308763fb714

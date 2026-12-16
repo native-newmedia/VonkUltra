@@ -3,9 +3,10 @@ datatype: Number
 function: Comp
 legacy_names: []
 curated:
-  tagline: Returns the comp's Global Start This is the first frame of the full Fusion timeline range.
+  tagline: Returns the comp's Global Start.
   overview: null
   description:
+    - This is the first frame of the full Fusion timeline range.
     - This number is not always set to the same range as the render start timeline control.
   features: []
   connections: []
@@ -16,13 +17,13 @@ curated:
     - name: vNumberCompFrameFormat
     - name: vNumberCompGlobalEnd
   params:
-    GlobalStartTime: Read-only — the first frame of the full Fusion timeline range.
+    GlobalStartTime: Read-only. The first frame of the full Fusion timeline range.
 legacy_text: >-
   Returns the comp's Global Start This is the first frame of the full Fusion timeline range. This
   number is not always set to the same range as the render start timeline control.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 32
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: eac1b832fab5

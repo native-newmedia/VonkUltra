@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vScriptValFromDate
-description: "Create a Fusion ScriptVal object from the Lua os.date() table output"
+description: "Create a Fusion ScriptVal object from the Lua os.date() table output."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromDate
 
-Create a Fusion ScriptVal object from the Lua os.date() table output
+Create a Fusion ScriptVal object from the Lua os.date() table output.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,6 +27,7 @@ Create a Fusion ScriptVal object from the Lua os.date() table output
 | UTC Time | Integer | `0` | When on, returns the date/time table in UTC instead of local time. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Create a Fusion ScriptVal object from the Lua os.date() table output
 </div>
 
 {/*
-Generated page — node: vScriptValFromDate (Core/ScriptVal/Create).
-Source: fuse vScriptValFromDate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

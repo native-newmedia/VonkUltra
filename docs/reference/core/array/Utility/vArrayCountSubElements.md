@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vArrayCountSubElements
-description: "Counts the sub-elements in an Array"
+description: "Counts the sub-elements in an Array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayCountSubElements
 
-Counts the sub-elements in an Array
+Counts the sub-elements in an Array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,7 +24,8 @@ Counts the sub-elements in an Array
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | DATATYPE | `—` | JSON array text to count. Output is the number of elements inside each of its sub-arrays. |
+| Text | DATATYPE | `—` | JSON array text whose elements are arrays. Output is an array with the element count of each sub-array. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Counts the sub-elements in an Array
 </div>
 
 {/*
-Generated page — node: vArrayCountSubElements (Core/Array/Utility).
-Source: fuse vArrayCountSubElements.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

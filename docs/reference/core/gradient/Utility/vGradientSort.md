@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vGradientSort
-description: "Sort the gradient by color"
+description: "Sort the gradient by color."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientSort
 
-Sort the gradient by color
+Sort the gradient by color.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -26,8 +26,9 @@ Sort the gradient by color
 |---|---|---|---|
 | Gradient | Gradient | `—` | Gradient whose colour stops are reordered by Sort Mode, keeping their original positions/values. |
 | Sort Mode | Dropdown | `0.0` | Colour property to sort by: Hue & Saturation, Hue, Saturation, Value, or Brightness. |
-| Threshold | Float | `0.1` | Minimum hue difference before two stops are treated as distinct when Sort Mode is Hue & Saturation — stops closer than this are compared by saturation instead. Hue & Saturation mode only. |
+| Threshold | Float | `0.1` | Minimum hue difference before two stops are treated as distinct when Sort Mode is Hue & Saturation. Stops closer than this are compared by saturation instead. Hue & Saturation mode only. |
 | Show Dump | Integer | `0.0` | Prints the sorted gradient to the console each frame. |
+
 
 
 ## Related Nodes
@@ -40,6 +41,5 @@ Sort the gradient by color
 </div>
 
 {/*
-Generated page — node: vGradientSort (Core/Gradient/Utility).
-Source: fuse vGradientSort.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

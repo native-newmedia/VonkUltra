@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromCustomData
-description: "Create a Fusion ScriptVal object from Custom Data The \"Text\" control is used to specify the key used for the CustomData record."
+description: "Create a Fusion ScriptVal object from Custom Data."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromCustomData
 
-Create a Fusion ScriptVal object from Custom Data The "Text" control is used to specify the key used for the CustomData record. CustomData entries use a dot syntax for the hierarchy. If you define a lower level name it will return the full Lua table structure with multiple preference items at the same time. The "Context" control reads the CustomData from either the Fusion scope, or the Comp scope.
+Create a Fusion ScriptVal object from Custom Data.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,9 +24,18 @@ Create a Fusion ScriptVal object from Custom Data The "Text" control is used to 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | CustomData key to read, using dot syntax for nested levels — a higher-level key returns the full sub-table at that level. |
+| Text | Text | `—` | CustomData key to read, using dot syntax for nested levels. A higher-level key returns the full sub-table at that level. |
 | Context | Dropdown | `Fusion` | Scope to read the CustomData from: Fusion (application-wide) or Comp (this composition only). |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Text" control is used to specify the key used for the CustomData record.
+
+CustomData entries use a dot syntax for the hierarchy. If you define a lower level name it will return the full Lua table structure with multiple preference items at the same time. The "Context" control reads the CustomData from either the Fusion scope, or the Comp scope.
+
+</details>
 
 
 ## Related Nodes
@@ -36,6 +45,5 @@ Create a Fusion ScriptVal object from Custom Data The "Text" control is used to 
 </div>
 
 {/*
-Generated page — node: vScriptValFromCustomData (Core/ScriptVal/Custom Data).
-Source: fuse vScriptValFromCustomData.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGradientColorCount
-description: "Return the Gradient color count as a number"
+description: "Return the Gradient color count as a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientColorCount
 
-Return the Gradient color count as a number
+Return the Gradient color count as a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -27,6 +27,7 @@ Return the Gradient color count as a number
 | Gradient | Gradient | `—` | Gradient to count. Output is the number of colour stops it contains. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Return the Gradient color count as a number
 </div>
 
 {/*
-Generated page — node: vGradientColorCount (Core/Gradient/Utility).
-Source: fuse vGradientColorCount.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

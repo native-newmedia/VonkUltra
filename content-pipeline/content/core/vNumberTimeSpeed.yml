@@ -3,7 +3,7 @@ datatype: Number
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operation on numbers
+  tagline: Time based operation on numbers.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Time based operation on numbers
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 1dc998a643dd

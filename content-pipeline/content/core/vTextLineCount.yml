@@ -3,12 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the line count of a multi-line string This node is especially useful if you are working
-    with IFL (Image File Lists), or CSV (Comma Separated Value) / TSV (Tab Separated Value) text
-    files.
+  tagline: Returns the line count of a multi-line string.
   overview: null
   description:
+    - >-
+      This node is especially useful if you are working with IFL (Image File Lists), or CSV (Comma
+      Separated Value) / TSV (Tab Separated Value) text files.
     - >-
       It gives you a quick indication of how many rows of text are in the supplied multi-line block
       of text. The output from the node is a Number data type that indicates the total line count.
@@ -33,7 +33,7 @@ legacy_text: >-
   node would be the number 10.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 95
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7206d170003e

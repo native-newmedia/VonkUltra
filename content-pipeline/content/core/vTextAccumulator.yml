@@ -3,11 +3,10 @@ datatype: Text
 function: Temporal
 legacy_names: []
 curated:
-  tagline: >-
-    Temporally concatenates a text string over a frame range This node can be thought of as a text
-    based merge node that works across a time range.
+  tagline: Temporally concatenates a text string over a frame range.
   overview: null
   description:
+    - This node can be thought of as a text based merge node that works across a time range.
     - >-
       It can be used to create IFL (image file lists) or other types of results that are built over
       time by dynamically generated strings of text. The "Start Frame" control will often be driven
@@ -32,12 +31,12 @@ curated:
   params:
     Text: The text string to append on each frame in the range.
     StartFrame: >-
-      First frame of the accumulation range — often driven by vNumberCompRenderStart or
+      First frame of the accumulation range. Often driven by vNumberCompRenderStart or
       vNumberCompGlobalStart.
     EndFrame: >-
-      Last frame of the accumulation range — often driven by vNumberCompRenderEnd or
+      Last frame of the accumulation range. Often driven by vNumberCompRenderEnd or
       vNumberCompGlobalEnd.
-    Step: Frame increment — raise it to skip frames within the range.
+    Step: Frame increment. Raise it to skip frames within the range.
     Separator: Character(s) placed between each accumulated line, e.g. a newline, comma, or tab.
     Sort: Alphabetically sorts the accumulated lines.
     RemoveDuplicates: Drops any accumulated line that duplicates one already in the results.
@@ -60,7 +59,7 @@ legacy_text: >-
   right afterwards and set the Speed to 0 and the Delay to 0.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 231
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3c303e4d423f

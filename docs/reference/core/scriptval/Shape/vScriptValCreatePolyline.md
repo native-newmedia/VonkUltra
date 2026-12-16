@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValCreatePolyline
-description: "Create a polygon line shape from a ScriptVal based Lua table of XY point pairs An example of 2D point like elements in a Lua table would look like this: { {…"
+description: "Create a polygon line shape from a ScriptVal based Lua table of XY point pairs."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValCreatePolyline
 
-Create a polygon line shape from a ScriptVal based Lua table of XY point pairs An example of 2D point like elements in a Lua table would look like this: \{ \{ 0.382075787528567, 0.534720150858805 \}, \{ 0.436349336750095, 0.490753326992875 \}, \{ 0.486955559603984, 0.440547877640415 \}, \{ 0.531495059415565, 0.386469304121596 \}, \{ 0.568050230127849, 0.331244047492371 \}, \{ 0.595285357663032, 0.277804252649087 \}, \{ 0.612508622697929, 0.229116724236359 \}, \{ 0.619692622456641, 0.188006456120492 \} \}
+Create a polygon line shape from a ScriptVal based Lua table of XY point pairs.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -40,13 +40,19 @@ Create a polygon line shape from a ScriptVal based Lua table of XY point pairs A
 | Close Shape | Integer | `0` | Connects the last point back to the first, closing the polyline into a loop. |
 | Show Dump | Integer | `0.0` | Prints the ScriptVal point table to the console each frame. |
 | Input | Image | `—` | Background image the line is drawn onto. |
-| ScriptVal | ScriptVal | `—` | Lua table of XY point pairs defining the polyline, e.g. `{ {0.38, 0.53}, {0.44, 0.49}, ... }`. |
+| ScriptVal | ScriptVal | `—` | Lua table of XY point pairs defining the polyline, e.g. `&#123; &#123;0.38, 0.53&#125;, &#123;0.44, 0.49&#125;, ... &#125;`. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+An example of 2D point like elements in a Lua table would look like this: \&#123; \&#123; 0.382075787528567, 0.534720150858805 \&#125;, \&#123; 0.436349336750095, 0.490753326992875 \&#125;, \&#123; 0.486955559603984, 0.440547877640415 \&#125;, \&#123; 0.531495059415565, 0.386469304121596 \&#125;, \&#123; 0.568050230127849, 0.331244047492371 \&#125;, \&#123; 0.595285357663032, 0.277804252649087 \&#125;, \&#123; 0.612508622697929, 0.229116724236359 \&#125;, \&#123; 0.619692622456641, 0.188006456120492 \&#125; \&#125;
 
 </details>
 
 
 
 {/*
-Generated page — node: vScriptValCreatePolyline (Core/ScriptVal/Shape).
-Source: fuse vScriptValCreatePolyline.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

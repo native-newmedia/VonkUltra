@@ -3,11 +3,10 @@ datatype: Matrix
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    View vMatrix content in the Inspector This allows you to see the XYZ translation, rotation, and
-    scale values for a vMatrix.
+  tagline: View vMatrix content in the Inspector.
   overview: null
-  description: []
+  description:
+    - This allows you to see the XYZ translation, rotation, and scale values for a vMatrix.
   features: []
   connections: []
   difficulty: null
@@ -18,12 +17,14 @@ curated:
   params:
     Transpose: Swaps rows and columns before displaying the decomposed translation/rotation/scale values.
     ShowDump: Prints the matrix and its decomposed values to the console each frame.
+    Matrix1: Matrix to display, as matrix text. An empty input shows the identity matrix.
+    Transform: Translation, rotation and scale read from the matrix.
 legacy_text: >-
   View vMatrix content in the Inspector This allows you to see the XYZ translation, rotation, and
   scale values for a vMatrix.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 21
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 465fa8f5f5fd

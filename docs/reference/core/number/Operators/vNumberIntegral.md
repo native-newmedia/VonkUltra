@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vNumberIntegral
-description: "Returns the integral part of a number"
+description: "Returns the integral part of a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberIntegral
 
-Returns the integral part of a number
+Returns the integral part of a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,8 +24,9 @@ Returns the integral part of a number
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Float | `0` | Value to extract the integer part from — Output discards the fractional (decimal) portion. |
+| Number | Float | `0` | Value to extract the integer part from. Output discards the fractional (decimal) portion. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Number connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Returns the integral part of a number
 </div>
 
 {/*
-Generated page — node: vNumberIntegral (Core/Number/Operators).
-Source: fuse vNumberIntegral.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

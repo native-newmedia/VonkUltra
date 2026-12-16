@@ -3,11 +3,12 @@ datatype: Point
 function: Operators
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the difference of two Fusion Point objects This node can be used to apply a negative
-    offset to the origin of the 1st point by the 2nd point's displacement distance.
+  tagline: Returns the difference of two Fusion Point objects.
   overview: null
-  description: []
+  description:
+    - >-
+      This node can be used to apply a negative offset to the origin of the 1st point by the 2nd
+      point's displacement distance.
   features: []
   connections: []
   difficulty: null
@@ -18,14 +19,14 @@ curated:
     - name: vPointDivide
   params:
     Point1: First point operand.
-    Point2: Second point operand — its X/Y offset is subtracted from Point1.
+    Point2: Second point operand. Its X/Y offset is subtracted from Point1.
     ShowInput: Reveals the wires for the Point1/Point2 connections in the Flow view.
 legacy_text: >-
   Returns the difference of two Fusion Point objects This node can be used to apply a negative
   offset to the origin of the 1st point by the 2nd point's displacement distance.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 31
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c4e94de726fd

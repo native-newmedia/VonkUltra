@@ -29,6 +29,7 @@ Writes a JSON array object into a file.
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -36,6 +37,5 @@ Writes a JSON array object into a file.
 </div>
 
 {/*
-Generated page — node: vArrayToFile (Core/Array/IO).
-Source: fuse vArrayToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

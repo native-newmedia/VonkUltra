@@ -3,7 +3,7 @@ datatype: Matrix
 function: Transform
 legacy_names: []
 curated:
-  tagline: Creates a rotation matrix
+  tagline: Creates a rotation matrix.
   overview: null
   description: []
   features: []
@@ -14,11 +14,16 @@ curated:
     - name: vMatrixFromTranslation
     - name: vMatrixToEuler
     - name: vMatrixToRotation
-  params: {}
+  params:
+    RotOrder: 'Order of the rotation: XYZ, XZY, YXZ, YZX, ZXY or ZYX. Default XYZ.'
+    Rotate.X: Rotation around the X axis in degrees.
+    Rotate.Y: Rotation around the Y axis in degrees.
+    Rotate.Z: Rotation around the Z axis in degrees.
+    ShowInput: Shows or hides the X Rotation, Y Rotation and Z Rotation connections in the Flow view.
 legacy_text: Creates a rotation matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3f445f34a2db

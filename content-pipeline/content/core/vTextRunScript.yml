@@ -3,11 +3,10 @@ datatype: Text
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Runs an external Lua script The "File" text-field is used to specify an external .lua script
-    file.
+  tagline: Runs an external Lua script.
   overview: null
   description:
+    - The "File" text-field is used to specify an external .lua script file.
     - >-
       This node is powered by the Lua "`dofile()`" function. Note: This node is effectively
       deprecated please use vTextDoString Instead.
@@ -28,7 +27,11 @@ legacy_text: >-
   please use vTextDoString Instead.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 36
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 18a4e6eeb070
+note: >-
+  The registered description says Lua or Python, but Process() calls dofile(), which runs Lua only.
+  The error call passes the file name outside string.format, so a missing file raises a format
+  error.

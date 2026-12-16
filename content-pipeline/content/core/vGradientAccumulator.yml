@@ -3,7 +3,7 @@ datatype: Gradient
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Temporally concatenate Gradients
+  tagline: Temporally concatenate Gradients.
   overview: null
   description: []
   features: []
@@ -18,13 +18,13 @@ curated:
       output.
     StartFrame: First frame to sample.
     EndFrame: Last frame to sample.
-    Step: Frame increment between samples — use a value above 1 to sample more sparsely.
+    Step: Frame increment between samples. Use a value above 1 to sample more sparsely.
     ShowDump: Prints the accumulated gradient to the console each frame.
     ShowInput: Reveals the wire for the Gradient connection in the Flow view.
 legacy_text: Temporally concatenate Gradients
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5e8ea2cae6df

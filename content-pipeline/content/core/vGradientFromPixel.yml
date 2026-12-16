@@ -3,7 +3,7 @@ datatype: Gradient
 function: Pixel
 legacy_names: []
 curated:
-  tagline: Create a Fusion Gradient object from pixels in an image
+  tagline: Create a Fusion Gradient object from pixels in an image.
   overview: null
   description: []
   features: []
@@ -28,7 +28,7 @@ curated:
 legacy_text: Create a Fusion Gradient object from pixels in an image
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: fa62c034194a

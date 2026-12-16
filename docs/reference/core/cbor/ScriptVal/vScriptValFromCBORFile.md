@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromCBORFile
-description: "Reads a Fusion ScriptVal object from a CBOR binary file"
+description: "Reads a Fusion ScriptVal object from a CBOR binary file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromCBORFile
 
-Reads a Fusion ScriptVal object from a CBOR binary file
+Reads a Fusion ScriptVal object from a CBOR binary file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / CBOR</span>
@@ -28,6 +28,7 @@ Reads a Fusion ScriptVal object from a CBOR binary file
 | Show Input | Integer | `0.0` | Reveals the Input file-path control so a source can be chosen or typed. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -35,6 +36,5 @@ Reads a Fusion ScriptVal object from a CBOR binary file
 </div>
 
 {/*
-Generated page — node: vScriptValFromCBORFile (Core/CBOR/ScriptVal).
-Source: fuse vScriptValFromCBORFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Script
 legacy_names: []
 curated:
-  tagline: Return a ScriptVal object from running an external Lua script
+  tagline: Return a ScriptVal object from running an external Lua script.
   overview: null
   description: []
   features: []
@@ -18,7 +18,10 @@ curated:
 legacy_text: Return a ScriptVal object from running an external Lua script
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4540a4d5b0c5
+note: >-
+  The error call in Process() passes the file name outside string.format, so a missing file raises a
+  format error instead of the intended message.

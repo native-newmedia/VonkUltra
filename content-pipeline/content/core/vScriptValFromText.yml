@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: Text
 legacy_names: []
 curated:
-  tagline: >-
-    Convert a Fusion Text object into a ScriptVal This node expects a text formatted version of a
-    Lua table structure as the input.
+  tagline: Convert a Fusion Text object into a ScriptVal.
   overview: null
   description:
+    - This node expects a text formatted version of a Lua table structure as the input.
     - The result is translated into a ScriptVal object on the output.
   features: []
   connections: []
@@ -22,7 +21,7 @@ legacy_text: >-
   table structure as the input. The result is translated into a ScriptVal object on the output.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 34
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 496fd9c599a6

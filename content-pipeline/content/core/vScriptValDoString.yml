@@ -3,11 +3,12 @@ datatype: ScriptVal
 function: Script
 legacy_names: []
 curated:
-  tagline: >-
-    Return a ScriptVal object from running a string of Lua code The ScriptVal based input connection
-    on the node can be accessed in the script using a Lua table variable named "tbl".
+  tagline: Return a ScriptVal object from running a string of Lua code.
   overview: null
   description:
+    - >-
+      The ScriptVal based input connection on the node can be accessed in the script using a Lua
+      table variable named "tbl".
     - >-
       The ScriptVal based output connection on the node receives the data that is defined by the
       "return" command. The "Script Header Wire" input is used to specify a text datatype connection
@@ -32,12 +33,17 @@ curated:
       Optional ScriptVal input, accessible in the script as the Lua table variable `tbl`. Use
       vScriptValMerge first to combine several ScriptVal objects into one before wiring it here.
     Header: >-
-      Optional wired-in Lua source prepended to the script before it runs — typically sourced from a
+      Optional wired-in Lua source prepended to the script before it runs. Typically sourced from a
       vTextCreateMultiline or vTextFromFile node, for shared helper functions.
-    InSource: Selects and activates the node connected to Script Header Wire — a quick way to jump to it.
+    InSource: Selects and activates the node connected to Script Header Wire. A quick way to jump to it.
     Input: >-
       Lua code to execute, e.g. `for i, v in ipairs(tbl) do end`. Its `return` value becomes the
       node's ScriptVal output.
+    DisplayLines: Number of lines shown in the code text box before it scrolls. Default 25, minimum 1.
+    WrapLines: Wraps long lines in the code text box instead of scrolling sideways.
+    ShowInput: Shows or hides the Input connection in the Flow view.
+    ShowCode: Prints the generated Lua script to the Console on every render.
+    ShowDump: Prints the returned table to the Console on every render.
 legacy_text: >-
   Return a ScriptVal object from running a string of Lua code The ScriptVal based input connection
   on the node can be accessed in the script using a Lua table variable named "tbl". The ScriptVal
@@ -54,7 +60,7 @@ legacy_text: >-
   most of the time when rendering long sequences in Fusion to reduce the Console logging overhead.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 210
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 470aa6b54b0d

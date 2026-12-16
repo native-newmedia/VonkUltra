@@ -3,11 +3,10 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Text object with a list of the folder contents This node scans the contents of
-    a folder path defined in the "Text" field.
+  tagline: Creates a Fusion Text object with a list of the folder contents.
   overview: null
   description:
+    - This node scans the contents of a folder path defined in the "Text" field.
     - >-
       The output is created as a text based multi-line list of files or folders. The "Pattern" field
       is used to enter part of the filename that you would like to match in the output. An asterisk
@@ -53,7 +52,7 @@ legacy_text: >-
   period. This helps reduce clutter on file listing based outputs.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 203
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 269aecdacaab

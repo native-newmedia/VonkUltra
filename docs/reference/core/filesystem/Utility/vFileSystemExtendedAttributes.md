@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vFileSystemExtendedAttributes
-description: "Edit macOS xattr flags on files"
+description: "Removes the macOS quarantine flag from a file or folder."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemExtendedAttributes
 
-Edit macOS xattr flags on files
+Removes the macOS quarantine flag from a file or folder.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -24,7 +24,8 @@ Edit macOS xattr flags on files
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| File | Text | `—` | Path to the file whose extended attributes (macOS `xattr` flags, e.g. the quarantine flag on downloaded files) are edited. |
+| File | Text | `—` | Path to the file or folder. On macOS the node runs `xattr -dr com.apple.quarantine` on it, recursively. On other systems it does nothing. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Edit macOS xattr flags on files
 </div>
 
 {/*
-Generated page — node: vFileSystemExtendedAttributes (Core/FileSystem/Utility).
-Source: fuse vFileSystemExtendedAttributes.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vFileSystemFileExists
-description: "Checks if a file exists This node reads a filepath defined in the \"Text\" field and checks if the document exists on disk."
+description: "Checks if a file exists."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemFileExists
 
-Checks if a file exists This node reads a filepath defined in the "Text" field and checks if the document exists on disk. The output is the number 0 if the file does not exist, and the number 1 if the file does exist. If you want to connect this node to a Switch node's "Which" field, you will have to use a vNumberAdd node to offset the value up by one to go from a 0-1 range to a 1-2 range.
+Checks if a file exists.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -24,7 +24,16 @@ Checks if a file exists This node reads a filepath defined in the "Text" field a
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | File path to check. Output is 0 if it doesn't exist, 1 if it does — insert a vNumberAdd to shift this into a vSwitch node's 1+ Which range. |
+| Text | Text | `—` | File path to check. Output is 0 if it doesn't exist, 1 if it does. Insert a vNumberAdd to shift this into a vSwitch node's 1+ Which range. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node reads a filepath defined in the "Text" field and checks if the document exists on disk.
+
+The output is the number 0 if the file does not exist, and the number 1 if the file does exist. If you want to connect this node to a Switch node's "Which" field, you will have to use a vNumberAdd node to offset the value up by one to go from a 0-1 range to a 1-2 range.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +46,5 @@ Checks if a file exists This node reads a filepath defined in the "Text" field a
 </div>
 
 {/*
-Generated page — node: vFileSystemFileExists (Core/FileSystem/Utility).
-Source: fuse vFileSystemFileExists.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

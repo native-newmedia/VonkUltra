@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Utility
 legacy_names: []
 curated:
-  tagline: View the Fusion ScriptVal object contents in the Inspector
+  tagline: View the Fusion ScriptVal object contents in the Inspector.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: View the Fusion ScriptVal object contents in the Inspector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e3ce40e92d31

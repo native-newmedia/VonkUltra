@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMetadataFilename
-description: "Creates a Fusion Text object from an image's metadata filename"
+description: "Creates a Fusion Text object from an image's metadata filename."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataFilename
 
-Creates a Fusion Text object from an image's metadata filename
+Creates a Fusion Text object from an image's metadata filename.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -28,6 +28,7 @@ Creates a Fusion Text object from an image's metadata filename
 | Parse | Dropdown | `FullPath` | Which part of the filename to extract: FullPath, FullPathMap, Path, PathMap, FullName, Name, CleanName, SNum (sequence number), Number, Extension, Padding, UNC, or Path + Name. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -36,6 +37,5 @@ Creates a Fusion Text object from an image's metadata filename
 </div>
 
 {/*
-Generated page — node: vMetadataFilename (Core/Meta/Text).
-Source: fuse vMetadataFilename.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

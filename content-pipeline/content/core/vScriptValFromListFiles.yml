@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: Create a Fusion ScriptVal object from a bmd.readdir() listing of files
+  tagline: Create a Fusion ScriptVal object from a bmd.readdir() listing of files.
   overview: null
   description: []
   features: []
@@ -23,7 +23,7 @@ curated:
 legacy_text: Create a Fusion ScriptVal object from a bmd.readdir() listing of files
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 896be05d9c89

@@ -3,7 +3,7 @@ datatype: Guide
 function: Create
 legacy_names: []
 curated:
-  tagline: Create a vGuide object
+  tagline: Create a vGuide object.
   overview: null
   description: []
   features: []
@@ -18,12 +18,14 @@ curated:
       Internal control tracking how many ScriptVal inputs are currently connected. Not meant to be
       set manually.
     ShowDump: >-
-      Prints the assembled guide table to the console each frame — useful for checking the merged
+      Prints the assembled guide table to the console each frame. Useful for checking the merged
       output while building a guide chain.
+    ScriptVal1: First ScriptVal input.
+    ScriptValN: Additional input. A new input is added each time the last one is connected.
 legacy_text: Create a vGuide object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b54f3e88025b

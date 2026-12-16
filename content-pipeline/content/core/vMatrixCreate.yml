@@ -3,7 +3,7 @@ datatype: Matrix
 function: Create
 legacy_names: []
 curated:
-  tagline: Creates a 4x4 matrix
+  tagline: Creates a 4x4 matrix.
   overview: null
   description: []
   features: []
@@ -30,7 +30,7 @@ curated:
 legacy_text: Creates a 4x4 matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e15da162536d

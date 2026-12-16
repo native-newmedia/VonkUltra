@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGuideCreate
-description: "Create a vGuide object"
+description: "Create a vGuide object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGuideCreate
 
-Create a vGuide object
+Create a vGuide object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Guide</span>
@@ -26,7 +26,10 @@ Create a vGuide object
 |---|---|---|---|
 | Guide Name | Text | `—` | Name assigned to the combined guide, stored in the output ScriptVal's `Name` field. |
 | Which | Integer | `—` | Internal control tracking how many ScriptVal inputs are currently connected. Not meant to be set manually. |
-| Show Dump | Integer | `0.0` | Prints the assembled guide table to the console each frame — useful for checking the merged output while building a guide chain. |
+| Show Dump | Integer | `0.0` | Prints the assembled guide table to the console each frame. Useful for checking the merged output while building a guide chain. |
+| ScriptVal1 | DATATYPE | `—` | First ScriptVal input. |
+| ScriptValN | ScriptVal | `—` | Additional input. A new input is added each time the last one is connected. |
+
 
 
 ## Related Nodes
@@ -37,6 +40,5 @@ Create a vGuide object
 </div>
 
 {/*
-Generated page — node: vGuideCreate (Core/Guide/Create).
-Source: fuse vGuideCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

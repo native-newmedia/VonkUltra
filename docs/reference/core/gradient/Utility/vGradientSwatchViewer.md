@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vGradientSwatchViewer
-description: "View a Gradient object in the Inspector"
+description: "View a Gradient object in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientSwatchViewer
 
-View a Gradient object in the Inspector
+View a Gradient object in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -24,10 +24,11 @@ View a Gradient object in the Inspector
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Low | Integer | `1` | Index of the first swatch shown. |
-| High | Integer | `50` | Index of the last swatch shown. |
+| Low | Integer | `1` | Index of the first gradient color shown. Default 1. |
+| High | Integer | `50` | Index of the last gradient color shown. Default 50. |
 | Gradient | Gradient | `—` | Gradient to preview as a strip of colour swatches. |
 | Show Dump | Integer | `0.0` | Prints the gradient's colour stops to the console each frame. |
+
 
 
 ## Related Nodes
@@ -40,6 +41,5 @@ View a Gradient object in the Inspector
 </div>
 
 {/*
-Generated page — node: vGradientSwatchViewer (Core/Gradient/Utility).
-Source: fuse vGradientSwatchViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

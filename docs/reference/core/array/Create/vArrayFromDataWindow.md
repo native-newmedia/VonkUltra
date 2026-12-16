@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vArrayFromDataWindow
-description: "Casts DataWindow to an array"
+description: "Casts the metadata of an image to a JSON array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayFromDataWindow
 
-Casts DataWindow to an array
+Casts the metadata of an image to a JSON array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,8 +24,9 @@ Casts DataWindow to an array
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Image | `—` | Image whose DataWindow (the image's active pixel bounding box) is converted to an array. |
+| Input | Image | `—` | Image whose Metadata record is converted to a JSON array. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Casts DataWindow to an array
 </div>
 
 {/*
-Generated page — node: vArrayFromDataWindow (Core/Array/Create).
-Source: fuse vArrayFromDataWindow.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

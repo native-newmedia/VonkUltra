@@ -3,7 +3,7 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Check if a directory exists
+  tagline: Check if a directory exists.
   overview: null
   description: []
   features: []
@@ -19,7 +19,7 @@ curated:
 legacy_text: Check if a directory exists
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: a6eecd6d6b1d

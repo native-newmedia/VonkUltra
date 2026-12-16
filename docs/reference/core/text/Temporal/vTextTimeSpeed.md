@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vTextTimeSpeed
-description: "Time based operation on text"
+description: "Time based operation on text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextTimeSpeed
 
-Time based operation on text
+Time based operation on text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -30,6 +30,7 @@ Time based operation on text
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Time based operation on text
 </div>
 
 {/*
-Generated page — node: vTextTimeSpeed (Core/Text/Temporal).
-Source: fuse vTextTimeSpeed.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

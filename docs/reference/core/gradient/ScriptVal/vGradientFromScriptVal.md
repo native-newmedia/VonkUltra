@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGradientFromScriptVal
-description: "Create a Gradient from a ScriptVal object"
+description: "Create a Gradient from a ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientFromScriptVal
 
-Create a Gradient from a ScriptVal object
+Create a Gradient from a ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -24,7 +24,8 @@ Create a Gradient from a ScriptVal object
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| ScriptVal | ScriptVal | `—` | ScriptVal table to convert — expects a list of `{P, R, G, B, A}` colour-stop entries. |
+| ScriptVal | ScriptVal | `—` | ScriptVal table to convert. Expects a list of `&#123;P, R, G, B, A&#125;` colour-stop entries. |
+
 
 
 ## Related Nodes
@@ -34,6 +35,5 @@ Create a Gradient from a ScriptVal object
 </div>
 
 {/*
-Generated page — node: vGradientFromScriptVal (Core/Gradient/ScriptVal).
-Source: fuse vGradientFromScriptVal.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

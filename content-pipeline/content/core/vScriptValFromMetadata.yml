@@ -3,9 +3,10 @@ datatype: ScriptVal
 function: Meta
 legacy_names: []
 curated:
-  tagline: Casts image metadata to a Fusion ScriptVal object This node takes an image as the input.
+  tagline: Casts image metadata to a Fusion ScriptVal object.
   overview: null
   description:
+    - This node takes an image as the input.
     - The output is the image metadata encoded in a ScriptVal object format.
   features: []
   connections: []
@@ -14,14 +15,14 @@ curated:
     - name: vScriptValToMetadata
   params:
     Input: Image whose metadata is converted to a ScriptVal object.
-    Key: Optional metadata field name to isolate — leave empty to return the full metadata record.
+    Key: Optional metadata field name to isolate. Leave empty to return the full metadata record.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: >-
   Casts image metadata to a Fusion ScriptVal object This node takes an image as the input. The
   output is the image metadata encoded in a ScriptVal object format.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 28
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: a6ac34138d88

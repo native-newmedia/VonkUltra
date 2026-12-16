@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vMatrixToRotation
-description: "Decomposes a rotation from a matrix in [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)."
+description: "Decomposes a rotation from a matrix into Euler angles."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixToRotation
 
-Decomposes a rotation from a matrix in [Euler angles](https://en.wikipedia.org/wiki/Euler_angles). This returns XYZ rotation values from a 4x4 vMatrix input.
+Decomposes a rotation from a matrix into Euler angles.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -24,7 +24,17 @@ Decomposes a rotation from a matrix in [Euler angles](https://en.wikipedia.org/w
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | 4×4 matrix to decompose — Output is its rotation as X/Y/Z Euler angle values. |
+| Input | Text | `—` | 4×4 matrix to decompose. Output is its rotation as X/Y/Z Euler angle values. |
+| X Rotation | Float | `—` | Displays the X rotation taken from the matrix. The value is also on the X Rotation output. |
+| Y Rotation | Float | `—` | Displays the Y rotation taken from the matrix. The value is also on the Y Rotation output. |
+| Z Rotation | Float | `—` | Displays the Z rotation taken from the matrix. The value is also on the Z Rotation output. |
+
+<details>
+<summary>Read the full description</summary>
+
+This returns XYZ rotation values from a 4x4 vMatrix input.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +47,5 @@ Decomposes a rotation from a matrix in [Euler angles](https://en.wikipedia.org/w
 </div>
 
 {/*
-Generated page — node: vMatrixToRotation (Core/Matrix/Transform).
-Source: fuse vMatrixToRotation.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

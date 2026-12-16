@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vScriptValGetToText
-description: "Gets the value of a ScriptVal key"
+description: "Gets the value of a ScriptVal key."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValGetToText
 
-Gets the value of a ScriptVal key
+Gets the value of a ScriptVal key.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,7 +27,8 @@ Gets the value of a ScriptVal key
 | ScriptVal | ScriptVal | `—` | ScriptVal object to query. |
 | Key | Text | `—` | The key to look up, returned as Text. |
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
-| Get Key | Float | `—` | Renames this node to `scriptval_<Key>`, making it easy to identify which key it reads at a glance. |
+| Get Key | Float | `—` | Renames this node to `scriptval_&lt;Key>`, making it easy to identify which key it reads at a glance. |
+
 
 
 ## Related Nodes
@@ -40,6 +41,5 @@ Gets the value of a ScriptVal key
 </div>
 
 {/*
-Generated page — node: vScriptValGetToText (Core/ScriptVal/Key Value).
-Source: fuse vScriptValGetToText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vTextCaseSentence
-description: "Converts the case of a Fusion Text object to sentence A Text based input of \"hello world!\" would be converted to \"Hello world!\" with the initial letter in each sentence having a capitalized letter."
+description: "Converts the case of a Fusion Text object to sentence."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseSentence
 
-Converts the case of a Fusion Text object to sentence A Text based input of "hello world!" would be converted to "Hello world!" with the initial letter in each sentence having a capitalized letter.
+Converts the case of a Fusion Text object to sentence.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,15 @@ Converts the case of a Fusion Text object to sentence A Text based input of "hel
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Text to convert — capitalizes the first letter of each sentence. |
+| Text | Text | `—` | Text to convert. Capitalizes the first letter of each sentence. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "hello world!" would be converted to "Hello world!" with the initial letter in each sentence having a capitalized letter.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Converts the case of a Fusion Text object to sentence A Text based input of "hel
 </div>
 
 {/*
-Generated page — node: vTextCaseSentence (Core/Text/Case).
-Source: fuse vTextCaseSentence.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

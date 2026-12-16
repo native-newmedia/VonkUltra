@@ -3,13 +3,12 @@ datatype: Number
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Quit a program using its PID (Process ID) on macOS and Linux It is possible to use the following
-    terminal command to list a specific program's PID value: ps
+  tagline: Quit a program using its PID (Process ID) on macOS and Linux.
   overview: null
   description:
     - >-
-      aux | grep writeInSomeProgramNameHere A sample output from this usage of the ps aux + grep
+      It is possible to use the following terminal command to list a specific program's PID value:
+      ps aux | grep writeInSomeProgramNameHere A sample output from this usage of the ps aux + grep
       command is: % ps aux | grep safari vfx 10239 0.0 0.0 408637584 1760 s000 S+ 4:21PM 0:00.00
       grep safari You can see a list of running programs and their PID values in the terminal using
       the "top" utility: % top Processes: 540 total, 3 running, 537 sleeping, 2455 threads 16:24:24
@@ -32,7 +31,9 @@ curated:
     - name: vNumberViewer
   params:
     PID: Process ID of the program to quit.
-    Mode: Signal sent to the process — SIGTERM (graceful quit), SIGHUP (hangup) or SIGKILL (force quit).
+    Mode: >-
+      Signal sent to the process: SIGTERM (graceful quit, -15) or SIGHUP (hangup, -1). SIGKILL is
+      listed but the code tests mode 1 twice, so it sends SIGTERM.
 legacy_text: >-
   Quit a program using its PID (Process ID) on macOS and Linux It is possible to use the following
   terminal command to list a specific program's PID value: ps aux | grep writeInSomeProgramNameHere
@@ -52,7 +53,10 @@ legacy_text: >-
   the search field to filter the results in the view down to what matters.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 264
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b2b2d639c759
+note: >-
+  Process() checks mode_num == 1 twice, so the SIGKILL entry (-9) is unreachable and sends SIGTERM
+  (-15).

@@ -3,11 +3,12 @@ datatype: ScriptVal
 function: Array
 legacy_names: []
 curated:
-  tagline: >-
-    Casts a ScriptVal object into a JSON array This node takes a ScriptVal datatype as the input
-    which is translated into a Text based JSON array output.
+  tagline: Casts a ScriptVal object into a JSON array.
   overview: null
-  description: []
+  description:
+    - >-
+      This node takes a ScriptVal datatype as the input which is translated into a Text based JSON
+      array output.
   features: []
   connections: []
   difficulty: null
@@ -20,7 +21,7 @@ legacy_text: >-
   is translated into a Text based JSON array output.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 27
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ecb0f1c14e5b

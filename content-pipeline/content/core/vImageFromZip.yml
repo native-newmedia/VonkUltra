@@ -3,11 +3,12 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads an Image object from a zip archive This node accesses an image resource that is stored
-    inside a Zip archive using the Fusion v16+/Resolve v15+ based ZipIO library.
+  tagline: Reads an Image object from a zip archive.
   overview: null
   description:
+    - >-
+      This node accesses an image resource that is stored inside a Zip archive using the Fusion
+      v16+/Resolve v15+ based ZipIO library.
     - >-
       The "Zip File" field is used to define the filename of the zip archive. The "Extract Image"
       field is used to define the image resource that is stored inside the zip archive. Both
@@ -34,7 +35,7 @@ legacy_text: >-
   a Text data type connection to the node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 76
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: a855b73ebd81

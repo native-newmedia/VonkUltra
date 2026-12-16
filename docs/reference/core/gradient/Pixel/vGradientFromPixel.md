@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGradientFromPixel
-description: "Create a Fusion Gradient object from pixels in an image"
+description: "Create a Fusion Gradient object from pixels in an image."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientFromPixel
 
-Create a Fusion Gradient object from pixels in an image
+Create a Fusion Gradient object from pixels in an image.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -44,6 +44,7 @@ Create a Fusion Gradient object from pixels in an image
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -51,6 +52,5 @@ Create a Fusion Gradient object from pixels in an image
 </div>
 
 {/*
-Generated page — node: vGradientFromPixel (Core/Gradient/Pixel).
-Source: fuse vGradientFromPixel.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,11 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Displays the Fusion Text object contents in the Inspector The vTextViewer node is a handy way to
-    view multi-line text based data type content using the Inspector.
+  tagline: Displays the Fusion Text object contents in the Inspector.
   overview: null
   description:
+    - >-
+      The vTextViewer node is a handy way to view multi-line text based data type content using the
+      Inspector.
     - >-
       The "Display Lines" control is used to adjust how many visible lines of text are shown in the
       preview area at once. This number can be lowered if you want to have the vTextViewer node
@@ -23,7 +24,7 @@ curated:
     - name: vTextFromCSVViewer
   params:
     Input: The text value to display, read-only, in the Inspector.
-    ShowDump: Prints diagnostic output to the Console window.
+    ShowDump: Present as a control. Process() has an empty branch for it, so nothing is printed.
     FontSize: Text size used in the preview area.
     DisplayLines: Number of lines shown in the preview area at once.
     WrapLines: Wraps long lines in the preview area instead of scrolling horizontally.
@@ -36,7 +37,8 @@ legacy_text: >-
   line wrapping in the text preview area.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 91
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7e0a94a68d36
+note: Show Dump is read in Process() but the branch is empty, so it has no effect.

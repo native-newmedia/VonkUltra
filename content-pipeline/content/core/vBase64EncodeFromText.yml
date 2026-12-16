@@ -22,7 +22,7 @@ legacy_text: >-
   Base64 format. The "Text" input field is used to specify the source ASCII string to process.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 34
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 50862ee1af77

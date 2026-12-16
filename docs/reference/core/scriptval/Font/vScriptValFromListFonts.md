@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValFromListFonts
-description: "Create a Fusion ScriptVal object from a listing of fonts Sample output from the \"vScriptValFromListFonts\" node when formatted as text based Lua table output…"
+description: "Returns the installed fonts as a ScriptVal list."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromListFonts
 
-Create a Fusion ScriptVal object from a listing of fonts Sample output from the "vScriptValFromListFonts" node when formatted as text based Lua table output looks like: \{ "Academy Engraved LET", "Al Bayan", "Al Nile", "Al Tarikh", "American Typewriter", "Andale Mono", "Apple Braille", "Apple Chancery", "Apple SD Gothic Neo", "Apple Symbols", "AppleGothic", "AppleMyungjo", "Arial", "Arial Black", "...", \}
+Returns the installed fonts as a ScriptVal list.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -21,6 +21,13 @@ Create a Fusion ScriptVal object from a listing of fonts Sample output from the 
 </div>
 
 
+<details>
+<summary>Read the full description</summary>
+
+Sample output Sample output Sample output looks like: \&#123; "Academy Engraved LET", "Al Bayan", "Al Nile", "Al Tarikh", "American Typewriter", "Andale Mono", "Apple Braille", "Apple Chancery", "Apple SD Gothic Neo", "Apple Symbols", "AppleGothic", "AppleMyungjo", "Arial", "Arial Black", "...", \&#125;
+
+</details>
+
 
 ## Related Nodes
 
@@ -29,6 +36,5 @@ Create a Fusion ScriptVal object from a listing of fonts Sample output from the 
 </div>
 
 {/*
-Generated page — node: vScriptValFromListFonts (Core/ScriptVal/Font).
-Source: fuse vScriptValFromListFonts.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

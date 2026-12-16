@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: Custom Data
 legacy_names: []
 curated:
-  tagline: >-
-    Create a Fusion ScriptVal object from Custom Data The "Text" control is used to specify the key
-    used for the CustomData record.
+  tagline: Create a Fusion ScriptVal object from Custom Data.
   overview: null
   description:
+    - The "Text" control is used to specify the key used for the CustomData record.
     - >-
       CustomData entries use a dot syntax for the hierarchy. If you define a lower level name it
       will return the full Lua table structure with multiple preference items at the same time. The
@@ -19,7 +18,7 @@ curated:
     - name: vScriptValToCustomData
   params:
     Text: >-
-      CustomData key to read, using dot syntax for nested levels — a higher-level key returns the
+      CustomData key to read, using dot syntax for nested levels. A higher-level key returns the
       full sub-table at that level.
     Context: 'Scope to read the CustomData from: Fusion (application-wide) or Comp (this composition only).'
     ShowInput: Reveals the wire for the Text connection in the Flow view.
@@ -31,7 +30,7 @@ legacy_text: >-
   or the Comp scope.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 69
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c4e8960f4fa6

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberSlashCommand
-description: "Run a Console Fuse SlashCommand as a node"
+description: "Run a Console Fuse SlashCommand as a node."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberSlashCommand
 
-Run a Console Fuse SlashCommand as a node
+Run a Console Fuse SlashCommand as a node.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -35,9 +35,10 @@ Run a Console Fuse SlashCommand as a node
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| [=[SlashCommand Examples: /footage list  /for (selected\|visible\|all) [tooltype[ | Float | `—` | A read-only label listing example SlashCommand syntax — not a real setting. |
+| N | Float | `—` | Read-only list of example SlashCommands. |
 
 </details>
+
 
 
 ## Related Nodes
@@ -48,6 +49,5 @@ Run a Console Fuse SlashCommand as a node
 </div>
 
 {/*
-Generated page — node: vNumberSlashCommand (Core/Number/Script).
-Source: fuse vNumberSlashCommand.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

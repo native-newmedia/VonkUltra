@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vScriptValFromPrefs
-description: "Create a Fusion ScriptVal object from the Fusion preferences"
+description: "Create a Fusion ScriptVal object from the Fusion preferences."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromPrefs
 
-Create a Fusion ScriptVal object from the Fusion preferences
+Create a Fusion ScriptVal object from the Fusion preferences.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -19,6 +19,7 @@ Create a Fusion ScriptVal object from the Fusion preferences
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/core/scriptval/vScriptValFromPrefs.png" alt="vScriptValFromPrefs node" />
 </div>
+
 
 
 
@@ -32,6 +33,5 @@ Create a Fusion ScriptVal object from the Fusion preferences
 </div>
 
 {/*
-Generated page — node: vScriptValFromPrefs (Core/ScriptVal/Create).
-Source: fuse vScriptValFromPrefs.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

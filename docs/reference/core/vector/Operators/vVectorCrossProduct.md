@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vVectorCrossProduct
-description: "Computes the cross product of two vectors"
+description: "Computes the cross product of two vectors."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorCrossProduct
 
-Computes the cross product of two vectors. (The source fuse's own description string says "Adds two vectors" — a copy-paste leftover from vVectorAdd; the node's actual output, confirmed from its `Process` function, is the cross product.)
+Computes the cross product of two vectors.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -25,8 +25,9 @@ Computes the cross product of two vectors. (The source fuse's own description st
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Vector1 | Text | `—` | First vector operand (encoded as text). |
-| Vector2 | Text | `—` | Second vector operand — Output is the cross product Vector1 × Vector2. |
+| Vector2 | Text | `—` | Second vector operand. Output is the cross product Vector1 × Vector2. |
 | Show Input | Integer | `1.0` | Reveals the wires for the Vector1/Vector2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Computes the cross product of two vectors. (The source fuse's own description st
 </div>
 
 {/*
-Generated page — node: vVectorCrossProduct (Core/Vector/Operators).
-Source: fuse vVectorCrossProduct.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

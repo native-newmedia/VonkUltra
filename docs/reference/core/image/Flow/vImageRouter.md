@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vImageRouter
-description: "Control the output routing of a Fusion Image object"
+description: "Control the output routing of a Fusion Image object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageRouter
 
-Control the output routing of a Fusion Image object
+Control the output routing of a Fusion Image object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -29,6 +29,7 @@ Control the output routing of a Fusion Image object
 | Show Input | Integer | `1.0` | Reveals the wire for the Which control in the Flow view (despite the name, this toggles Which's visibility, not Input's). |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Control the output routing of a Fusion Image object
 </div>
 
 {/*
-Generated page — node: vImageRouter (Core/Image/Flow).
-Source: fuse vImageRouter.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

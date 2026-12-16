@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vJSONDoString
-description: "Return JSON text from running a string of Lua code"
+description: "Return JSON text from running a string of Lua code."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vJSONDoString
 
-Return JSON text from running a string of Lua code
+Return JSON text from running a string of Lua code.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / JSON</span>
@@ -25,13 +25,27 @@ Return JSON text from running a string of Lua code
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | JSON | DATATYPE | `—` | Optional JSON value passed into the Lua script's environment. |
-| Script Header Wire | Text | `—` | Optional wired-in Lua source prepended to Script before it runs — useful for sharing common helper functions across multiple vJSONDoString nodes. |
-| > | Float | `—` | A run/source button — appears to be a non-functional placeholder in this fuse: its execute script (`GetSource`) is referenced but never actually defined in the source. |
+| Script Header Wire | Text | `—` | Optional wired-in Lua source prepended to Script before it runs. Useful for sharing common helper functions across multiple vJSONDoString nodes. |
+| > | Float | `—` | Run button. Executes the Lua script. |
 | Script | Text | `—` | Lua code to execute. Its return value becomes the node's JSON text output. |
+| Display Lines | Integer | `25` | Number of lines shown in the code text box before it scrolls. Default 25, minimum 1. |
+
+<details>
+<summary>+5 more parameters</summary>
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| Wrap Lines | Integer | `0.0` | Wraps long lines in the code text box instead of scrolling sideways. |
+| Show Input | Integer | `1.0` | Shows or hides the Script connection in the Flow view. |
+| Show Code | Integer | `0.0` | Prints the generated Lua script to the Console on every render. |
+| Show Dump | Integer | `0.0` | Prints the returned table to the Console on every render. |
+| Sort List | Integer | `0.0` | Sorts the decoded input table and the returned table with table.sort. Affects array-style lists only. Object keys keep their order. |
+
+</details>
+
 
 
 
 {/*
-Generated page — node: vJSONDoString (Core/JSON/Script).
-Source: fuse vJSONDoString.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

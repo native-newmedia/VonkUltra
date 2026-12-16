@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vArrayMatch
-description: "Gets the value of a key in an array The \"Pattern\" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to isolate values from a JSON based Array object."
+description: "Returns the keys of an array that match a Lua pattern."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayMatch
 
-Gets the value of a key in an array The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to isolate values from a JSON based Array object. Additional information about patterns can be read in the [Lua manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). "`cryptomatte/[a-z0-9]+/manifest`" is a vArrayMatch Pattern that can be used to access Cryptomatte manifest image metadata. This information can be read from an EXR image via a Loader -\> vArrayFromMetadata -\> vArrayMatch node graph connection process.
+Returns the keys of an array that match a Lua pattern.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -25,8 +25,17 @@ Gets the value of a key in an array The "Pattern" text field uses [Lua Patterns]
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | JSON array text to search. |
-| Pattern | Text | `—` | A Lua pattern used to isolate matching values, e.g. `cryptomatte/[a-z0-9]+/manifest` to pull Cryptomatte manifest entries out of image metadata parsed via vArrayFromMetadata. |
+| Pattern | Text | `—` | Lua pattern tested against the array keys. The keys that match are returned as an array, e.g. `cryptomatte/[a-z0-9]+/manifest` to find Cryptomatte manifest entries in image metadata. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to isolate values from a JSON based Array object.
+
+Additional information about patterns can be read in the [Lua manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). "`cryptomatte/[a-z0-9]+/manifest`" is a vArrayMatch Pattern that can be used to access Cryptomatte manifest image metadata. This information can be read from an EXR image via a Loader -\> vArrayFromMetadata -\> vArrayMatch node graph connection process.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +48,5 @@ Gets the value of a key in an array The "Pattern" text field uses [Lua Patterns]
 </div>
 
 {/*
-Generated page — node: vArrayMatch (Core/Array/Utility).
-Source: fuse vArrayMatch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

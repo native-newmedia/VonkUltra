@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextFontMetrics
-description: "Return font measurements as Fusion Number objects"
+description: "Return font measurements as Fusion Number objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFontMetrics
 
-Return font measurements as Fusion Number objects
+Return font measurements as Fusion Number objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -31,7 +31,7 @@ Return font measurements as Fusion Number objects
 
 
 
+
 {/*
-Generated page — node: vTextFontMetrics (Core/Text/Font).
-Source: fuse vTextFontMetrics.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

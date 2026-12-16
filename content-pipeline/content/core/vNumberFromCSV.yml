@@ -3,11 +3,10 @@ datatype: Number
 function: Text
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Number object by extracting a single cell from a CSV formatted block of text
-    The "Row" control is used to define the CSV line number to read.
+  tagline: Creates a Fusion Number object by extracting a single cell from a CSV formatted block of text.
   overview: null
   description:
+    - The "Row" control is used to define the CSV line number to read.
     - >-
       The "Column" control is used to increment through each set of comma separated entries on a
       single line of CSV input data. The "Ignore Header Row" checkbox will offset the first index
@@ -37,7 +36,7 @@ legacy_text: >-
   being accessed as part of the ingested data.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 96
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2bdb5159e14d

@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextRenderManager
 
-Submit a .comp or .dfq file to the Fusion Studio Render Manager. The vTextRenderManager node is processed when you hit the "render" button in the comp, so it avoids accidentally launching unintended job tasks in an interactive Fusion session. The vTextRenderManager tool allows you to use Vonk Ultra nodes to build the name of a .comp file, and then it can be submitted to the render manager for processing. If you are on a single user artist system, you can submit your Fusion Studio based comps to the Fusion Render Manager and a GUI session of Fusion will be used to render the output. If you have any Fusion Render Node systems connected to the Fusion Render Manager, you have the option to further accelerate your workflows with distributed rendering. The "Render Mode" control allows you to adjust how the composite will be rendered. If "Current Frame" is selected, the parent comp's current frame will be passed to the Fusion Render Node program as the frame to render in the child comp. If "Comp Frame Range" is selected, the parent comp's Render Start - Render End frame range will be sent to the Fusion Render Manager as the frame range to render in the child comp. If "Comp Frame Range" is selected, the parent comp's Render Start - Render End frame range will be sent to the Fusion Render Manager as the frame range to render in the child comp. If "Custom Frame Range" is selected, a set of numerical input controls will be displayed. These controls allow you to manually drive the frame range used by the Fusion Render Manager. If "Predefined Frame Range" is selected, the frame range defined in the original .comp file on disk is used for the rendering task. ##### Multi-View Rendering Tasks If you are processing immersive content, or volumetric video the vTextRenderManager is a huge help. The design goal with the vTextRenderManager node is that you start by using Vonk filesystem nodes to copy Fusion .comp templates into project sub-folders. The comps would be built with relative PathMap based file paths. Then you would kick off the rendering task for these .comp files with the vTextRenderManager node. This allows you to process media from multi-view camera arrays or other complex file structure based media hierarchies. ##### Side by Side Scripting of Comp Renders Fusion has a really neat hidden capability called SxS (side-by-side) scripting. It works with comp files and allows you to make adjustments on the fly when the comp is loaded and rendered. This takes comp template creation and automation to the next level! With SxS scripting, you can place a custom lua script in the same folder as your comp file. If the script has the same base filename it will be run as soon as the comp is rendered. Example SxS Script and Comp Filenames: - Example.comp - Example.lua
+Submit a .comp or .dfq file to the Fusion Studio Render Manager.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,9 +24,9 @@ Submit a .comp or .dfq file to the Fusion Studio Render Manager. The vTextRender
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Refresh Render | Float | `—` | Button — re-checks/refreshes the submitted render job's status. |
+| Refresh Render | Float | `—` | Button. Re-checks/refreshes the submitted render job's status. |
 | Comp File | Text | `—` | Path to the .comp or .dfq file to submit to the Render Manager. |
-| Render Mode | Dropdown | `Current Frame` | Which frame range gets rendered — the current frame, the comp's Render Start/End range, a manual Custom Frame Range, or the range stored in the comp file itself (Predefined Frame Range). |
+| Render Mode | Dropdown | `Current Frame` | Which frame range gets rendered. The current frame, the comp's Render Start/End range, a manual Custom Frame Range, or the range stored in the comp file itself (Predefined Frame Range). |
 | Start Frame | Integer | `0` | First frame to render, used when Render Mode is Custom Frame Range. |
 | End Frame | Integer | `0` | Last frame to render, used when Render Mode is Custom Frame Range. |
 
@@ -37,7 +37,14 @@ Submit a .comp or .dfq file to the Fusion Studio Render Manager. The vTextRender
 |---|---|---|---|
 | Show Dump | Integer | `0.0` | Shows raw submission/debug output from the Render Manager. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Comp File connection in the Flow view. |
-| Show Render Manager | Float | `0.0` | Button — opens the Fusion Render Manager window. |
+| Show Render Manager | Float | `0.0` | Button. Opens the Fusion Render Manager window. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+The vTextRenderManager node is processed when you hit the "render" button in the comp, so it avoids accidentally launching unintended job tasks in an interactive Fusion session. The vTextRenderManager tool allows you to use Vonk Ultra nodes to build the name of a .comp file, and then it can be submitted to the render manager for processing. If you are on a single user artist system, you can submit your Fusion Studio based comps to the Fusion Render Manager and a GUI session of Fusion will be used to render the output. If you have any Fusion Render Node systems connected to the Fusion Render Manager, you have the option to further accelerate your workflows with distributed rendering. The "Render Mode" control allows you to adjust how the composite will be rendered. If "Current Frame" is selected, the parent comp's current frame will be passed to the Fusion Render Node program as the frame to render in the child comp. If "Comp Frame Range" is selected, the parent comp's Render Start - Render End frame range will be sent to the Fusion Render Manager as the frame range to render in the child comp. If "Comp Frame Range" is selected, the parent comp's Render Start - Render End frame range will be sent to the Fusion Render Manager as the frame range to render in the child comp. If "Custom Frame Range" is selected, a set of numerical input controls will be displayed. These controls allow you to manually drive the frame range used by the Fusion Render Manager. If "Predefined Frame Range" is selected, the frame range defined in the original .comp file on disk is used for the rendering task. ##### Multi-View Rendering Tasks If you are processing immersive content, or volumetric video the vTextRenderManager is a huge help. The design goal with the vTextRenderManager node is that you start by using Vonk filesystem nodes to copy Fusion .comp templates into project sub-folders. The comps would be built with relative PathMap based file paths. Then you would kick off the rendering task for these .comp files with the vTextRenderManager node. This allows you to process media from multi-view camera arrays or other complex file structure based media hierarchies. ##### Side by Side Scripting of Comp Renders Fusion has a really neat hidden capability called SxS (side-by-side) scripting. It works with comp files and allows you to make adjustments on the fly when the comp is loaded and rendered. This takes comp template creation and automation to the next level! With SxS scripting, you can place a custom lua script in the same folder as your comp file. If the script has the same base filename it will be run as soon as the comp is rendered. Example SxS Script and Comp Filenames: - Example.comp - Example.lua
 
 </details>
 
@@ -52,6 +59,5 @@ Submit a .comp or .dfq file to the Fusion Studio Render Manager. The vTextRender
 </div>
 
 {/*
-Generated page — node: vTextRenderManager (Core/Text/Fusion).
-Source: fuse vTextRenderManager.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vTextFromCSVViewer
-description: "View a CSV row or column in the Inspector"
+description: "View a CSV row or column in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextFromCSVViewer
 
-View a CSV row or column in the Inspector
+View a CSV row or column in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,7 +24,7 @@ View a CSV row or column in the Inspector
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Array Mode | Dropdown | `Extract Row` | How the CSV is read — a single Row or Column by Index, or the whole CSV rendered as a Grid by row or column. |
+| Array Mode | Dropdown | `Extract Row` | How the CSV is read. A single Row or Column by Index, or the whole CSV rendered as a Grid by row or column. |
 | Index | Integer | `1` | Row or Column number to extract, used in Extract Row/Extract Column mode. |
 | Ignore Header Row | Integer | `0.0` | Offsets the first index position to skip a labelled header line. |
 | Input | Text | `—` | The CSV-formatted block of text to view. |
@@ -37,9 +37,10 @@ View a CSV row or column in the Inspector
 |---|---|---|---|
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
 | Display Lines | Integer | `25` | Number of lines shown in the Input text box in the Inspector. |
-| ScriptVal | ScriptVal | `—` | Read-only — the extracted row/column/grid data, shown in a ScriptVal viewer. |
+| ScriptVal | ScriptVal | `—` | Read-only. The extracted row/column/grid data, shown in a ScriptVal viewer. |
 
 </details>
+
 
 
 ## Related Nodes
@@ -52,6 +53,5 @@ View a CSV row or column in the Inspector
 </div>
 
 {/*
-Generated page — node: vTextFromCSVViewer (Core/Text/Utility).
-Source: fuse vTextFromCSVViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

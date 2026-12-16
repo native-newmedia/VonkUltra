@@ -3,11 +3,12 @@ datatype: Text
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads a Text string from a file This node is used to access a block of text from a plain-text
-    format style of document stored on disk.
+  tagline: Reads a Text string from a file.
   overview: null
   description:
+    - >-
+      This node is used to access a block of text from a plain-text format style of document stored
+      on disk.
     - >-
       This is useful for accessing CSV (Comma Separated Value), TSV (Tab Separated Value), IFL
       (Image File Lists), or other external data resources. The "Input" text field is used to
@@ -25,6 +26,10 @@ curated:
     - name: vTextFromZip
   params:
     Input: Path to the plain-text file to read (e.g. CSV, TSV, IFL).
+    RemoveNonPrintableCharacters: >-
+      When on, removes control characters other than tab, line feed and carriage return, and every
+      byte from 127 up. Accented and other non-ASCII characters are removed too.
+    ShowInput: Shows or hides the Input connection in the Flow view.
 legacy_text: >-
   Reads a Text string from a file This node is used to access a block of text from a plain-text
   format style of document stored on disk. This is useful for accessing CSV (Comma Separated Value),
@@ -35,7 +40,7 @@ legacy_text: >-
   The output from this node is a text data type.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 108
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9cd0a697ad53

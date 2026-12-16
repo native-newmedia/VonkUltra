@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # v3DToFile
 
-Writes PointCloud3D data from the Fusion 3D node-graph to a file. Connect a PointCloud3D node's output connection directly to the v3DToFile node: PointCloud3D.Output -> v3DToFile.Input The "Input 3D" connection accepts a wireless link style drag-and-drop attachment of a PointCloud3D node. Clicking the "Show 3D Source" button will select the connected upstream node in the Nodes view, which displays the node in the Inspector view. The "Point Cloud Format" ComboControl allows you to select the export format used. Options include: "XYZ ASCII (.xyz)", "PLY ASCII (.ply)", and "PIXAR USDA ASCII (.usda)". The "Filename" text field supports Vonk vText based connections. This allows you to dynamically generate a filename via data node approaches. The Filename field contents can include relative PathMap values like "Comp:/" that will be expanded at render time. If a sub-folder is specified in the filename field, and it is missing at render time, the sub-folders will be re-created automatically when the file is saved to disk. This is helpful if you want to use per--timeline-frame numbered folders in the output filepath.
+Writes PointCloud3D data from the Fusion 3D node-graph to a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / 3D</span>
@@ -24,7 +24,7 @@ Writes PointCloud3D data from the Fusion 3D node-graph to a file. Connect a Poin
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input 3D | DataType3D | `—` | PointCloud3D data to export — connect a PointCloud3D node's output directly, or use a wireless link. Hidden until Show 3D Input is enabled. |
+| Input 3D | DataType3D | `—` | PointCloud3D data to export. Connect a PointCloud3D node's output directly, or use a wireless link. Hidden until Show 3D Input is enabled. |
 | Show 3D Source | Float | `—` | Selects the connected upstream 3D node in the Nodes view, so it opens in the Inspector. |
 | Point Cloud Format | Dropdown | `XYZ ASCII (.xyz)` | Export file format: XYZ ASCII (.xyz), PLY ASCII (.ply), PIXAR USDA ASCII (.usda), or JSON Array (.json). |
 | Filename | Text | `—` | Destination path for the exported file. Supports Text/vText connections for dynamically generated filenames, and PathMap values like `Comp:/`. Missing sub-folders are created automatically at render time. |
@@ -39,9 +39,15 @@ Writes PointCloud3D data from the Fusion 3D node-graph to a file. Connect a Poin
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+Connect a PointCloud3D node's output connection directly to the v3DToFile node: PointCloud3D.Output -> v3DToFile.Input The "Input 3D" connection accepts a wireless link style drag-and-drop attachment of a PointCloud3D node. Clicking the "Show 3D Source" button will select the connected upstream node in the Nodes view, which displays the node in the Inspector view. The "Point Cloud Format" ComboControl allows you to select the export format used. Options include: "XYZ ASCII (.xyz)", "PLY ASCII (.ply)", and "PIXAR USDA ASCII (.usda)". The "Filename" text field supports Vonk vText based connections. This allows you to dynamically generate a filename via data node approaches. The Filename field contents can include relative PathMap values like "Comp:/" that will be expanded at render time. If a sub-folder is specified in the filename field, and it is missing at render time, the sub-folders will be re-created automatically when the file is saved to disk. This is helpful if you want to use per--timeline-frame numbered folders in the output filepath.
+
+</details>
+
 
 
 {/*
-Generated page — node: v3DToFile (Core/3D/IO).
-Source: fuse v3DToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

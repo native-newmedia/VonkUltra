@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValCreate
-description: "Create a Fusion ScriptVal object The ScriptVal datatype in Fusion is used to pass Lua tables that hold arbitrary data between nodes."
+description: "Create a Fusion ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValCreate
 
-Create a Fusion ScriptVal object The ScriptVal datatype in Fusion is used to pass Lua tables that hold arbitrary data between nodes. This makes it possible to create custom c-code struct like records that travel through the node graph in a seamless fashion. An example of Lua table formatted information is: \{ num = 3.14, foo = "Hello", snafu = \{ tarfu = "Fuse", \}, bar = "World", \}
+Create a Fusion ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,9 +24,18 @@ Create a Fusion ScriptVal object The ScriptVal datatype in Fusion is used to pas
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Lua Table Text | Text | `—` | Lua table literal defining the ScriptVal's contents, e.g. `{ num = 3.14, foo = "Hello", bar = { tarfu = "Fuse" } }`. |
+| Lua Table Text | Text | `—` | Lua table literal defining the ScriptVal's contents, e.g. `&#123; num = 3.14, foo = "Hello", bar = &#123; tarfu = "Fuse" &#125; &#125;`. |
 | Display Lines | Integer | `25` | Number of visible lines in the text editor before scrolling. |
 | Wrap Lines | Integer | `1.0` | Wraps long lines in the text editor instead of scrolling horizontally. |
+
+<details>
+<summary>Read the full description</summary>
+
+The ScriptVal datatype in Fusion is used to pass Lua tables that hold arbitrary data between nodes.
+
+This makes it possible to create custom c-code struct like records that travel through the node graph without a special conversion step. An example of Lua table formatted information is: \&#123; num = 3.14, foo = "Hello", snafu = \&#123; tarfu = "Fuse", \&#125;, bar = "World", \&#125;
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +48,5 @@ Create a Fusion ScriptVal object The ScriptVal datatype in Fusion is used to pas
 </div>
 
 {/*
-Generated page — node: vScriptValCreate (Core/ScriptVal/Create).
-Source: fuse vScriptValCreate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

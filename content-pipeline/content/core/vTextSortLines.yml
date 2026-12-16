@@ -3,11 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Sorts a multi-line block of text The "Sort List" checkbox will break apart a multi-line block of
-    text and alphabetically sort the content on a line-by-line basis.
+  tagline: Sorts a multi-line block of text.
   overview: null
   description:
+    - >-
+      The "Sort List" checkbox will break apart a multi-line block of text and alphabetically sort
+      the content on a line-by-line basis.
     - >-
       The "Remove Duplicates" checkbox is used to remove any line entry that is a duplicate entry,
       meaning the content is not unique.
@@ -30,7 +31,7 @@ legacy_text: >-
   is used to remove any line entry that is a duplicate entry, meaning the content is not unique.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 49
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: cccc99fb1939

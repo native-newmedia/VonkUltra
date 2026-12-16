@@ -3,7 +3,7 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Touch a file/folder's creation and modification dates on macOS and Linux
+  tagline: Touch a file/folder's creation and modification dates on macOS and Linux.
   overview: null
   description: []
   features: []
@@ -18,10 +18,11 @@ curated:
     Text: >-
       Path to the file or folder whose creation/modification timestamps are updated to now, creating
       it first if it doesn't exist.
+    ShowInput: Shows or hides the Text connection in the Flow view.
 legacy_text: Touch a file/folder's creation and modification dates on macOS and Linux
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 503248f97757

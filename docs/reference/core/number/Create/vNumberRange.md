@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vNumberRange
-description: "Creates a Fusion Number object The range node creates a list of numbers that vary between the \"From\" and \"To\" values."
+description: "Creates a JSON array of numbers from a range."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberRange
 
-Creates a Fusion Number object The range node creates a list of numbers that vary between the "From" and "To" values. The "Step" control increases the incremental rate of change in the output. If the "From" value was set to 0, and the "To" value was set to 5 the output from the node would be formatted like: \[0,1,2,3,4,5\]
+Creates a JSON array of numbers from a range.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -29,6 +29,15 @@ Creates a Fusion Number object The range node creates a list of numbers that var
 | Step | Float | `1` | Increment between each value in the sequence. |
 | Show Input | Integer | `0.0` | Reveals the wires for the From/To/Step connections in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The range node creates a list of numbers that vary between the "From" and "To" values.
+
+The "Step" control increases the incremental rate of change in the output. If the "From" value was set to 0, and the "To" value was set to 5 the output from the node would be formatted like: \[0,1,2,3,4,5\]
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Creates a Fusion Number object The range node creates a list of numbers that var
 </div>
 
 {/*
-Generated page — node: vNumberRange (Core/Number/Create).
-Source: fuse vNumberRange.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

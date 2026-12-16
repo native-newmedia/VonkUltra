@@ -3,11 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Dump the contents of a Fusion Text object to the Console window The vTextDump node is handy for
-    printing diagnostic logging information to the Console during a complex workflow.
+  tagline: Dump the contents of a Fusion Text object to the Console window.
   overview: null
   description:
+    - >-
+      The vTextDump node is handy for printing diagnostic logging information to the Console during
+      a complex workflow.
     - >-
       This could include status results, frame counts, or any other information. You can see this
       output text in the Console view, or for a job that is sent to be processed by Fusion Render
@@ -51,7 +52,7 @@ legacy_text: >-
   similar task.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 214
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 471e668beae1

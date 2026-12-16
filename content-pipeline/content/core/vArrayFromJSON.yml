@@ -3,7 +3,7 @@ datatype: Array
 function: Create
 legacy_names: []
 curated:
-  tagline: Casts JSON text into a JSON array
+  tagline: Casts JSON text into a JSON array.
   overview: null
   description: []
   features: []
@@ -16,11 +16,13 @@ curated:
     - name: vArrayFromMediaIn
   params:
     Text: JSON text to cast into a JSON array.
-    Sort: Sorts keys alphabetically, instead of preserving source order.
+    Sort: >-
+      Sorts the entries with table.sort before output. Affects array-style lists only. Object keys
+      keep their order.
 legacy_text: Casts JSON text into a JSON array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3ab16b5c68dc

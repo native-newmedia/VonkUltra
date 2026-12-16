@@ -3,11 +3,12 @@ datatype: Point
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Measure the angle in degrees between two Fusion Point objects The output from this node is a
-    Number datatype that reports the angle between Point1 and Point2.
+  tagline: Measure the angle in degrees between two Fusion Point objects.
   overview: null
-  description: []
+  description:
+    - >-
+      The output from this node is a Number datatype that reports the angle between Point1 and
+      Point2.
   features: []
   connections: []
   difficulty: null
@@ -17,14 +18,16 @@ curated:
     - name: vPointTween
   params:
     Point1: First point.
-    Point2: Second point — Output is the angle in degrees between Point1 and Point2.
+    Point2: >-
+      Second point. Output is the angle in degrees of the direction from Point2 to Point1 (atan2 of
+      the Y and X differences).
     ShowInput: Reveals the wires for the Point1/Point2 connections in the Flow view.
 legacy_text: >-
   Measure the angle in degrees between two Fusion Point objects The output from this node is a
   Number datatype that reports the angle between Point1 and Point2.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 27
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 96fd481bdbac

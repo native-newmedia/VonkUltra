@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromPoint
-description: "Creates a ScriptVal from a point The ScriptVal formatted Lua table output of an X/Y 2D Point looks like this: { 0.5, 0.5 }"
+description: "Creates a ScriptVal from a point."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromPoint
 
-Creates a ScriptVal from a point The ScriptVal formatted Lua table output of an X/Y 2D Point looks like this: \{ 0.5, 0.5 \}
+Creates a ScriptVal from a point.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,7 +24,14 @@ Creates a ScriptVal from a point The ScriptVal formatted Lua table output of an 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Point | Point | `—` | Point to convert — Output is a ScriptVal array like `{ 0.5, 0.5 }` holding its X/Y coordinates. |
+| Point | Point | `—` | Point to convert. Output is a ScriptVal array like `&#123; 0.5, 0.5 &#125;` holding its X/Y coordinates. |
+
+<details>
+<summary>Read the full description</summary>
+
+The ScriptVal formatted Lua table output of an X/Y 2D Point looks like this: \&#123; 0.5, 0.5 \&#125;
+
+</details>
 
 
 ## Related Nodes
@@ -34,6 +41,5 @@ Creates a ScriptVal from a point The ScriptVal formatted Lua table output of an 
 </div>
 
 {/*
-Generated page — node: vScriptValFromPoint (Core/ScriptVal/Point).
-Source: fuse vScriptValFromPoint.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

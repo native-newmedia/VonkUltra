@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vTextRunScript
-description: "Runs an external Lua script The \"File\" text-field is used to specify an external .lua script file."
+description: "Runs an external Lua script."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextRunScript
 
-Runs an external Lua script The "File" text-field is used to specify an external .lua script file. This node is powered by the Lua "`dofile()`" function. Note: This node is effectively deprecated please use vTextDoString Instead.
+Runs an external Lua script.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,6 +27,15 @@ Runs an external Lua script The "File" text-field is used to specify an external
 | File | Text | `—` | Path to the external .lua script file to run via `dofile()`. |
 | Show Input | Integer | `1.0` | Reveals the wire for the File connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "File" text-field is used to specify an external .lua script file.
+
+This node is powered by the Lua "`dofile()`" function. Note: This node is effectively deprecated please use vTextDoString Instead.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Runs an external Lua script The "File" text-field is used to specify an external
 </div>
 
 {/*
-Generated page — node: vTextRunScript (Core/Text/Script).
-Source: fuse vTextRunScript.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

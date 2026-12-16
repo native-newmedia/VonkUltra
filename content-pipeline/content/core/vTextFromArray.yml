@@ -3,11 +3,10 @@ datatype: Text
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates Text from an array The "Index" control is used to extract an individual element from a
-    JSON based array.
+  tagline: Creates Text from an array.
   overview: null
   description:
+    - The "Index" control is used to extract an individual element from a JSON based array.
     - The output is a text based data type.
   features: []
   connections: []
@@ -26,7 +25,7 @@ legacy_text: >-
   JSON based array. The output is a text based data type.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 28
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b07316d344cb

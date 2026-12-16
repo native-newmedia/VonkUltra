@@ -3,7 +3,7 @@ datatype: MTLX
 function: Utility
 legacy_names: []
 curated:
-  tagline: Dynamically joins separate MTLX content into one
+  tagline: Dynamically joins separate MTLX content into one.
   overview: null
   description: []
   features: []
@@ -13,15 +13,16 @@ curated:
   params:
     Which: >-
       Internal control tracking how many XML inputs are currently connected. Not meant to be set
-      manually — every connected input is merged, regardless of this value.
+      manually. Every connected input is merged, regardless of this value.
     ExportHeaders: Includes the MaterialX XML declaration and namespace headers in the merged output.
     XML1: >-
       The first MaterialX XML fragment to merge. Connecting it reveals XML2 for the next fragment,
       and so on.
+    XMLN: Additional input. A new input is added each time the last one is connected.
 legacy_text: Dynamically joins separate MTLX content into one
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 62ade7c47136

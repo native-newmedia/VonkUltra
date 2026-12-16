@@ -5,12 +5,13 @@ legacy_names: []
 curated:
   tagline: >-
     Returns the remainder of the division of a Fusion Point object that rounds the quotient towards
-    zero The "Divisor X" and "Divisor Y" controls make it possible
+    zero.
   overview: null
   description:
     - >-
-      to create a looping effect that wraps the Point locator on each axis of motion so it stays
-      within a range of 0 to (one less than the Divisor value).
+      The "Divisor X" and "Divisor Y" controls make it possible to create a looping effect that
+      wraps the Point locator on each axis of motion so it stays within a range of 0 to (one less
+      than the Divisor value).
   features: []
   connections: []
   difficulty: null
@@ -21,8 +22,8 @@ curated:
     - name: vPointDivide
   params:
     Point: Point to wrap.
-    DivisorX: Wrap range for the X axis — X output loops within 0 to (Divisor X − 1).
-    DivisorY: Wrap range for the Y axis — Y output loops within 0 to (Divisor Y − 1).
+    DivisorX: Divisor for X. The output is math.fmod of X and this value, so a positive X stays below it.
+    DivisorY: Divisor for Y. The output is math.fmod of Y and this value, so a positive Y stays below it.
     ShowInput: Reveals the wire for the Point connection in the Flow view.
 legacy_text: >-
   Returns the remainder of the division of a Fusion Point object that rounds the quotient towards
@@ -31,7 +32,7 @@ legacy_text: >-
   the Divisor value).
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 57
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 0a4bf444c6e2

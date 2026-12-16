@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads a Fusion ScriptVal blob encoded object from a binary file The binary file data is Base64
-    encoded and placed in a Lua table structure.
+  tagline: Reads a Fusion ScriptVal blob encoded object from a binary file.
   overview: null
   description:
+    - The binary file data is Base64 encoded and placed in a Lua table structure.
     - >-
       A sample output from this encoding process looks like: \{ Base64 = "SGVsbG8gV29ybGQh",
       Base64Size = 16, BinarySize = 12, Ext = ".txt", Filename = "Hello.txt" Source =
@@ -22,6 +21,7 @@ curated:
     - name: vScriptValToClipboard
   params:
     Input: Path to the binary file to read and Base64-encode into the ScriptVal output.
+    ShowInput: Shows or hides the Input connection in the Flow view.
 legacy_text: >-
   Reads a Fusion ScriptVal blob encoded object from a binary file The binary file data is Base64
   encoded and placed in a Lua table structure. A sample output from this encoding process looks
@@ -29,7 +29,7 @@ legacy_text: >-
   "Hello.txt" Source = "/Users/vfx/Desktop/Hello.txt", Type = "File", \}
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 57
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3b72cf211536

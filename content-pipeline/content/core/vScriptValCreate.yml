@@ -3,15 +3,16 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Create a Fusion ScriptVal object The ScriptVal datatype in Fusion is used to pass Lua tables
-    that hold arbitrary data between nodes.
+  tagline: Create a Fusion ScriptVal object.
   overview: null
   description:
     - >-
+      The ScriptVal datatype in Fusion is used to pass Lua tables that hold arbitrary data between
+      nodes.
+    - >-
       This makes it possible to create custom c-code struct like records that travel through the
-      node graph in a seamless fashion. An example of Lua table formatted information is: \{ num =
-      3.14, foo = "Hello", snafu = \{ tarfu = "Fuse", \}, bar = "World", \}
+      node graph without a special conversion step. An example of Lua table formatted information
+      is: \{ num = 3.14, foo = "Hello", snafu = \{ tarfu = "Fuse", \}, bar = "World", \}
   features: []
   connections: []
   difficulty: null
@@ -34,7 +35,7 @@ legacy_text: >-
   "World", \}
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 69
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6e2d65279dd8

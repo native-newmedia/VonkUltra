@@ -24,7 +24,8 @@ Populate the flow with every tool in a selected category.
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Status | Text | `—` | Read-only — status/log text shown after clicking a category link. |
+| Status | Text | `—` | Read-only. Status/log text shown after clicking a category link. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Populate the flow with every tool in a selected category.
 </div>
 
 {/*
-Generated page — node: vTextPopulateToolsByCategory_ArraysModify (Core/Text/Fusion).
-Source: fuse vTextPopulateToolsByCategory_ArraysModify.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

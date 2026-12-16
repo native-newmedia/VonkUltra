@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberAnd
-description: "Performs a logical AND operation on two numbers"
+description: "Performs a logical AND operation on two numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberAnd
 
-Performs a logical AND operation on two numbers
+Performs a logical AND operation on two numbers.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,10 +24,10 @@ Performs a logical AND operation on two numbers
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Term 1 | Float | `0` | First value (treated as false when 0, true otherwise). |
-| Term1Separator | Float | `—` | A UI separator, not a real setting. |
-| Term 2 | Float | `0` | Second value — Output is 1 only if both Term 1 and Term 2 are true (non-zero), otherwise 0. |
+| Term 1 | Float | `0` | First value. Process() tests it with `if n1 and n2`, and in Lua every number, including 0, counts as true. |
+| Term 2 | Float | `0` | Second value. Output is 1 whenever both Term 1 and Term 2 are numbers, including 0. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Term 1/Term 2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -40,6 +40,5 @@ Performs a logical AND operation on two numbers
 </div>
 
 {/*
-Generated page — node: vNumberAnd (Core/Number/Logic).
-Source: fuse vNumberAnd.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

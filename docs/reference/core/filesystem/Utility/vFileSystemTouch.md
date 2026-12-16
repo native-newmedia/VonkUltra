@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: vFileSystemTouch
-description: "Touch a file/folder's creation and modification dates on macOS and Linux"
+description: "Touch a file/folder's creation and modification dates on macOS and Linux."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemTouch
 
-Touch a file/folder's creation and modification dates on macOS and Linux
+Touch a file/folder's creation and modification dates on macOS and Linux.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -25,6 +25,8 @@ Touch a file/folder's creation and modification dates on macOS and Linux
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Text | Text | `—` | Path to the file or folder whose creation/modification timestamps are updated to now, creating it first if it doesn't exist. |
+| Show Input | Integer | `0.0` | Shows or hides the Text connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -37,6 +39,5 @@ Touch a file/folder's creation and modification dates on macOS and Linux
 </div>
 
 {/*
-Generated page — node: vFileSystemTouch (Core/FileSystem/Utility).
-Source: fuse vFileSystemTouch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

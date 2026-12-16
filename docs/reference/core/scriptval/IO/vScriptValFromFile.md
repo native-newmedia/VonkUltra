@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vScriptValFromFile
-description: "Reads a Fusion ScriptVal object from a file This node reads a text formatted version of a Lua table structure from disk."
+description: "Reads a Fusion ScriptVal object from a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromFile
 
-Reads a Fusion ScriptVal object from a file This node reads a text formatted version of a Lua table structure from disk. The result is translated into a ScriptVal object on the output.
+Reads a Fusion ScriptVal object from a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -25,6 +25,16 @@ Reads a Fusion ScriptVal object from a file This node reads a text formatted ver
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | Path to a Lua table-formatted text file to read. |
+| Show Input | Integer | `0.0` | Shows or hides the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node reads a text formatted version of a Lua table structure from disk.
+
+The result is translated into a ScriptVal object on the output.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +47,5 @@ Reads a Fusion ScriptVal object from a file This node reads a text formatted ver
 </div>
 
 {/*
-Generated page — node: vScriptValFromFile (Core/ScriptVal/IO).
-Source: fuse vScriptValFromFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vArraySlice
-description: "Creates Text from an array"
+description: "Returns a slice of an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArraySlice
 
-Creates Text from an array
+Returns a slice of an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -25,6 +25,10 @@ Creates Text from an array
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | JSON array text to slice. |
+| Start | Integer | `1` | Index of the first element to keep, starting at 1. Default 1. |
+| Stop | Integer | `1` | Index of the last element to keep. Default 1. |
+| Show Input | Integer | `1.0` | Shows or hides the Start, Stop and Input connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -37,6 +41,5 @@ Creates Text from an array
 </div>
 
 {/*
-Generated page — node: vArraySlice (Core/Array/Utility).
-Source: fuse vArraySlice.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

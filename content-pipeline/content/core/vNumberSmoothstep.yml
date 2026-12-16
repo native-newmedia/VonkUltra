@@ -3,7 +3,7 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: Generates a smoothstep function
+  tagline: Generates a smoothstep function.
   overview: null
   description: []
   features: []
@@ -15,8 +15,8 @@ curated:
     - name: vNumberCeil
     - name: vNumberClamp
   params:
-    Threshold1: Lower edge — Number at or below this returns 0.
-    Threshold2: Upper edge — Number at or above this returns 1.
+    Threshold1: Lower edge. Number at or below this returns 0.
+    Threshold2: Upper edge. Number at or above this returns 1.
     Number: >-
       Value to smoothly interpolate between Threshold1 and Threshold2, using an S-curve rather than
       a linear ramp.
@@ -24,7 +24,7 @@ curated:
 legacy_text: Generates a smoothstep function
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 4
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f59fd6571824

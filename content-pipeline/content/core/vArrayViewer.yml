@@ -3,7 +3,7 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: View a JSON array in the Inspector
+  tagline: View a JSON array in the Inspector.
   overview: null
   description: []
   features: []
@@ -19,13 +19,15 @@ curated:
     ShowDump: >-
       Prints the parsed array structure to the console each frame, in addition to the tree view
       below.
-    Sort: Sorts keys alphabetically in the tree view below, instead of showing them in source order.
+    Sort: >-
+      Sorts the entries with table.sort before output. Affects array-style lists only. Object keys
+      keep their order.
     DisplayLines: Number of visible lines in the tree view before scrolling.
     JSON: Read-only tree view of the parsed array structure.
 legacy_text: View a JSON array in the Inspector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5b7619cb6c85

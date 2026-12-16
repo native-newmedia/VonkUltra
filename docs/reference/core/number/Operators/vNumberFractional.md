@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vNumberFractional
-description: "Returns the fractional part of a number"
+description: "Returns the fractional part of a number."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFractional
 
-Returns the fractional part of a number
+Returns the fractional part of a number.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,8 +24,9 @@ Returns the fractional part of a number
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Float | `0` | Value to extract the fractional (decimal) part from — Output discards the integer portion. |
+| Number | Float | `0` | Value to extract the fractional (decimal) part from. Output discards the integer portion. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Number connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Returns the fractional part of a number
 </div>
 
 {/*
-Generated page — node: vNumberFractional (Core/Number/Operators).
-Source: fuse vNumberFractional.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,11 +3,12 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: >-
-    Checks if a file exists This node reads a filepath defined in the "Text" field and checks if the
-    document exists on disk.
+  tagline: Checks if a file exists.
   overview: null
   description:
+    - >-
+      This node reads a filepath defined in the "Text" field and checks if the document exists on
+      disk.
     - >-
       The output is the number 0 if the file does not exist, and the number 1 if the file does
       exist. If you want to connect this node to a Switch node's "Which" field, you will have to use
@@ -22,7 +23,7 @@ curated:
     - name: vFileSystemDirExists
   params:
     Text: >-
-      File path to check. Output is 0 if it doesn't exist, 1 if it does — insert a vNumberAdd to
+      File path to check. Output is 0 if it doesn't exist, 1 if it does. Insert a vNumberAdd to
       shift this into a vSwitch node's 1+ Which range.
 legacy_text: >-
   Checks if a file exists This node reads a filepath defined in the "Text" field and checks if the
@@ -32,7 +33,7 @@ legacy_text: >-
   range.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 82
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 132953ae0cbb

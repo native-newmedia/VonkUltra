@@ -3,7 +3,7 @@ datatype: Matrix
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operation on a vMatrix
+  tagline: Time based operation on a vMatrix.
   overview: null
   description: []
   features: []
@@ -14,12 +14,12 @@ curated:
   params:
     Input: Matrix to sample at a specific time.
     Time: The frame number to read Input's value at, regardless of the comp's current playhead position.
-    SetSourceTime: Sets Time to the comp's current playhead position — a quick way to snapshot "now".
+    SetSourceTime: Sets Time to the comp's current playhead position. A quick way to snapshot "now".
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: Time based operation on a vMatrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f69677dc0e54

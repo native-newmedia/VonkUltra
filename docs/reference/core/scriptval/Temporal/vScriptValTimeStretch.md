@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vScriptValTimeStretch
-description: "Time based operation on ScriptVal objects"
+description: "Time based operation on ScriptVal objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValTimeStretch
 
-Time based operation on ScriptVal objects
+Time based operation on ScriptVal objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -26,8 +26,9 @@ Time based operation on ScriptVal objects
 |---|---|---|---|
 | ScriptVal | ScriptVal | `—` | ScriptVal to sample at a specific time. |
 | Time | Float | `0.0` | The frame number to read ScriptVal's value at, regardless of the comp's current playhead position. |
-| Set To Current Time | Float | `—` | Sets Time to the comp's current playhead position — a quick way to snapshot "now". |
+| Set To Current Time | Float | `—` | Sets Time to the comp's current playhead position. A quick way to snapshot "now". |
 | Show Input | Integer | `1.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Time based operation on ScriptVal objects
 </div>
 
 {/*
-Generated page — node: vScriptValTimeStretch (Core/ScriptVal/Temporal).
-Source: fuse vScriptValTimeStretch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

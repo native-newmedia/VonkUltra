@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vTextShellBG
-description: "Launch a command-line shell task in the background via `bmd.executebg()` The \"Wait\" checkbox can be used to make the node act in a blocking fashion that will…"
+description: "Launch a command-line shell task in the background via `bmd.executebg()`"
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextShellBG
 
-Launch a command-line shell task in the background via `bmd.executebg()` The "Wait" checkbox can be used to make the node act in a blocking fashion that will pause the rendering of this branch of the comp until the launched process has completed and exited. Note: Make sure to write in the absolute filepath for the executable program you want to run. You can discover this by typing "which SomeProgramName" into the Terminal window on macOS/Linux: which open /usr/bin/open Also, the vTextShellBG node is used to launch a program with its command line arguments specified. It is not a full terminal environment so shell redirection approaches and expanding environment variable tokens in the command string are not supported. If you need those extended command line scripting features, write out a temporary .bat/.sh/.command file to disk then use vTextShellBG to run the script.
+Launch a command-line shell task in the background via `bmd.executebg()`
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,14 @@ Launch a command-line shell task in the background via `bmd.executebg()` The "Wa
 |---|---|---|---|
 | File | Text | `—` | Absolute path to the executable to launch, plus any command-line arguments. |
 | Wait | Integer | `1.0` | Blocks rendering of this branch until the launched process exits. |
+| Show Input | Integer | `1.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Wait" checkbox can be used to make the node act in a blocking fashion that will pause the rendering of this branch of the comp until the launched process has completed and exited. Note: Make sure to write in the absolute filepath for the executable program you want to run. You can discover this by typing "which SomeProgramName" into the Terminal window on macOS/Linux: which open /usr/bin/open Also, the vTextShellBG node is used to launch a program with its command line arguments specified. It is not a full terminal environment so shell redirection approaches and expanding environment variable tokens in the command string are not supported. If you need those extended command line scripting features, write out a temporary .bat/.sh/.command file to disk then use vTextShellBG to run the script.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +46,5 @@ Launch a command-line shell task in the background via `bmd.executebg()` The "Wa
 </div>
 
 {/*
-Generated page — node: vTextShellBG (Core/Text/Script).
-Source: fuse vTextShellBG.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

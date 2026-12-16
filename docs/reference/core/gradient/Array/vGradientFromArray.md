@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGradientFromArray
-description: "Create a Gradient from an array"
+description: "Create a Gradient from an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientFromArray
 
-Create a Gradient from an array
+Create a Gradient from an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -29,7 +29,7 @@ Create a Gradient from an array
 
 
 
+
 {/*
-Generated page — node: vGradientFromArray (Core/Gradient/Array).
-Source: fuse vGradientFromArray.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextTimeStretch
-description: "Time based operation on text"
+description: "Time based operation on text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextTimeStretch
 
-Time based operation on text
+Time based operation on text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,8 +26,9 @@ Time based operation on text
 |---|---|---|---|
 | Input | Text | `—` | The text value to resample at the stretched time. |
 | Time | Float | `0.0` | The frame Input is read at, regardless of the comp's actual current time. |
-| Set To Current Time | Float | `—` | Button — copies the comp's current time into the Time control. |
+| Set To Current Time | Float | `—` | Button. Copies the comp's current time into the Time control. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Time based operation on text
 </div>
 
 {/*
-Generated page — node: vTextTimeStretch (Core/Text/Temporal).
-Source: fuse vTextTimeStretch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

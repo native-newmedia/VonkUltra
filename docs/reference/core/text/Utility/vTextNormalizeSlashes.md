@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vTextNormalizeSlashes
-description: "Unifies the slash direction on filepaths The \"Slash Direction\" multi-button control allows you to choose if you want Windows (\\\\) or Linux (/) style slashes for your output text."
+description: "Unifies the slash direction on filepaths."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextNormalizeSlashes
 
-Unifies the slash direction on filepaths The "Slash Direction" multi-button control allows you to choose if you want Windows (\\) or Linux (/) style slashes for your output text. The "Remove Duplicate Slashes" checkbox will replace any occurrence for two adjacent slashes with a single slash. This option is something you might not want to use if UNC file paths are common in filenames used in your pipeline.
+Unifies the slash direction on filepaths.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,8 +25,17 @@ Unifies the slash direction on filepaths The "Slash Direction" multi-button cont
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Text | Text | `—` | The filepath text to normalize. |
-| Slash Direction | Dropdown | `Windows` | Output slash style — Windows (`\\`) or Linux (`/`). |
-| Remove Duplicate Slashes | Integer | `0.0` | Collapses adjacent double slashes into one — avoid this if UNC paths are in use. |
+| Slash Direction | Dropdown | `Windows` | Output slash style. Windows (`\\`) or Linux (`/`). |
+| Remove Duplicate Slashes | Integer | `0.0` | Collapses adjacent double slashes into one. Avoid this if UNC paths are in use. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Slash Direction" multi-button control allows you to choose if you want Windows (\\) or Linux (/) style slashes for your output text.
+
+The "Remove Duplicate Slashes" checkbox will replace any occurrence for two adjacent slashes with a single slash. This option is something you might not want to use if UNC file paths are common in filenames used in your pipeline.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +48,5 @@ Unifies the slash direction on filepaths The "Slash Direction" multi-button cont
 </div>
 
 {/*
-Generated page — node: vTextNormalizeSlashes (Core/Text/Utility).
-Source: fuse vTextNormalizeSlashes.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

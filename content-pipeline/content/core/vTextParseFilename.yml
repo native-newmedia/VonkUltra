@@ -3,12 +3,12 @@ datatype: Text
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Text object by parsing a filepath The "Text" input field supports a filepath
-    style of string that contains absolute or relative filepaths (including the use of Fusion
-    PathMaps).
+  tagline: Creates a Fusion Text object by parsing a filepath.
   overview: null
   description:
+    - >-
+      The "Text" input field supports a filepath style of string that contains absolute or relative
+      filepaths (including the use of Fusion PathMaps).
     - >-
       The "Parse" ComboControl entries include: "FullPath", "FullPathMap", "Path", "PathMap",
       "FullName", "Name", "CleanName", "SNum", "Number", "Extension", "Padding", "UNC", and "Path +
@@ -24,8 +24,9 @@ curated:
   params:
     Text: The filepath (absolute, relative, or PathMap-based) to parse.
     Parse: >-
-      Which part of the filepath to return — FullPath, FullPathMap, Path, PathMap, FullName, Name,
+      Which part of the filepath to return. FullPath, FullPathMap, Path, PathMap, FullName, Name,
       CleanName, SNum, Number, Extension, Padding, UNC, or Path + Name.
+    ShowInput: Shows or hides the Text connection in the Flow view.
 legacy_text: >-
   Creates a Fusion Text object by parsing a filepath The "Text" input field supports a filepath
   style of string that contains absolute or relative filepaths (including the use of Fusion
@@ -34,7 +35,7 @@ legacy_text: >-
   Name".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 52
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 1be02a137c82

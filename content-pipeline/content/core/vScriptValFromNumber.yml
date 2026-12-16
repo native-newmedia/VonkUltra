@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Number
 legacy_names: []
 curated:
-  tagline: Convert a Fusion Number object into a ScriptVal
+  tagline: Convert a Fusion Number object into a ScriptVal.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
 legacy_text: Convert a Fusion Number object into a ScriptVal
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c6a19a0e6907

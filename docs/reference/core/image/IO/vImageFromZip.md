@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vImageFromZip
-description: "Reads an Image object from a zip archive This node accesses an image resource that is stored inside a Zip archive using the Fusion v16+/Resolve v15+ based ZipIO library."
+description: "Reads an Image object from a zip archive."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageFromZip
 
-Reads an Image object from a zip archive This node accesses an image resource that is stored inside a Zip archive using the Fusion v16+/Resolve v15+ based ZipIO library. The "Zip File" field is used to define the filename of the zip archive. The "Extract Image" field is used to define the image resource that is stored inside the zip archive. Both attributes can be driven externally by a Text data type connection to the node.
+Reads an Image object from a zip archive.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -28,6 +28,15 @@ Reads an Image object from a zip archive This node accesses an image resource th
 | Extract Image | Text | `—` | Filename of the image resource inside the archive to extract. Can be driven externally by a Text data type connection. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Zip File/Extract Image connections in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node accesses an image resource that is stored inside a Zip archive using the Fusion v16+/Resolve v15+ based ZipIO library.
+
+The "Zip File" field is used to define the filename of the zip archive. The "Extract Image" field is used to define the image resource that is stored inside the zip archive. Both attributes can be driven externally by a Text data type connection to the node.
+
+</details>
+
 
 ## Related Nodes
 
@@ -39,6 +48,5 @@ Reads an Image object from a zip archive This node accesses an image resource th
 </div>
 
 {/*
-Generated page — node: vImageFromZip (Core/Image/IO).
-Source: fuse vImageFromZip.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

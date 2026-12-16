@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixToTranslation
 
-Decomposes translation from a matrix. This returns XYZ rotation values from a 4x4 vMatrix input.
+Decomposes translation from a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -29,6 +29,13 @@ Decomposes translation from a matrix. This returns XYZ rotation values from a 4x
 | Y Offset | Float | `—` | Read-only output of the matrix's Y translation component. |
 | Z Offset | Float | `—` | Read-only output of the matrix's Z translation component. |
 
+<details>
+<summary>Read the full description</summary>
+
+This returns XYZ translation values from a 4x4 vMatrix input.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +47,5 @@ Decomposes translation from a matrix. This returns XYZ rotation values from a 4x
 </div>
 
 {/*
-Generated page — node: vMatrixToTranslation (Core/Matrix/Transform).
-Source: fuse vMatrixToTranslation.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

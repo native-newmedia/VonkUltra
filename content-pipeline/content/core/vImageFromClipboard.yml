@@ -3,11 +3,10 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Grabs, saves, then loads the current clipboard image The "Grab" button is used to capture the
-    clipboard contents.
+  tagline: Grabs, saves, then loads the current clipboard image.
   overview: null
   description:
+    - The "Grab" button is used to capture the clipboard contents.
     - >-
       It is a handy way to quickly load an image into the compositing node graph without needing to
       worry about the filename. This node was designed to work with Fusion Standalone v9 on Windows.
@@ -30,7 +29,7 @@ legacy_text: >-
   v9 on Windows.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 52
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8958be92f9db

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextCaseAlternate
-description: "Alternates the case of a Fusion Text object A Text based input of \"hello world!\" would be converted to \"hElLo wOrLd!\" where every 2nd letter is formatted as a capital letter."
+description: "Alternates the case of a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseAlternate
 
-Alternates the case of a Fusion Text object A Text based input of "hello world!" would be converted to "hElLo wOrLd!" where every 2nd letter is formatted as a capital letter.
+Alternates the case of a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,15 @@ Alternates the case of a Fusion Text object A Text based input of "hello world!"
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Text to convert — every 2nd letter becomes uppercase. |
+| Text | Text | `—` | Text to convert. Every 2nd letter becomes uppercase. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "hello world!" would be converted to "hElLo wOrLd!" where every 2nd letter is formatted as a capital letter.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Alternates the case of a Fusion Text object A Text based input of "hello world!"
 </div>
 
 {/*
-Generated page — node: vTextCaseAlternate (Core/Text/Case).
-Source: fuse vTextCaseAlternate.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

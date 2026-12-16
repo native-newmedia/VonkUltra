@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValFromPixel
-description: "Return a ScriptVal with the RGB color from pixels in an image"
+description: "Return a ScriptVal with the RGB color from pixels in an image."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromPixel
 
-Return a ScriptVal with the RGB color from pixels in an image
+Return a ScriptVal with the RGB color from pixels in an image.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -44,6 +44,7 @@ Return a ScriptVal with the RGB color from pixels in an image
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -51,6 +52,5 @@ Return a ScriptVal with the RGB color from pixels in an image
 </div>
 
 {/*
-Generated page — node: vScriptValFromPixel (Core/Gradient/Pixel).
-Source: fuse vScriptValFromPixel.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

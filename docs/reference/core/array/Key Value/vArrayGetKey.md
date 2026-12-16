@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vArrayGetKey
-description: "Gets the value of a key in an array"
+description: "Gets the value of a key in an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayGetKey
 
-Gets the value of a key in an array
+Gets the value of a key in an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -29,6 +29,7 @@ Gets the value of a key in an array
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Gets the value of a key in an array
 </div>
 
 {/*
-Generated page — node: vArrayGetKey (Core/Array/Key Value).
-Source: fuse vArrayGetKey.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

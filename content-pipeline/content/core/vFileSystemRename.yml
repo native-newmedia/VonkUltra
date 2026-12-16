@@ -17,13 +17,13 @@ curated:
     - name: vFileSystemDirExists
   params:
     Source: Path to the file or folder to rename or move.
-    Destination: New path — a different filename renames in place; a different folder moves it.
+    Destination: New path. A different filename renames in place; a different folder moves it.
     CreateDirectory: Creates the destination folder automatically if it doesn't already exist.
     ShowInput: Reveals the wire for the Source connection in the Flow view.
 legacy_text: Rename a file or folder. This node can also be used to move files on disk.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 16
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f9c44bd4c95d

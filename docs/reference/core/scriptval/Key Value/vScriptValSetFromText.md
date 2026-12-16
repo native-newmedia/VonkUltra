@@ -30,6 +30,7 @@ Sets the value of a ScriptVal key from a Text object.
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ Sets the value of a ScriptVal key from a Text object.
 </div>
 
 {/*
-Generated page — node: vScriptValSetFromText (Core/ScriptVal/Key Value).
-Source: fuse vScriptValSetFromText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

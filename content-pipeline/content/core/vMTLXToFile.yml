@@ -3,7 +3,7 @@ datatype: MTLX
 function: IO
 legacy_names: []
 curated:
-  tagline: Writes an XML string to a MaterialX file
+  tagline: Writes an XML string to a MaterialX file.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Writes an XML string to a MaterialX file
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6d8a07f54863

@@ -3,7 +3,7 @@ datatype: Gradient
 function: Utility
 legacy_names: []
 curated:
-  tagline: Merge several Gradients into a single output
+  tagline: Merge several Gradients into a single output.
   overview: null
   description: []
   features: []
@@ -17,16 +17,17 @@ curated:
   params:
     Which: >-
       Internal control tracking how many Gradient inputs are currently connected. Not meant to be
-      set manually — every connected input is merged, regardless of this value.
+      set manually. Every connected input is merged, regardless of this value.
     Gradient1: The first gradient to merge. Connecting it reveals Gradient2 for the next one, and so on.
     ShowDump: Prints the merged gradient to the console each frame.
+    GradientN: Additional input. A new input is added each time the last one is connected.
 legacy_text: Merge several Gradients into a single output
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e7c30dea1fea
   page_only_params:
     - '"Gradient" .. i'
     - '"Gradient" .. (inp_nr + 1)'

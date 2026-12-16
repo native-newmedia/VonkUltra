@@ -3,7 +3,7 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: Gets the value of a key in an array
+  tagline: Joins the elements of an array into one string.
   overview: null
   description: []
   features: []
@@ -21,7 +21,7 @@ curated:
 legacy_text: Gets the value of a key in an array
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3e98a0968c6c

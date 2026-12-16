@@ -3,14 +3,13 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the integer no greater than a number This provides a way to round a floating point
-    number to a whole number (an integer value) by rounding upwards to
+  tagline: Returns the integer no greater than a number.
   overview: null
   description:
     - >-
-      remove the digits to the right of the decimal place. Ceil (ceiling) is the counterpoint to the
-      floor rounding method.
+      This provides a way to round a floating point number to a whole number (an integer value) by
+      rounding upwards to remove the digits to the right of the decimal place. Ceil (ceiling) is the
+      counterpoint to the floor rounding method.
   features: []
   connections: []
   difficulty: null
@@ -28,7 +27,7 @@ legacy_text: >-
   decimal place. Ceil (ceiling) is the counterpoint to the floor rounding method.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 49
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: a73eb1a1c865

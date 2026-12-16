@@ -3,11 +3,12 @@ datatype: Text
 function: Resolve
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the Resolve/Fusion PID (Process ID) A PID value is an integer style number that is used
-    by the operating system to track a running executable.
+  tagline: Returns the Resolve/Fusion PID (Process ID)
   overview: null
   description:
+    - >-
+      A PID value is an integer style number that is used by the operating system to track a running
+      executable.
     - >-
       Often PID values are the identifier used to tell an external program to gracefully quit. A PID
       number can also be used by the "renice" terminal utility to help balance the compute load on a
@@ -28,7 +29,7 @@ legacy_text: >-
   computer.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 84
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 75a06c4b6c64

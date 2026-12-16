@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vScriptValSetFromNumber
-description: "Sets the value of a ScriptVal key from a Number object"
+description: "Sets the value of a ScriptVal key from a Number object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValSetFromNumber
 
-Sets the value of a ScriptVal key from a Number object
+Sets the value of a ScriptVal key from a Number object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -30,6 +30,7 @@ Sets the value of a ScriptVal key from a Number object
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ Sets the value of a ScriptVal key from a Number object
 </div>
 
 {/*
-Generated page — node: vScriptValSetFromNumber (Core/ScriptVal/Key Value).
-Source: fuse vScriptValSetFromNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vPointAngle
-description: "Measure the angle in degrees between two Fusion Point objects The output from this node is a Number datatype that reports the angle between Point1 and Point2."
+description: "Measure the angle in degrees between two Fusion Point objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointAngle
 
-Measure the angle in degrees between two Fusion Point objects The output from this node is a Number datatype that reports the angle between Point1 and Point2.
+Measure the angle in degrees between two Fusion Point objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -25,8 +25,15 @@ Measure the angle in degrees between two Fusion Point objects The output from th
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Point1 | Point | `—` | First point. |
-| Point2 | Point | `—` | Second point — Output is the angle in degrees between Point1 and Point2. |
+| Point2 | Point | `—` | Second point. Output is the angle in degrees of the direction from Point2 to Point1 (atan2 of the Y and X differences). |
 | Show Input | Integer | `1.0` | Reveals the wires for the Point1/Point2 connections in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The output from this node is a Number datatype that reports the angle between Point1 and Point2.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Measure the angle in degrees between two Fusion Point objects The output from th
 </div>
 
 {/*
-Generated page — node: vPointAngle (Core/Point/Utility).
-Source: fuse vPointAngle.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

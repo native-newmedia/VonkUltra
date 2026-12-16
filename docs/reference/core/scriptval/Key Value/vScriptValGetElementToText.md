@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vScriptValGetElementToText
-description: "Gets an element from a ScriptVal array An example of array like elements in a Lua table would look like this: { \"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\",…"
+description: "Gets an element from a ScriptVal array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValGetElementToText
 
-Gets an element from a ScriptVal array An example of array like elements in a Lua table would look like this: \{ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", \} The "Index" control is used to access individual entries from a ScriptVal array like object. The first item is accessed at Index position 1. The output from the vScriptValGetElementToText node is a text based data type. It is possible to translate the text based output from this node into numerical values via the vNumberFromText node.
+Gets an element from a ScriptVal array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -28,6 +28,13 @@ Gets an element from a ScriptVal array An example of array like elements in a Lu
 | Index | Integer | `1` | 1-based position of the element to retrieve, converted to Text. |
 | Show Input | Integer | `0.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+An example of array like elements in a Lua table would look like this: \&#123; "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", \&#125; The "Index" control is used to access individual entries from a ScriptVal array like object. The first item is accessed at Index position 1. The output from the vScriptValGetElementToText node is a text based data type. It is possible to translate the text based output from this node into numerical values via the vNumberFromText node.
+
+</details>
+
 
 ## Related Nodes
 
@@ -39,6 +46,5 @@ Gets an element from a ScriptVal array An example of array like elements in a Lu
 </div>
 
 {/*
-Generated page — node: vScriptValGetElementToText (Core/ScriptVal/Key Value).
-Source: fuse vScriptValGetElementToText.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

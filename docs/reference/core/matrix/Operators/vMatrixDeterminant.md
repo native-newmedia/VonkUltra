@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMatrixDeterminant
-description: "Calculates the determinant of a matrix"
+description: "Calculates the determinant of a matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixDeterminant
 
-Calculates the determinant of a matrix
+Calculates the determinant of a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -24,8 +24,9 @@ Calculates the determinant of a matrix
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Matrix | Text | `—` | Matrix to compute — Output is its scalar determinant. |
+| Matrix | Text | `—` | Matrix to compute. Output is its scalar determinant. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Matrix connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Calculates the determinant of a matrix
 </div>
 
 {/*
-Generated page — node: vMatrixDeterminant (Core/Matrix/Operators).
-Source: fuse vMatrixDeterminant.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

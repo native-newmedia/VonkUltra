@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vBase64ToHTML
-description: "Converts a Base64 encoded PNG image into an inline HTML `<IMG>` embed."
+description: "Converts a Base64 encoded PNG image into an inline HTML `&lt;IMG>` embed."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64ToHTML
 
-Converts a Base64 encoded PNG image into an inline HTML `&lt;IMG>` embed. This node is useful to help prepare an inline Base64 encoded PNG image block. The most common use case for this node is to help fuse coders prepare new icons for use in a fuse's LabelControl element. This supports building Inspector view based icons for your custom fuses or macros. In your fuse the base64 encoded image element would be placed into a variable that is linked into the LabelControl like this: BrandLogo = [[ &lt;center>&lt;img width="160" height="75" src='data:image/png;base64,...'/>&lt;/center> ]] InLabel = self:AddInput(BrandLogo, "Label",\{ LINKID_DataType = "Text", INPID_InputControl = "LabelControl", LBLC_MultiLine = true, INP_External = false, INP_Passive = true, IC_ControlPage = -1, IC_NoLabel = true, IC_NoReset = true, \}) The "`IC_ControlPage = -1,`" tag will move the UI element above the Control Page tabs which makes the same icon visible as you switch between Control Pages. The end result from adding the Base64 icon to a LabelControl is the ability to create a more polished UI for your fuse.
+Converts a Base64 encoded PNG image into an inline HTML `&lt;IMG>` embed.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -24,7 +24,14 @@ Converts a Base64 encoded PNG image into an inline HTML `&lt;IMG>` embed. This n
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Text | `—` | Base64-encoded PNG data to wrap in an inline HTML `<img>` tag, ready to paste into a LabelControl's icon field. |
+| Input | Text | `—` | Base64-encoded PNG data to wrap in an inline HTML `&lt;img>` tag, ready to paste into a LabelControl's icon field. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node is useful to help prepare an inline Base64 encoded PNG image block. The most common use case for this node is to help fuse coders prepare new icons for use in a fuse's LabelControl element. This supports building Inspector view based icons for your custom fuses or macros. In your fuse the base64 encoded image element would be placed into a variable that is linked into the LabelControl like this: BrandLogo = [[ &lt;center>&lt;img width="160" height="75" src='data:image/png;base64,...'/>&lt;/center> ]] InLabel = self:AddInput(BrandLogo, "Label",\&#123; LINKID_DataType = "Text", INPID_InputControl = "LabelControl", LBLC_MultiLine = true, INP_External = false, INP_Passive = true, IC_ControlPage = -1, IC_NoLabel = true, IC_NoReset = true, \&#125;) The "`IC_ControlPage = -1,`" tag will move the UI element above the Control Page tabs which makes the same icon visible as you switch between Control Pages. The end result from adding the Base64 icon to a LabelControl is the ability to create a more polished UI for your fuse.
+
+</details>
 
 
 ## Related Nodes
@@ -34,6 +41,5 @@ Converts a Base64 encoded PNG image into an inline HTML `&lt;IMG>` embed. This n
 </div>
 
 {/*
-Generated page — node: vBase64ToHTML (Core/Base64/Utility).
-Source: fuse vBase64ToHTML.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

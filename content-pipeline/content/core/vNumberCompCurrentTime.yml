@@ -3,11 +3,12 @@ datatype: Number
 function: Comp
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the comp's Current Time The current time represents the point where the timeline
-    playhead is positioned regardless of any temporal effects that might be happening.
+  tagline: Returns the comp's Current Time.
   overview: null
-  description: []
+  description:
+    - >-
+      The current time represents the point where the timeline playhead is positioned regardless of
+      any temporal effects that might be happening.
   features: []
   connections: []
   difficulty: null
@@ -24,7 +25,7 @@ legacy_text: >-
   is positioned regardless of any temporal effects that might be happening.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 26
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8993b86f9f59

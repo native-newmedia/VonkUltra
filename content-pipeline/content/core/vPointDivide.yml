@@ -3,11 +3,12 @@ datatype: Point
 function: Operators
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the quotient of two Fusion Point objects This node can be used to apply a scale reducing
-    effect to the origin of the 1st point by the 2nd point's displacement distance.
+  tagline: Returns the quotient of two Fusion Point objects.
   overview: null
-  description: []
+  description:
+    - >-
+      This node can be used to apply a scale reducing effect to the origin of the 1st point by the
+      2nd point's displacement distance.
   features: []
   connections: []
   difficulty: null
@@ -18,14 +19,14 @@ curated:
     - name: vPointMix
   params:
     Point1: First point operand (dividend).
-    Point2: Second point operand (divisor) — Point1 is divided by it component-wise.
+    Point2: Second point operand (divisor). Point1 is divided by it component-wise.
     ShowInput: Reveals the wires for the Point1/Point2 connections in the Flow view.
 legacy_text: >-
   Returns the quotient of two Fusion Point objects This node can be used to apply a scale reducing
   effect to the origin of the 1st point by the 2nd point's displacement distance.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 32
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: '635494882487'

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberDelay
-description: "Creates a Delay while passing a Fusion Number object The delay effect is measured in seconds."
+description: "Creates a Delay while passing a Fusion Number object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberDelay
 
-Creates a Delay while passing a Fusion Number object The delay effect is measured in seconds. This node is implemented internally using the "`bmd.wait()`" function. Among several use cases one can find for a tool that can momentarily pause rendering; it can be used to simulate a slow to render comp task when testing a render farm program. It also has applications when running a command line task via the Vonk ProcessOpen node and the system requires a momentary pause.
+Creates a Delay while passing a Fusion Number object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,15 @@ Creates a Delay while passing a Fusion Number object The delay effect is measure
 | Delay | Float | `—` | Pause duration, in seconds, before Number is passed through. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The delay effect is measured in seconds.
+
+This node is implemented internally using the "`bmd.wait()`" function. Among several use cases one can find for a tool that can momentarily pause rendering; it can be used to simulate a slow to render comp task when testing a render farm program. It also has applications when running a command line task via the Vonk ProcessOpen node and the system requires a momentary pause.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Creates a Delay while passing a Fusion Number object The delay effect is measure
 </div>
 
 {/*
-Generated page — node: vNumberDelay (Core/Number/Utility).
-Source: fuse vNumberDelay.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

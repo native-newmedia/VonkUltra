@@ -3,11 +3,10 @@ datatype: Number
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Returns a 0-1 range integer Fusion Number object This node uses a checkbox control to output a
-    true (1) or false (0) logic state.
+  tagline: Returns a 0-1 range integer Fusion Number object.
   overview: null
   description:
+    - This node uses a checkbox control to output a true (1) or false (0) logic state.
     - >-
       Usage tip: This node's boolean like checkbox value can be used to drive a Switch node's
       "Which" control. This checkbox control makes it a single click operation in a macro node
@@ -25,7 +24,7 @@ curated:
     - name: vNumberCreateMultiButton
     - name: vNumberCreatePlatform
   params:
-    Number: Checkbox — outputs 1 when checked, 0 when unchecked.
+    Number: Checkbox. Outputs 1 when checked, 0 when unchecked.
 legacy_text: >-
   Returns a 0-1 range integer Fusion Number object This node uses a checkbox control to output a
   true (1) or false (0) logic state. Usage tip: This node's boolean like checkbox value can be used
@@ -37,7 +36,7 @@ legacy_text: >-
   vNumberAdd.Term2 = 1
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 114
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 105d2d81d94d

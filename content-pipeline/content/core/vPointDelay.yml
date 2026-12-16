@@ -3,7 +3,7 @@ datatype: Point
 function: Utility
 legacy_names: []
 curated:
-  tagline: Creates a Delay while passing a Fusion Point object
+  tagline: Creates a Delay while passing a Fusion Point object.
   overview: null
   description: []
   features: []
@@ -22,7 +22,7 @@ curated:
 legacy_text: Creates a Delay while passing a Fusion Point object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: c612bcdba822

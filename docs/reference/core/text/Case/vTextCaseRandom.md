@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vTextCaseRandom
-description: "Changes the case of a Fusion Text object in a random fashion A Text based input of \"hello world!\" would be converted to an output like \"hellO WoRlD!\"."
+description: "Changes the case of a Fusion Text object in a random fashion."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseRandom
 
-Changes the case of a Fusion Text object in a random fashion A Text based input of "hello world!" would be converted to an output like "hellO WoRlD!".
+Changes the case of a Fusion Text object in a random fashion.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,8 +24,15 @@ Changes the case of a Fusion Text object in a random fashion A Text based input 
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Text to convert — each letter's case is randomized. |
+| Text | Text | `—` | Text to convert. Each letter's case is randomized. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "hello world!" would be converted to an output like "hellO WoRlD!".
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +45,5 @@ Changes the case of a Fusion Text object in a random fashion A Text based input 
 </div>
 
 {/*
-Generated page — node: vTextCaseRandom (Core/Text/Case).
-Source: fuse vTextCaseRandom.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

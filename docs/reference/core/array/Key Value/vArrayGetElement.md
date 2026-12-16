@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vArrayGetElement
-description: "Creates Text from an array element"
+description: "Creates Text from an array element."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayGetElement
 
-Creates Text from an array element
+Creates Text from an array element.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -25,6 +25,9 @@ Creates Text from an array element
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | JSON array text to query. |
+| Index | Integer | `1` | Position of the element to use, starting at 1. Default 1. The slider range follows the size of the array. |
+| Show Input | Integer | `1.0` | Shows or hides the Index connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -37,6 +40,5 @@ Creates Text from an array element
 </div>
 
 {/*
-Generated page — node: vArrayGetElement (Core/Array/Key Value).
-Source: fuse vArrayGetElement.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: Create a Fusion ScriptVal object from the Lua os.date() table output
+  tagline: Create a Fusion ScriptVal object from the Lua os.date() table output.
   overview: null
   description: []
   features: []
@@ -19,7 +19,7 @@ curated:
 legacy_text: Create a Fusion ScriptVal object from the Lua os.date() table output
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7e919faec074

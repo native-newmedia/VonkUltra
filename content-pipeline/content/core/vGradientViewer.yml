@@ -3,7 +3,7 @@ datatype: Gradient
 function: Utility
 legacy_names: []
 curated:
-  tagline: View a Gradient object in the Inspector
+  tagline: View a Gradient object in the Inspector.
   overview: null
   description: []
   features: []
@@ -24,7 +24,7 @@ curated:
 legacy_text: View a Gradient object in the Inspector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4ce3341e9c8b

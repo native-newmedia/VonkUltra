@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vNumberCreateArch
-description: "Creates a unique Fusion Number object per CPU architecture If the fuse is rendered on a 32-bit Intel/AMD CPU based system a value of 1 is returned."
+description: "Creates a unique Fusion Number object per CPU architecture."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCreateArch
 
-Creates a unique Fusion Number object per CPU architecture If the fuse is rendered on a 32-bit Intel/AMD CPU based system a value of 1 is returned. (Note: Fusion Studio v8+ were only released as 64-bit builds so it is of low likelihood you are going to see an x86 value returned from this node.) If the fuse is rendered on a 64-bit Intel/AMD CPU based system a value of 2 is returned. If the fuse is rendered on an ARM 64-bit system, like an Apple Silicon CPU, a value of 3 is returned.
+Creates a unique Fusion Number object per CPU architecture.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -20,6 +20,15 @@ Creates a unique Fusion Number object per CPU architecture If the fuse is render
   <img src="/VonkUltra/img/reference/core/number/vNumberCreateArch.png" alt="vNumberCreateArch node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+If the fuse is rendered on a 32-bit Intel/AMD CPU based system a value of 1 is returned.
+
+(Note: Fusion Studio v8+ were only released as 64-bit builds so it is of low likelihood you are going to see an x86 value returned from this node.) If the fuse is rendered on a 64-bit Intel/AMD CPU based system a value of 2 is returned. If the fuse is rendered on an ARM 64-bit system, like an Apple Silicon CPU, a value of 3 is returned.
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +41,5 @@ Creates a unique Fusion Number object per CPU architecture If the fuse is render
 </div>
 
 {/*
-Generated page — node: vNumberCreateArch (Core/Number/Create).
-Source: fuse vNumberCreateArch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

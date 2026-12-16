@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValFromClipboard
-description: "Grabs the current clipboard as a Fusion ScriptVal object"
+description: "Grabs the current clipboard as a Fusion ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromClipboard
 
-Grabs the current clipboard as a Fusion ScriptVal object
+Grabs the current clipboard as a Fusion ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,6 +27,7 @@ Grabs the current clipboard as a Fusion ScriptVal object
 | Show Dump | Integer | `0.0` | Prints the clipboard's ScriptVal content to the console each frame. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Grabs the current clipboard as a Fusion ScriptVal object
 </div>
 
 {/*
-Generated page — node: vScriptValFromClipboard (Core/ScriptVal/IO).
-Source: fuse vScriptValFromClipboard.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

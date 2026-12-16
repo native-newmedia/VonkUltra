@@ -3,17 +3,16 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Symbolic Link to a file or folder on macOS, Linux, and Windows A Symlink (also known
-    as a Symbolic link) can be thought of as a fancier (and far more
+  tagline: Creates a Symbolic Link to a file or folder on macOS, Linux, and Windows.
   overview: null
   description:
     - >-
-      posh) Linux file system style version of a Windows shortcut, or a macOS alias. This node
-      creates Symlinks that are known as "soft-links". If you are working with locally stored and
-      managed temp files on a render node, instead of copying an image sequence, and doubling disk
-      space usage, you can Symlink the files and save your storage for new data. Be sure to document
-      in your workflow notes that these files are interim scratch files that are to be automatically
+      A Symlink (also known as a Symbolic link) can be thought of as a fancier (and far more posh)
+      Linux file system style version of a Windows shortcut, or a macOS alias. This node creates
+      Symlinks that are known as "soft-links". If you are working with locally stored and managed
+      temp files on a render node, instead of copying an image sequence, and doubling disk space
+      usage, you can Symlink the files and save your storage for new data. Be sure to document in
+      your workflow notes that these files are interim scratch files that are to be automatically
       cleaned up/removed, and not to be backed up or managed as assets. Symlinks can be an
       attractive technique to use if you are copying a large quantity of files on disk, merely for
       the purpose of renaming the files temporarily in order to unify the naming convention of an
@@ -88,7 +87,7 @@ legacy_text: >-
   "Developer Mode".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 469
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ddebe810f967

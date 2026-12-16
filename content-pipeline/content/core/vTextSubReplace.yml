@@ -3,11 +3,12 @@ datatype: Text
 function: Substring
 legacy_names: []
 curated:
-  tagline: >-
-    Replaces substrings of a string The "Pattern" text field uses [Lua
-    Patterns](http://lua-users.org/wiki/PatternsTutorial) to parse the string.
+  tagline: Replaces substrings of a string.
   overview: null
   description:
+    - >-
+      The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to
+      parse the string.
     - >-
       Additional information about patterns can be read in the [Lua
       manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). The 2nd text field represents the
@@ -32,7 +33,7 @@ legacy_text: >-
   The 2nd text field represents the "Replace" text that will be substituted.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 39
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9d7c9f9236c3

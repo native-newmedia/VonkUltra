@@ -3,11 +3,12 @@ datatype: Image
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Creates an image from a color This node can act as a fuse based alternative to a Background node
-    if you need to create a fixed size image and fill the image canvas with a flat color.
+  tagline: Creates an image from a color.
   overview: null
-  description: []
+  description:
+    - >-
+      This node can act as a fuse based alternative to a Background node if you need to create a
+      fixed size image and fill the image canvas with a flat color.
   features: []
   connections: []
   difficulty: null
@@ -29,7 +30,7 @@ legacy_text: >-
   if you need to create a fixed size image and fill the image canvas with a flat color.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 37
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 23fb0e38e19e

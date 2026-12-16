@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vNumberCreateMultiButton
-description: "Creates a Fusion Number object using a MultiButton control for the input"
+description: "Creates a Fusion Number object using a MultiButton control for the input."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCreateMultiButton
 
-Creates a Fusion Number object using a MultiButton control for the input
+Creates a Fusion Number object using a MultiButton control for the input.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,7 +24,8 @@ Creates a Fusion Number object using a MultiButton control for the input
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Dropdown | `1` | Button grid (1–64) — outputs the selected button's number. |
+| Number | Dropdown | `1` | Button grid (1–64). Outputs the selected button's number. |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Creates a Fusion Number object using a MultiButton control for the input
 </div>
 
 {/*
-Generated page — node: vNumberCreateMultiButton (Core/Number/Create).
-Source: fuse vNumberCreateMultiButton.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

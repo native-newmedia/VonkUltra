@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextCompFilename
-description: "Returns the full path of a comp An example output from this node would be an absolute filepath based string like: \"C:/ProgramData/Blackmagic…"
+description: "Returns the full path of a comp."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCompFilename
 
-Returns the full path of a comp An example output from this node would be an absolute filepath based string like: "C:/ProgramData/Blackmagic Design/Fusion/Reactor/Deploy/Comps/Kartaverse/Vonk Ultra/Demo Text/Demo Text.comp"
+Returns the full path of a comp.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -20,6 +20,13 @@ Returns the full path of a comp An example output from this node would be an abs
   <img src="/VonkUltra/img/reference/core/text/vTextCompFilename.png" alt="vTextCompFilename node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+An example output from this node would be an absolute filepath based string like: "C:/ProgramData/Blackmagic Design/Fusion/Reactor/Deploy/Comps/Kartaverse/Vonk Ultra/Demo Text/Demo Text.comp"
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +39,5 @@ Returns the full path of a comp An example output from this node would be an abs
 </div>
 
 {/*
-Generated page — node: vTextCompFilename (Core/Text/Comp).
-Source: fuse vTextCompFilename.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

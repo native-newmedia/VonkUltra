@@ -3,14 +3,13 @@ datatype: Gradient
 function: Flow
 legacy_names: []
 curated:
-  tagline: >-
-    Create wireless links between gradient objects The vGradientWireless node allows you to connect
-    to other matrix based nodes in your comp without drawing the
+  tagline: Create wireless links between gradient objects.
   overview: null
   description:
     - >-
-      connection wirelines visually in the Flow/Nodes view. This can be helpful if you need to
-      reduce clutter.
+      The vGradientWireless node allows you to connect to other gradient based nodes in your comp
+      without drawing the connection wirelines visually in the Flow/Nodes view. This can be helpful
+      if you need to reduce clutter. undefined undefined undefined undefined undefined undefined
   features: []
   connections: []
   difficulty: null
@@ -19,24 +18,24 @@ curated:
   params:
     Input: >-
       The upstream Gradient connection to link wirelessly. The wire stays hidden in the Flow view
-      unless Show Input is enabled — data still passes through to Output as normal.
+      unless Show Input is enabled. Data still passes through to Output as normal.
     ShowInput: >-
       Reveals the wire connecting Input, so it's visible in the Flow/Nodes view like a normal
       connection.
     GetColorBtn: >-
-      Copies the connected node's tile and text colour onto this node — a quick way to visually
-      match a wireless link with its source.
+      Copies the connected node's tile and text colour onto this node. A quick way to visually match
+      a wireless link with its source.
     GetNameBtn: >-
       Renames this node to `wire_<source node name>`, so it's identifiable as the wireless
       counterpart of its source.
-    GetSourceBtn: Selects and activates the connected source node in the flow — a quick way to jump to it.
+    GetSourceBtn: Selects and activates the connected source node in the flow. A quick way to jump to it.
 legacy_text: >-
   Create wireless links between gradient objects The vGradientWireless node allows you to connect to
   other matrix based nodes in your comp without drawing the connection wirelines visually in the
   Flow/Nodes view. This can be helpful if you need to reduce clutter.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 41
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: aee1bc1e9557

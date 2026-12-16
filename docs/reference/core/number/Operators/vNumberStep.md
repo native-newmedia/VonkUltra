@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: vNumberStep
-description: "Generates a step function by comparing two values"
+description: "Generates a step function by comparing two values."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberStep
 
-Generates a step function by comparing two values
+Generates a step function by comparing two values.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -25,8 +25,9 @@ Generates a step function by comparing two values
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Edge | Float | `0` | Threshold value. |
-| Number | Float | `0` | Value to compare against Edge — Output is 0 if Number is below Edge, 1 otherwise. |
+| Number | Float | `0` | Value to compare against Edge. Output is 1 if Number is above Edge and 0 if it is below. At exactly Edge the step helper returns nil, so no valid number is produced. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Generates a step function by comparing two values
 </div>
 
 {/*
-Generated page — node: vNumberStep (Core/Number/Operators).
-Source: fuse vNumberStep.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

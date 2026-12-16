@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vTextSubStripRight
-description: "Strips a trailing substring of a string The \"Strip\" text field is used to define the text you would like to remove from the (right side) of the input text data that is connected to the node."
+description: "Strips a trailing substring of a string."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextSubStripRight
 
-Strips a trailing substring of a string The "Strip" text field is used to define the text you would like to remove from the (right side) of the input text data that is connected to the node. This type of text editing would sometimes be called removing a trailing postfix element from a string.
+Strips a trailing substring of a string.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -28,6 +28,15 @@ Strips a trailing substring of a string The "Strip" text field is used to define
 | Strip | Text | `—` | The postfix text to remove from the right side of Text. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Strip" text field is used to define the text you would like to remove from the (right side) of the input text data that is connected to the node.
+
+This type of text editing would sometimes be called removing a trailing postfix element from a string.
+
+</details>
+
 
 ## Related Nodes
 
@@ -39,6 +48,5 @@ Strips a trailing substring of a string The "Strip" text field is used to define
 </div>
 
 {/*
-Generated page — node: vTextSubStripRight (Core/Text/Substring).
-Source: fuse vTextSubStripRight.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

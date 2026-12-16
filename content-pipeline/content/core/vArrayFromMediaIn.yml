@@ -3,11 +3,12 @@ datatype: Array
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Casts a Resolve MediaIn MediaProps to an array This makes it possible to read MediaPool/Edit
-    page timeline information provided by a MediaIn node.
+  tagline: Casts a Resolve MediaIn MediaProps to an array.
   overview: null
-  description: []
+  description:
+    - >-
+      This makes it possible to read MediaPool/Edit page timeline information provided by a MediaIn
+      node.
   features: []
   connections: []
   difficulty: null
@@ -18,15 +19,15 @@ curated:
     - name: vArrayFromLuaTable
   params:
     Input: >-
-      The image connected directly from a MediaIn node — its MediaProps record is converted into
-      this node's output array.
+      The image connected directly from a MediaIn node. Its MediaProps record is converted into this
+      node's output array.
     ShowInput: Reveals the wire for the MediaIn Input connection in the Flow view.
 legacy_text: >-
   Casts a Resolve MediaIn MediaProps to an array This makes it possible to read MediaPool/Edit page
   timeline information provided by a MediaIn node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 23
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 235778bc745f

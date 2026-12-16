@@ -3,11 +3,10 @@ datatype: Text
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads a Text string from a network URL The "Input" text-field is used to supply the http://,
-    https://, or file:// based URL.
+  tagline: Reads a Text string from a network URL.
   overview: null
   description:
+    - The "Input" text-field is used to supply the http://, https://, or file:// based URL.
     - >-
       The network-based text resource downloading functionality provided by this node makes it
       possible to drive a composite from an external cloud based datasource like a CSV (Comma
@@ -25,7 +24,7 @@ curated:
     - name: vTextFromZip
   params:
     Input: The http://, https://, or file:// URL to download text from.
-    View URL: Button — opens the Input URL in your default browser.
+    View URL: Button. Opens the Input URL in your default browser.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: >-
   Reads a Text string from a network URL The "Input" text-field is used to supply the http://,
@@ -37,7 +36,7 @@ legacy_text: >-
   Text, Number, Matrix, Array, or other values to nodes in the comp.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 101
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 51b9646677cc

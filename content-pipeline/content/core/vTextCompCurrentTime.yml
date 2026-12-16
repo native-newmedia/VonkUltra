@@ -3,11 +3,12 @@ datatype: Text
 function: Comp
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the comp's current time value The current time represents the point where the timeline
-    playhead is positioned regardless of any temporal effects that might be happening.
+  tagline: Returns the comp's current time value.
   overview: null
-  description: []
+  description:
+    - >-
+      The current time represents the point where the timeline playhead is positioned regardless of
+      any temporal effects that might be happening.
   features: []
   connections: []
   difficulty: null
@@ -18,14 +19,14 @@ curated:
     - name: vTextCompReqTime
   params:
     SequenceStartFrame: Shifts the returned current-time frame number forwards or backwards.
-    Padding: Minimum digit count — zero-pads the frame number string (e.g. 3 → "007").
+    Padding: Minimum digit count. Zero-pads the frame number string (e.g. 3 → "007").
     ShowInput: Reveals the wire for the Sequence Offset connection in the Flow view.
 legacy_text: >-
   Returns the comp's current time value The current time represents the point where the timeline
   playhead is positioned regardless of any temporal effects that might be happening.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 27
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f30a9102e47e

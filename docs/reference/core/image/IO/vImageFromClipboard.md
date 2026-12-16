@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vImageFromClipboard
-description: "Grabs, saves, then loads the current clipboard image The \"Grab\" button is used to capture the clipboard contents."
+description: "Grabs, saves, then loads the current clipboard image."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageFromClipboard
 
-Grabs, saves, then loads the current clipboard image The "Grab" button is used to capture the clipboard contents. It is a handy way to quickly load an image into the compositing node graph without needing to worry about the filename. This node was designed to work with Fusion Standalone v9 on Windows.
+Grabs, saves, then loads the current clipboard image.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -26,6 +26,15 @@ Grabs, saves, then loads the current clipboard image The "Grab" button is used t
 |---|---|---|---|
 | Grab | Float | `—` | Captures the current system clipboard image and loads it as this node's output. Fusion Standalone v9 on Windows only. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "Grab" button is used to capture the clipboard contents.
+
+It is a handy way to quickly load an image into the compositing node graph without needing to worry about the filename. This node was designed to work with Fusion Standalone v9 on Windows.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Grabs, saves, then loads the current clipboard image The "Grab" button is used t
 </div>
 
 {/*
-Generated page — node: vImageFromClipboard (Core/Image/IO).
-Source: fuse vImageFromClipboard.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

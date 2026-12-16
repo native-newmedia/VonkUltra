@@ -3,12 +3,12 @@ datatype: Array
 function: Utility
 legacy_names: []
 curated:
-  tagline: >-
-    Gets the value of a key in an array The "Pattern" text field uses [Lua
-    Patterns](http://lua-users.org/wiki/PatternsTutorial) to isolate values from a JSON based Array
-    object.
+  tagline: Returns the keys of an array that match a Lua pattern.
   overview: null
   description:
+    - >-
+      The "Pattern" text field uses [Lua Patterns](http://lua-users.org/wiki/PatternsTutorial) to
+      isolate values from a JSON based Array object.
     - >-
       Additional information about patterns can be read in the [Lua
       manual](https://www.lua.org/manual/5.3/manual.html#6.4.1). "`cryptomatte/[a-z0-9]+/manifest`"
@@ -26,8 +26,8 @@ curated:
   params:
     Input: JSON array text to search.
     Pattern: >-
-      A Lua pattern used to isolate matching values, e.g. `cryptomatte/[a-z0-9]+/manifest` to pull
-      Cryptomatte manifest entries out of image metadata parsed via vArrayFromMetadata.
+      Lua pattern tested against the array keys. The keys that match are returned as an array, e.g.
+      `cryptomatte/[a-z0-9]+/manifest` to find Cryptomatte manifest entries in image metadata.
     ShowInput: Reveals the wire for the Input connection in the Flow view.
 legacy_text: >-
   Gets the value of a key in an array The "Pattern" text field uses [Lua
@@ -39,7 +39,10 @@ legacy_text: >-
   graph connection process.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 71
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: fceee3b97a38
+note: >-
+  The registered description says the node gets the value of a key. Process() returns the matching
+  keys, not their values.

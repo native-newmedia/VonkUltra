@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextDoAction
-description: "Executes Fusion actions The \"Action Name\" text field is where the action you want to run is entered."
+description: "Executes Fusion actions."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextDoAction
 
-Executes Fusion actions The "Action Name" text field is where the action you want to run is entered. The "Action Params" text field contents are placed inside a Lua table like element \{\}. This information is used to specify any extra attributes you would like to pass along to the action when it is run. The "Wrap Lines" checkbox makes it possible to enable/disable line wrapping in the text preview area. DoAction is launched via the "self.Comp:Execute()" function so it is run asynchronously.
+Executes Fusion actions.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -24,10 +24,19 @@ Executes Fusion actions The "Action Name" text field is where the action you wan
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Text | Text | `—` | Output preview — shows the text result once the action runs. |
+| Text | Text | `—` | Output preview. Shows the text result once the action runs. |
 | Action Name | Text | `—` | Name of the Fusion action to run. |
-| Action Params | Text | `—` | Extra attributes to pass to the action, written as the contents of a Lua table `{}`. |
+| Action Params | Text | `—` | Extra attributes to pass to the action, written as the contents of a Lua table `&#123;&#125;`. |
 | Wrap Lines | Integer | `0.0` | Wraps long lines in the text preview instead of scrolling horizontally. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Action Name" text field is where the action you want to run is entered.
+
+The "Action Params" text field contents are placed inside a Lua table like element \&#123;\&#125;. This information is used to specify any extra attributes you would like to pass along to the action when it is run. The "Wrap Lines" checkbox makes it possible to enable/disable line wrapping in the text preview area. DoAction is launched via the "self.Comp:Execute()" function so it is run asynchronously.
+
+</details>
 
 
 ## Related Nodes
@@ -40,6 +49,5 @@ Executes Fusion actions The "Action Name" text field is where the action you wan
 </div>
 
 {/*
-Generated page — node: vTextDoAction (Core/Text/Script).
-Source: fuse vTextDoAction.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

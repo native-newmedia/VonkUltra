@@ -3,11 +3,10 @@ datatype: Number
 function: Comp
 legacy_names: []
 curated:
-  tagline: >-
-    Returns the comp's Render End This is the last renderable frame when a batch render is carried
-    out.
+  tagline: Returns the comp's Render End.
   overview: null
-  description: []
+  description:
+    - This is the last renderable frame when a batch render is carried out.
   features: []
   connections: []
   difficulty: null
@@ -22,7 +21,7 @@ legacy_text: >-
   out.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 18
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 57189c8f1d8f

@@ -3,11 +3,10 @@ datatype: Number
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion Number object The range node creates a list of numbers that vary between the
-    "From" and "To" values.
+  tagline: Creates a JSON array of numbers from a range.
   overview: null
   description:
+    - The range node creates a list of numbers that vary between the "From" and "To" values.
     - >-
       The "Step" control increases the incremental rate of change in the output. If the "From" value
       was set to 0, and the "To" value was set to 5 the output from the node would be formatted
@@ -32,7 +31,7 @@ legacy_text: >-
   be formatted like: \[0,1,2,3,4,5\]
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 59
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6694b3d15469

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vNumberHyperbolicSine
-description: "Returns the hyperbolic sine of a number in radians"
+description: "Returns the hyperbolic sine of a number in radians."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberHyperbolicSine
 
-Returns the hyperbolic sine of a number in radians
+Returns the hyperbolic sine of a number in radians.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,7 @@ Returns the hyperbolic sine of a number in radians
 | Show Input | Integer | `0.0` | Reveals the wire for the Radians connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Returns the hyperbolic sine of a number in radians
 </div>
 
 {/*
-Generated page — node: vNumberHyperbolicSine (Core/Number/Trigonometry).
-Source: fuse vNumberHyperbolicSine.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vNumberFactorial
-description: "Returns the product of all positive integers less than or equal to InNumber"
+description: "Returns the product of all positive integers less than or equal to InNumber."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFactorial
 
-Returns the product of all positive integers less than or equal to InNumber
+Returns the product of all positive integers less than or equal to InNumber.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,7 @@ Returns the product of all positive integers less than or equal to InNumber
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Returns the product of all positive integers less than or equal to InNumber
 </div>
 
 {/*
-Generated page — node: vNumberFactorial (Core/Number/Operators).
-Source: fuse vNumberFactorial.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

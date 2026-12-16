@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vTextCompCurrentTime
-description: "Returns the comp's current time value The current time represents the point where the timeline playhead is positioned regardless of any temporal effects that might be happening."
+description: "Returns the comp's current time value."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCompCurrentTime
 
-Returns the comp's current time value The current time represents the point where the timeline playhead is positioned regardless of any temporal effects that might be happening.
+Returns the comp's current time value.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,8 +25,15 @@ Returns the comp's current time value The current time represents the point wher
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Sequence Offset | Integer | `0` | Shifts the returned current-time frame number forwards or backwards. |
-| Padding | Integer | `1` | Minimum digit count — zero-pads the frame number string (e.g. 3 → "007"). |
+| Padding | Integer | `1` | Minimum digit count. Zero-pads the frame number string (e.g. 3 → "007"). |
 | Show Input | Integer | `1.0` | Reveals the wire for the Sequence Offset connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The current time represents the point where the timeline playhead is positioned regardless of any temporal effects that might be happening.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +46,5 @@ Returns the comp's current time value The current time represents the point wher
 </div>
 
 {/*
-Generated page — node: vTextCompCurrentTime (Core/Text/Comp).
-Source: fuse vTextCompCurrentTime.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

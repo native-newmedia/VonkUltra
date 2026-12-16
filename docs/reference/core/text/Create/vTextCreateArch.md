@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vTextCreateArch
-description: "Creates a unique Fusion Text object per CPU architecture This node provides a series of text fields that allow you to enter three different string values."
+description: "Creates a unique Fusion Text object per CPU architecture."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCreateArch
 
-Creates a unique Fusion Text object per CPU architecture This node provides a series of text fields that allow you to enter three different string values. The correct string that matches the current CPU architecture will be returned when the comp is rendered.
+Creates a unique Fusion Text object per CPU architecture.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -28,6 +28,15 @@ Creates a unique Fusion Text object per CPU architecture This node provides a se
 | x64 | Text | `—` | String returned when rendering on a 64-bit Intel/AMD CPU. |
 | ARM64 | Text | `—` | String returned when rendering on an ARM 64-bit CPU (e.g. Apple Silicon). |
 
+<details>
+<summary>Read the full description</summary>
+
+This node provides a series of text fields that allow you to enter three different string values.
+
+The correct string that matches the current CPU architecture will be returned when the comp is rendered.
+
+</details>
+
 
 ## Related Nodes
 
@@ -39,6 +48,5 @@ Creates a unique Fusion Text object per CPU architecture This node provides a se
 </div>
 
 {/*
-Generated page — node: vTextCreateArch (Core/Text/Create).
-Source: fuse vTextCreateArch.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

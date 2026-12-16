@@ -3,7 +3,7 @@ datatype: Number
 function: Trigonometry
 legacy_names: []
 curated:
-  tagline: Returns the radian value as a number in degrees
+  tagline: Converts degrees to radians.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Returns the radian value as a number in degrees
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2455eeeef7d9

@@ -3,12 +3,11 @@ datatype: ScriptVal
 function: Image
 legacy_names: []
 curated:
-  tagline: >-
-    Convert OpenEXR header, part, and channel data into a ScriptVal This node is useful for
-    generating a listing of the channel and part data from an EXR image
+  tagline: Convert OpenEXR header, part, and channel data into a ScriptVal.
   overview: null
   description:
     - >-
+      This node is useful for generating a listing of the channel and part data from an EXR image
       without having to load the pixel data into a frame buffer. Sample output from the
       "vScriptValFromEXRFile" node when formatted as text based Lua table output looks like: \{
       Source = "/Volumes/Farm/Houdini Karma.exr", Filename = "Houdini Karma.exr" Ext = ".exr", Type
@@ -23,8 +22,8 @@ curated:
   related: []
   params:
     File: >-
-      Path to the EXR file to inspect. Only the header/part/channel structure is read — pixel data
-      is never loaded.
+      Path to the EXR file to inspect. Only the header/part/channel structure is read. Pixel data is
+      never loaded.
     ShowInput: Reveals the wire for the EXR File connection in the Flow view.
 legacy_text: >-
   Convert OpenEXR header, part, and channel data into a ScriptVal This node is useful for generating
@@ -38,7 +37,7 @@ legacy_text: >-
   \}, \{ XSampling = 1, YSampling = 1, PLinear = false, Name = "R", Type = 1 \} \} \}, \}, \}
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 167
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4e1412bdae0d

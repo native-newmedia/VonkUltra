@@ -3,7 +3,7 @@ datatype: Meta
 function: Comp
 legacy_names: []
 curated:
-  tagline: Creates a Fusion image with metadata added from a Fusion Studio comp
+  tagline: Creates a Fusion image with metadata added from a Fusion Studio comp.
   overview: null
   description: []
   features: []
@@ -19,7 +19,7 @@ curated:
 legacy_text: Creates a Fusion image with metadata added from a Fusion Studio comp
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 12
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f7c4b71d5857

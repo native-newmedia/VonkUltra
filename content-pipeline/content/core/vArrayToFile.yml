@@ -18,7 +18,7 @@ curated:
 legacy_text: Writes a JSON array object into a file.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 51535389187a

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vImageEXRToFile
-description: "Saves an EXR image to disk The \"Filename\" control can be driven externally by a Text data type connection to the node."
+description: "Saves an EXR image to disk."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vImageEXRToFile
 
-Saves an EXR image to disk The "Filename" control can be driven externally by a Text data type connection to the node.
+Saves an EXR image to disk.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Image</span>
@@ -26,6 +26,14 @@ Saves an EXR image to disk The "Filename" control can be driven externally by a 
 |---|---|---|---|
 | Input | Image | `—` | Image to save as EXR. |
 | Filename | Text | `—` | Destination path for the saved file. Can be driven externally by a Text data type connection. |
+| Compression | Dropdown | `ZIP Scanline` | EXR compression: None, RLE, ZIP Scanline, ZIP, Piz (wavelet), Pxr24, B44, B44A, DWA or DWAB. Default ZIP Scanline. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Filename" control can be driven externally by a Text data type connection to the node.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +46,5 @@ Saves an EXR image to disk The "Filename" control can be driven externally by a 
 </div>
 
 {/*
-Generated page — node: vImageEXRToFile (Core/Image/IO).
-Source: fuse vImageEXRToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValDump
-description: "Dump the contents of a Fusion ScriptVal object to the Console"
+description: "Dump the contents of a Fusion ScriptVal object to the Console."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValDump
 
-Dump the contents of a Fusion ScriptVal object to the Console
+Dump the contents of a Fusion ScriptVal object to the Console.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -27,6 +27,7 @@ Dump the contents of a Fusion ScriptVal object to the Console
 | ScriptVal | DATATYPE | `—` | ScriptVal value passed through unchanged, printed to the Console each frame. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -36,6 +37,5 @@ Dump the contents of a Fusion ScriptVal object to the Console
 </div>
 
 {/*
-Generated page — node: vScriptValDump (Core/ScriptVal/Utility).
-Source: fuse vScriptValDump.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vNumberCompRenderEnd
-description: "Returns the comp's Render End This is the last renderable frame when a batch render is carried out."
+description: "Returns the comp's Render End."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCompRenderEnd
 
-Returns the comp's Render End This is the last renderable frame when a batch render is carried out.
+Returns the comp's Render End.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -20,6 +20,13 @@ Returns the comp's Render End This is the last renderable frame when a batch ren
   <img src="/VonkUltra/img/reference/core/number/vNumberCompRenderEnd.png" alt="vNumberCompRenderEnd node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+This is the last renderable frame when a batch render is carried out.
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +39,5 @@ Returns the comp's Render End This is the last renderable frame when a batch ren
 </div>
 
 {/*
-Generated page — node: vNumberCompRenderEnd (Core/Number/Comp).
-Source: fuse vNumberCompRenderEnd.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

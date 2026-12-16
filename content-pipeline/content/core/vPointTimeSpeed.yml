@@ -3,7 +3,7 @@ datatype: Point
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operations on a Fusion Point object
+  tagline: Time based operations on a Fusion Point object.
   overview: null
   description: []
   features: []
@@ -13,13 +13,13 @@ curated:
     - name: vPointTimeStretch
   params:
     Point: Point to re-time.
-    Speed: Playback rate multiplier applied when reading the value across frames — 1.0 is normal speed.
+    Speed: Playback rate multiplier applied when reading the value across frames. 1.0 is normal speed.
     Delay: Time offset in frames applied before the speed change.
     ShowInput: Reveals the wire for the Point connection in the Flow view.
 legacy_text: Time based operations on a Fusion Point object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e3c5a98b1cc6

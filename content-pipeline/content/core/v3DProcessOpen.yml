@@ -21,7 +21,7 @@ curated:
     - name: v3DSlashCommand
   params:
     Input: >-
-      3D data passed through unchanged — connect any node interacting with Fusion's 3D workspace to
+      3D data passed through unchanged. Connect any node interacting with Fusion's 3D workspace to
       chain this process launch into a 3D pipeline.
     Text: >-
       The executable name and command-line arguments to run, typically built with vTextSubFormat.
@@ -38,7 +38,7 @@ legacy_text: >-
   .command).
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 103
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 40eb12f45075

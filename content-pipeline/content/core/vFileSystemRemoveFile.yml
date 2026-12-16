@@ -3,7 +3,7 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Remove a file
+  tagline: Remove a file.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Remove a file
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: dc21dfcad733

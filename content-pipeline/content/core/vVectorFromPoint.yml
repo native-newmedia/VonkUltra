@@ -3,7 +3,7 @@ datatype: Vector
 function: Point
 legacy_names: []
 curated:
-  tagline: Creates a vector from a point
+  tagline: Creates a vector from a point.
   overview: null
   description: []
   features: []
@@ -21,7 +21,7 @@ curated:
 legacy_text: Creates a vector from a point
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3091c928737a

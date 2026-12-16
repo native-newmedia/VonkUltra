@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Temporal
 legacy_names: []
 curated:
-  tagline: Time based operation on ScriptVal objects
+  tagline: Time based operation on ScriptVal objects.
   overview: null
   description: []
   features: []
@@ -15,7 +15,7 @@ curated:
   params:
     ScriptVal: ScriptVal to re-time.
     Speed: >-
-      Playback rate multiplier applied when reading the value across frames — 1.0 is normal speed, 0
+      Playback rate multiplier applied when reading the value across frames. 1.0 is normal speed, 0
       with Delay 0 freezes it (useful to stop a vScriptValAccumulator from re-rendering every
       frame).
     Delay: Time offset in frames applied before the speed change.
@@ -23,7 +23,7 @@ curated:
 legacy_text: Time based operation on ScriptVal objects
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: cd11799ba006

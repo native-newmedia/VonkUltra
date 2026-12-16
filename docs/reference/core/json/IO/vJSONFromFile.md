@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vJSONFromFile
-description: "Reads a JSON string from a file The \"Input\" text field is used to specify the disk-based filename of the JSON document to be read."
+description: "Reads a JSON string from a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vJSONFromFile
 
-Reads a JSON string from a file The "Input" text field is used to specify the disk-based filename of the JSON document to be read. The JSON file will be loaded when the node is viewed/rendered. The contents of the JSON file is returned via a text based data type output connection on the node.
+Reads a JSON string from a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / JSON</span>
@@ -25,6 +25,16 @@ Reads a JSON string from a file The "Input" text field is used to specify the di
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | Path to the JSON file to read. Loaded when the node is viewed or rendered. |
+| Show Input | Integer | `0.0` | Shows or hides the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Input" text field is used to specify the disk-based filename of the JSON document to be read.
+
+The JSON file will be loaded when the node is viewed/rendered. The contents of the JSON file is returned via a text based data type output connection on the node.
+
+</details>
 
 
 ## Related Nodes
@@ -35,6 +45,5 @@ Reads a JSON string from a file The "Input" text field is used to specify the di
 </div>
 
 {/*
-Generated page — node: vJSONFromFile (Core/JSON/IO).
-Source: fuse vJSONFromFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

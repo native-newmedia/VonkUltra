@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Create
 legacy_names: []
 curated:
-  tagline: Creates a ScriptVal Lua table from a CSV row or column
+  tagline: Creates a ScriptVal Lua table from a CSV row or column.
   overview: null
   description: []
   features: []
@@ -25,7 +25,7 @@ curated:
 legacy_text: Creates a ScriptVal Lua table from a CSV row or column
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e6f1d67c178b

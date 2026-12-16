@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vMetadataToComp
-description: "Creates a Fusion comp from image metadata"
+description: "Creates a Fusion comp from image metadata."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMetadataToComp
 
-Creates a Fusion comp from image metadata
+Creates a Fusion comp from image metadata.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Meta</span>
@@ -30,6 +30,7 @@ Creates a Fusion comp from image metadata
 | Show Dump | Integer | `0.0` | Prints the generated comp content to the console. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Creates a Fusion comp from image metadata
 </div>
 
 {/*
-Generated page — node: vMetadataToComp (Core/Meta/Comp).
-Source: fuse vMetadataToComp.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

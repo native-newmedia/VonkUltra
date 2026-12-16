@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vVectorFromPoint
-description: "Creates a vector from a point"
+description: "Creates a vector from a point."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vVectorFromPoint
 
-Creates a vector from a point
+Creates a vector from a point.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Vector</span>
@@ -29,6 +29,7 @@ Creates a vector from a point
 | Show Input | Integer | `1.0` | Reveals the wire for the Point connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Creates a vector from a point
 </div>
 
 {/*
-Generated page — node: vVectorFromPoint (Core/Vector/Point).
-Source: fuse vVectorFromPoint.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

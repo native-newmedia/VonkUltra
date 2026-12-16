@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberGreater
-description: "Compares two numbers to see if Term 1 is greater than Term 2 A zero (false) or one (true) based number is returned from the comparator operation."
+description: "Compares two numbers to see if Term 1 is greater than Term 2."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberGreater
 
-Compares two numbers to see if Term 1 is greater than Term 2 A zero (false) or one (true) based number is returned from the comparator operation.
+Compares two numbers to see if Term 1 is greater than Term 2.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -25,9 +25,15 @@ Compares two numbers to see if Term 1 is greater than Term 2 A zero (false) or o
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Term 1 | Float | `0` | First value to compare. |
-| Term1Separator | Float | `—` | A UI separator, not a real setting. |
-| Term 2 | Float | `0` | Second value to compare — Output is 1 if Term 1 is greater than Term 2, otherwise 0. |
+| Term 2 | Float | `0` | Second value to compare. Output is 1 if Term 1 is greater than Term 2, otherwise 0. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Term 1/Term 2 connections in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A zero (false) or one (true) based number is returned from the comparator operation.
+
+</details>
 
 
 ## Related Nodes
@@ -40,6 +46,5 @@ Compares two numbers to see if Term 1 is greater than Term 2 A zero (false) or o
 </div>
 
 {/*
-Generated page — node: vNumberGreater (Core/Number/Logic).
-Source: fuse vNumberGreater.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

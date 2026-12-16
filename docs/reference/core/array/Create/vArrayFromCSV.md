@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayFromCSV
-description: "Creates a JSON array from a CSV row or column The \"Array Mode\" control provides two options: \"Extract Row\", and \"Extract Column\"."
+description: "Creates a JSON array from a CSV row or column."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayFromCSV
 
-Creates a JSON array from a CSV row or column The "Array Mode" control provides two options: "Extract Row", and "Extract Column". This makes it easy to select which axis of CSV data you would like to grab a sample from. The "Ignore Header Row" checkbox will offset the first index position to start at line 2 in the CSV file. This will skip over a labelled header row in the source document to avoid that information being accessed as part of the ingested data. The output from vArrayFromCSV is typically connected to an vArrayGetIndex node. This makes it possible to select an individual cell of data.
+Creates a JSON array from a CSV row or column.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -40,6 +40,15 @@ Creates a JSON array from a CSV row or column The "Array Mode" control provides 
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+The "Array Mode" control provides two options: "Extract Row", and "Extract Column".
+
+This makes it easy to select which axis of CSV data you would like to grab a sample from. The "Ignore Header Row" checkbox will offset the first index position to start at line 2 in the CSV file. This will skip over a labelled header row in the source document to avoid that information being accessed as part of the ingested data. The output from vArrayFromCSV is typically connected to an vArrayGetIndex node. This makes it possible to select an individual cell of data.
+
+</details>
+
 
 ## Related Nodes
 
@@ -51,6 +60,5 @@ Creates a JSON array from a CSV row or column The "Array Mode" control provides 
 </div>
 
 {/*
-Generated page — node: vArrayFromCSV (Core/Array/Create).
-Source: fuse vArrayFromCSV.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

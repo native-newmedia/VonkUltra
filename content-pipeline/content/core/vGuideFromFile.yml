@@ -3,7 +3,7 @@ datatype: Guide
 function: IO
 legacy_names: []
 curated:
-  tagline: Reads a vGuide object from a file
+  tagline: Reads a vGuide object from a file.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
 legacy_text: Reads a vGuide object from a file
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 22482b806ebb

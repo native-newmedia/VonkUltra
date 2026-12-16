@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vNumberCompFPS
-description: "Returns the comp's frame rate"
+description: "Returns the comp's frame rate."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCompFPS
 
-Returns the comp's frame rate
+Returns the comp's frame rate.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -19,6 +19,7 @@ Returns the comp's frame rate
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/core/number/vNumberCompFPS.png" alt="vNumberCompFPS node" />
 </div>
+
 
 
 
@@ -32,6 +33,5 @@ Returns the comp's frame rate
 </div>
 
 {/*
-Generated page — node: vNumberCompFPS (Core/Number/Comp).
-Source: fuse vNumberCompFPS.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

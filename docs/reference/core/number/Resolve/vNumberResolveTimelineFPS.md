@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vNumberResolveTimelineFPS
-description: "Returns the Resolve Timeline frame rate This node is useful if you need to perform math operations that need to be informed of the Resolve project's current frame rate value."
+description: "Returns the Resolve Timeline frame rate."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberResolveTimelineFPS
 
-Returns the Resolve Timeline frame rate This node is useful if you need to perform math operations that need to be informed of the Resolve project's current frame rate value.
+Returns the Resolve Timeline frame rate.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -21,6 +21,13 @@ Returns the Resolve Timeline frame rate This node is useful if you need to perfo
 </div>
 
 
+<details>
+<summary>Read the full description</summary>
+
+This node is useful if you need to perform math operations that need to be informed of the Resolve project's current frame rate value.
+
+</details>
+
 
 ## Related Nodes
 
@@ -29,6 +36,5 @@ Returns the Resolve Timeline frame rate This node is useful if you need to perfo
 </div>
 
 {/*
-Generated page — node: vNumberResolveTimelineFPS (Core/Number/Resolve).
-Source: fuse vNumberResolveTimelineFPS.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

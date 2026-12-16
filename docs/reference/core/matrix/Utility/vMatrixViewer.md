@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vMatrixViewer
-description: "View vMatrix content in the Inspector This allows you to see the XYZ translation, rotation, and scale values for a vMatrix."
+description: "View vMatrix content in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixViewer
 
-View vMatrix content in the Inspector This allows you to see the XYZ translation, rotation, and scale values for a vMatrix.
+View vMatrix content in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -26,6 +26,15 @@ View vMatrix content in the Inspector This allows you to see the XYZ translation
 |---|---|---|---|
 | Transpose Matrix | Integer | `0.0` | Swaps rows and columns before displaying the decomposed translation/rotation/scale values. |
 | Show Dump | Integer | `0.0` | Prints the matrix and its decomposed values to the console each frame. |
+| Matrix1 | Text | `—` | Matrix to display, as matrix text. An empty input shows the identity matrix. |
+| Transform | ScriptVal | `—` | Translation, rotation and scale read from the matrix. |
+
+<details>
+<summary>Read the full description</summary>
+
+This allows you to see the XYZ translation, rotation, and scale values for a vMatrix.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +46,5 @@ View vMatrix content in the Inspector This allows you to see the XYZ translation
 </div>
 
 {/*
-Generated page — node: vMatrixViewer (Core/Matrix/Utility).
-Source: fuse vMatrixViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vNumberTernary
-description: "Compare a value and return one of two possible results"
+description: "Compare a value and return one of two possible results."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberTernary
 
-Compare a value and return one of two possible results
+Compare a value and return one of two possible results.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,11 +24,11 @@ Compare a value and return one of two possible results
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Term 1 | Float | `0` | Condition — treated as false when 0, true otherwise. |
-| Term1Separator | Float | `—` | A UI separator, not a real setting. |
+| Term 1 | Float | `0` | Condition. It counts as true when it is 1 or greater. Values below 1, including 0 and fractions, count as false. |
 | True | Float | `0` | Value output when Term 1 is true. |
 | False | Float | `0` | Value output when Term 1 is false. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Term 1 connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -41,6 +41,5 @@ Compare a value and return one of two possible results
 </div>
 
 {/*
-Generated page — node: vNumberTernary (Core/Number/Logic).
-Source: fuse vNumberTernary.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

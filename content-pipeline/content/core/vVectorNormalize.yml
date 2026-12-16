@@ -3,7 +3,7 @@ datatype: Vector
 function: Operators
 legacy_names: []
 curated:
-  tagline: Normalizes a vector
+  tagline: Normalizes a vector.
   overview: null
   description: []
   features: []
@@ -15,12 +15,12 @@ curated:
     - name: vVectorDivideNumber
     - name: vVectorDotProduct
   params:
-    Vector: Vector to normalize — Output is the same direction scaled to unit length (magnitude 1).
+    Vector: Vector to normalize. Output is the same direction scaled to unit length (magnitude 1).
     ShowInput: Reveals the wire for the Vector connection in the Flow view.
 legacy_text: Normalizes a vector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: abce95935dd2

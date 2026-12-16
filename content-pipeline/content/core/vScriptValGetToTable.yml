@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: Key Value
 legacy_names: []
 curated:
-  tagline: >-
-    Gets the value of a ScriptVal key as a table The output from the vScriptValGetToTable node is a
-    ScriptVal based data type.
+  tagline: Gets the value of a ScriptVal key as a table.
   overview: null
-  description: []
+  description:
+    - The output from the vScriptValGetToTable node is a ScriptVal based data type.
   features: []
   connections: []
   difficulty: null
@@ -28,7 +27,7 @@ legacy_text: >-
   ScriptVal based data type.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 22
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2aa9d4b26dfa

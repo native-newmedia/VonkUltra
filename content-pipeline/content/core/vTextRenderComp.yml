@@ -3,11 +3,10 @@ datatype: Text
 function: Fusion
 legacy_names: []
 curated:
-  tagline: >-
-    Launches a command-line Fusion Render Node based .comp or .dfq process via popen This node
-    currently works on macOS and Linux.
+  tagline: Launches a command-line Fusion Render Node based .comp or .dfq process via popen.
   overview: null
   description:
+    - This node currently works on macOS and Linux.
     - >-
       Windows support is a WIP task that is yet to be completed. The Fusion composite specified in
       the "Comp File" field will be batch rendered in the background by the Fusion Render Node
@@ -35,7 +34,7 @@ curated:
   params:
     File: Path to the .comp or .dfq file to batch render via popen.
     RenderMode: >-
-      Which frame range gets rendered — the parent comp's current frame, its full Render Start/End
+      Which frame range gets rendered. The parent comp's current frame, its full Render Start/End
       range, or a manually entered Custom Frame Range.
     StartFrame: First frame to render, used when Render Mode is Custom Frame Range.
     EndFrame: Last frame to render, used when Render Mode is Custom Frame Range.
@@ -61,7 +60,7 @@ legacy_text: >-
   Studio.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 256
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: fc221c5fd335

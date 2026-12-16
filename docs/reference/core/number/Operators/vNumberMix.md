@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: vNumberMix
-description: "Performs a linear interpolation between two numbers"
+description: "Performs a linear interpolation between two numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberMix
 
-Performs a linear interpolation between two numbers
+Performs a linear interpolation between two numbers.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -30,6 +30,7 @@ Performs a linear interpolation between two numbers
 | Show Input | Integer | `0.0` | Reveals the wires for the Number1/Number2 connections in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ Performs a linear interpolation between two numbers
 </div>
 
 {/*
-Generated page — node: vNumberMix (Core/Number/Operators).
-Source: fuse vNumberMix.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

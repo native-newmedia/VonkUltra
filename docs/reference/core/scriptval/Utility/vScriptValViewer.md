@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vScriptValViewer
-description: "View the Fusion ScriptVal object contents in the Inspector"
+description: "View the Fusion ScriptVal object contents in the Inspector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValViewer
 
-View the Fusion ScriptVal object contents in the Inspector
+View the Fusion ScriptVal object contents in the Inspector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -29,6 +29,7 @@ View the Fusion ScriptVal object contents in the Inspector
 | ScriptVal | ScriptVal | `—` | ScriptVal value to inspect. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ View the Fusion ScriptVal object contents in the Inspector
 </div>
 
 {/*
-Generated page — node: vScriptValViewer (Core/ScriptVal/Utility).
-Source: fuse vScriptValViewer.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vGuideShape
-description: "Create a new guide element"
+description: "Create a new guide element."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGuideShape
 
-Create a new guide element
+Create a new guide element.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Guide</span>
@@ -52,9 +52,10 @@ Create a new guide element
 | Red | Float | `0.0` | Red channel of the fill colour (0–1). Rectangle mode only. |
 | Green | Float | `0.0` | Green channel of the fill colour (0–1). Rectangle mode only. |
 | Blue | Float | `0.0` | Blue channel of the fill colour (0–1). Rectangle mode only. |
-| Alpha | Float | `0.0` | Alpha (opacity) of the fill colour (0–1). Rectangle mode only — default is fully transparent. |
+| Alpha | Float | `0.0` | Alpha (opacity) of the fill colour (0–1). Rectangle mode only. Default is fully transparent. |
 
 </details>
+
 
 
 ## Related Nodes
@@ -65,6 +66,5 @@ Create a new guide element
 </div>
 
 {/*
-Generated page — node: vGuideShape (Core/Guide/Create).
-Source: fuse vGuideShape.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

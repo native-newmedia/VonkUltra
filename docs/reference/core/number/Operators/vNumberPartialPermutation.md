@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: vNumberPartialPermutation
-description: "Returns the sum of two numbers"
+description: "Returns index combinations as JSON array text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberPartialPermutation
 
-Returns the sum of two numbers
+Returns index combinations as JSON array text.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,9 +24,10 @@ Returns the sum of two numbers
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Possibilities | Float | `0` | Total number of items to choose from (n). |
-| Selection | Float | `0` | Number of items chosen, order mattering (k) — Output is the partial permutation `n! / (n − k)!`. |
+| Possibilities | Float | `0` | Number of items to choose from. Passed to the combs helper as its second argument. |
+| Selection | Float | `0` | Number of items in each combination. Passed to the combs helper as its first argument. The output is JSON text listing index combinations, not the count of permutations. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Possibilities/Selection connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Returns the sum of two numbers
 </div>
 
 {/*
-Generated page — node: vNumberPartialPermutation (Core/Number/Operators).
-Source: fuse vNumberPartialPermutation.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

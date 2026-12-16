@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vScriptValToBinaryFile
-description: "Writes a Fusion ScriptVal blob encoded object to a binary file The binary file data is Base64 encoded and placed in a Lua table structure."
+description: "Writes a Fusion ScriptVal blob encoded object to a binary file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToBinaryFile
 
-Writes a Fusion ScriptVal blob encoded object to a binary file The binary file data is Base64 encoded and placed in a Lua table structure. A sample output from this encoding process looks like: \{ Base64 = "SGVsbG8gV29ybGQh", Base64Size = 16, BinarySize = 12, Ext = ".txt", Filename = "Hello.txt" Source = "/Users/vfx/Desktop/Hello.txt", Type = "File", \}
+Writes a Fusion ScriptVal blob encoded object to a binary file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -26,6 +26,16 @@ Writes a Fusion ScriptVal blob encoded object to a binary file The binary file d
 |---|---|---|---|
 | ScriptVal | DATATYPE | `—` | Base64-encoded ScriptVal blob to decode and write out as a binary file. |
 | File | Text | `—` | Destination path for the saved file. |
+| Show Input | Integer | `0.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The binary file data is Base64 encoded and placed in a Lua table structure.
+
+A sample output from this encoding process looks like: \&#123; Base64 = "SGVsbG8gV29ybGQh", Base64Size = 16, BinarySize = 12, Ext = ".txt", Filename = "Hello.txt" Source = "/Users/vfx/Desktop/Hello.txt", Type = "File", \&#125;
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +48,5 @@ Writes a Fusion ScriptVal blob encoded object to a binary file The binary file d
 </div>
 
 {/*
-Generated page — node: vScriptValToBinaryFile (Core/ScriptVal/IO).
-Source: fuse vScriptValToBinaryFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

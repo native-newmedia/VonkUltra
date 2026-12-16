@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberTimeSpeed
-description: "Time based operation on numbers"
+description: "Time based operation on numbers."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberTimeSpeed
 
-Time based operation on numbers
+Time based operation on numbers.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -30,6 +30,7 @@ Time based operation on numbers
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Time based operation on numbers
 </div>
 
 {/*
-Generated page — node: vNumberTimeSpeed (Core/Number/Temporal).
-Source: fuse vNumberTimeSpeed.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

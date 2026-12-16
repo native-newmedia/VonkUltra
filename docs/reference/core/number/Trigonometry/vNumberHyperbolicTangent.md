@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vNumberHyperbolicTangent
-description: "Returns the hyperbolic tangent of a number in radians"
+description: "Returns the hyperbolic tangent of a number in radians."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberHyperbolicTangent
 
-Returns the hyperbolic tangent of a number in radians
+Returns the hyperbolic tangent of a number in radians.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -28,6 +28,7 @@ Returns the hyperbolic tangent of a number in radians
 | Show Input | Integer | `0.0` | Reveals the wire for the Radians connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Returns the hyperbolic tangent of a number in radians
 </div>
 
 {/*
-Generated page — node: vNumberHyperbolicTangent (Core/Number/Trigonometry).
-Source: fuse vNumberHyperbolicTangent.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

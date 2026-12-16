@@ -29,6 +29,7 @@ Reads JSON from a network URL and outputs a JSON array object.
 | Show Input | Integer | `0.0` | Reveals the wire for the Input connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -36,6 +37,5 @@ Reads JSON from a network URL and outputs a JSON array object.
 </div>
 
 {/*
-Generated page — node: vArrayFromNet (Core/Array/IO).
-Source: fuse vArrayFromNet.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

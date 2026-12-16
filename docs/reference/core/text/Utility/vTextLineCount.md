@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vTextLineCount
-description: "Returns the line count of a multi-line string This node is especially useful if you are working with IFL (Image File Lists), or CSV (Comma Separated Value) / TSV (Tab Separated Value) text files."
+description: "Returns the line count of a multi-line string."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextLineCount
 
-Returns the line count of a multi-line string This node is especially useful if you are working with IFL (Image File Lists), or CSV (Comma Separated Value) / TSV (Tab Separated Value) text files. It gives you a quick indication of how many rows of text are in the supplied multi-line block of text. The output from the node is a Number data type that indicates the total line count. If the text file had ten lines of text supplied to the input connection, then the output from the node would be the number 10.
+Returns the line count of a multi-line string.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,15 @@ Returns the line count of a multi-line string This node is especially useful if 
 |---|---|---|---|
 | Text | Text | `—` | The multi-line text block to count lines in. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node is especially useful if you are working with IFL (Image File Lists), or CSV (Comma Separated Value) / TSV (Tab Separated Value) text files.
+
+It gives you a quick indication of how many rows of text are in the supplied multi-line block of text. The output from the node is a Number data type that indicates the total line count. If the text file had ten lines of text supplied to the input connection, then the output from the node would be the number 10.
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +46,5 @@ Returns the line count of a multi-line string This node is especially useful if 
 </div>
 
 {/*
-Generated page — node: vTextLineCount (Core/Text/Utility).
-Source: fuse vTextLineCount.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

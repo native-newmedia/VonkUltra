@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vMatrixTranspose
-description: "Transposes a matrix"
+description: "Transposes a matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixTranspose
 
-Transposes a matrix
+Transposes a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -24,8 +24,9 @@ Transposes a matrix
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Matrix | Text | `—` | Matrix to transpose — Output has its rows and columns swapped. |
+| Matrix | Text | `—` | Matrix to transpose. Output has its rows and columns swapped. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Matrix connection in the Flow view. |
+
 
 
 ## Related Nodes
@@ -38,6 +39,5 @@ Transposes a matrix
 </div>
 
 {/*
-Generated page — node: vMatrixTranspose (Core/Matrix/Transform).
-Source: fuse vMatrixTranspose.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

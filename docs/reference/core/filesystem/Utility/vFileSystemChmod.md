@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vFileSystemChmod
-description: "Change a file/folder's access permissions The \"File\" textfield is used to specify a file or folder path."
+description: "Change a file/folder's access permissions."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemChmod
 
-Change a file/folder's access permissions The "File" textfield is used to specify a file or folder path. The "Mode" control is used to specify the file mode (access permission) as an integer number. This is typically an octal value like "777", "755", etc. The "Recursive" checkbox allows you to apply the access permission changes to items inside a folder. Note: This node works on macOS and Linux systems only due to the use of the UNIX "chmod" utility.
+Change a file/folder's access permissions.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -29,6 +29,15 @@ Change a file/folder's access permissions The "File" textfield is used to specif
 | Recursive | Integer | `0` | Applies the permission change to everything inside the folder, not just the folder itself. |
 | Show Input | Integer | `0.0` | Reveals the wire for the File connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+The "File" textfield is used to specify a file or folder path.
+
+The "Mode" control is used to specify the file mode (access permission) as an integer number. This is typically an octal value like "777", "755", etc. The "Recursive" checkbox allows you to apply the access permission changes to items inside a folder. Note: This node works on macOS and Linux systems only due to the use of the UNIX "chmod" utility.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Change a file/folder's access permissions The "File" textfield is used to specif
 </div>
 
 {/*
-Generated page — node: vFileSystemChmod (Core/FileSystem/Utility).
-Source: fuse vFileSystemChmod.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

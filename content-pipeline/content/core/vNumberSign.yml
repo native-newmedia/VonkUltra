@@ -3,9 +3,10 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: Returns the sign of a number The output from the node will be either "-1", "0", or "1".
+  tagline: Returns the sign of a number.
   overview: null
-  description: []
+  description:
+    - The output from the node will be either "-1", "0", or "1".
   features: []
   connections: []
   difficulty: null
@@ -15,12 +16,12 @@ curated:
     - name: vNumberCeil
     - name: vNumberClamp
   params:
-    Number: Value to check — Output is -1, 0, or 1 depending on Number's sign.
+    Number: Value to check. Output is -1, 0, or 1 depending on Number's sign.
     ShowInput: Reveals the wire for the Number connection in the Flow view.
 legacy_text: Returns the sign of a number The output from the node will be either "-1", "0", or "1".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 18
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 76653373dbda

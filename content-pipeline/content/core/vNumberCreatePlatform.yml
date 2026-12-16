@@ -3,11 +3,10 @@ datatype: Number
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a unique Fusion Number object per OS platform If the fuse is rendered on a macOS system
-    a value of 1 is returned.
+  tagline: Creates a unique Fusion Number object per OS platform.
   overview: null
   description:
+    - If the fuse is rendered on a macOS system a value of 1 is returned.
     - >-
       If the fuse is rendered on a Windows system a value of 2 is returned. If the fuse is rendered
       on a Linux system a value of 3 is returned.
@@ -26,7 +25,7 @@ legacy_text: >-
   the fuse is rendered on a Linux system a value of 3 is returned.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 54
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 3429225b8aba

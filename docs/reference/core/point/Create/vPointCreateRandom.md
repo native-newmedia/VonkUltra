@@ -30,6 +30,7 @@ Create a Fusion Point object with a random position.
 | Lower | Integer | `0` | Lower bound of the random range, shared by both X and Y. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Create a Fusion Point object with a random position.
 </div>
 
 {/*
-Generated page — node: vPointCreateRandom (Core/Point/Create).
-Source: fuse vPointCreateRandom.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

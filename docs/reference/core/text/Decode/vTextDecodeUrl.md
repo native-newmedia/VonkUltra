@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextDecodeUrl
-description: "URL-decodes a Fusion Text object"
+description: "URL-decodes a Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextDecodeUrl
 
-URL-decodes a Fusion Text object
+URL-decodes a Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -29,7 +29,7 @@ URL-decodes a Fusion Text object
 
 
 
+
 {/*
-Generated page — node: vTextDecodeUrl (Core/Text/Decode).
-Source: fuse vTextDecodeUrl.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

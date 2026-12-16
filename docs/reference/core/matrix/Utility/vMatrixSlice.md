@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vMatrixSlice
-description: "Slices a matrix"
+description: "Slices a matrix."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixSlice
 
-Slices a matrix
+Slices a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -30,6 +30,7 @@ Slices a matrix
 | Show Input | Integer | `1.0` | Reveals the wire for the Input1 connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -39,6 +40,5 @@ Slices a matrix
 </div>
 
 {/*
-Generated page — node: vMatrixSlice (Core/Matrix/Utility).
-Source: fuse vMatrixSlice.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

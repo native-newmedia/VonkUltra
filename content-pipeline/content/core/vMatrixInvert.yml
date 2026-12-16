@@ -3,7 +3,7 @@ datatype: Matrix
 function: Operators
 legacy_names: []
 curated:
-  tagline: Inverts a matrix
+  tagline: Inverts a matrix.
   overview: null
   description: []
   features: []
@@ -20,7 +20,7 @@ curated:
 legacy_text: Inverts a matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9a98484926bb

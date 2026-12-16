@@ -3,7 +3,7 @@ datatype: Image
 function: Flow
 legacy_names: []
 curated:
-  tagline: Control the output routing of a Fusion Image object
+  tagline: Control the output routing of a Fusion Image object.
   overview: null
   description: []
   features: []
@@ -24,7 +24,7 @@ curated:
 legacy_text: Control the output routing of a Fusion Image object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7267260c140a

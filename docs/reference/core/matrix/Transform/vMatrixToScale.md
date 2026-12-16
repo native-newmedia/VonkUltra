@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixToScale
 
-Decomposes scale from a matrix. This returns XYZ scale values from a 4x4 vMatrix input.
+Decomposes scale from a matrix.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -29,6 +29,13 @@ Decomposes scale from a matrix. This returns XYZ scale values from a 4x4 vMatrix
 | Y Scale | Float | `—` | Read-only output of the matrix's Y scale component. |
 | Z Scale | Float | `—` | Read-only output of the matrix's Z scale component. |
 
+<details>
+<summary>Read the full description</summary>
+
+This returns XYZ scale values from a 4x4 vMatrix input.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +47,5 @@ Decomposes scale from a matrix. This returns XYZ scale values from a 4x4 vMatrix
 </div>
 
 {/*
-Generated page — node: vMatrixToScale (Core/Matrix/Transform).
-Source: fuse vMatrixToScale.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

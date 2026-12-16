@@ -43,7 +43,7 @@ legacy_text: >-
   to a LabelControl is the ability to create a more polished UI for your fuse.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 171
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: e4d12017585a

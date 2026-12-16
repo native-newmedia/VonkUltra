@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: vTextToFile
-description: "Writes a Text string to a file The \"Input\" text-field holds the textual content that is saved to disk."
+description: "Writes a Text string to a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextToFile
 
-Writes a Text string to a file The "Input" text-field holds the textual content that is saved to disk. The "File" text-field specifies the filename for the document. Both of these controls can be driven externally by enabling the "Show Input" checkbox. You would then connect vTextCreate or vTextSubFormat like text based data nodes to the input connections on the vTextToFile node.
+Writes a Text string to a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -26,6 +26,16 @@ Writes a Text string to a file The "Input" text-field holds the textual content 
 |---|---|---|---|
 | Input | Text | `—` | The text content to save to disk. |
 | File | Text | `—` | Destination filename for the saved text file. |
+| Show Input | Integer | `0.0` | Shows or hides the File connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The "Input" text-field holds the textual content that is saved to disk.
+
+The "File" text-field specifies the filename for the document. Both of these controls can be driven externally by enabling the "Show Input" checkbox. You would then connect vTextCreate or vTextSubFormat like text based data nodes to the input connections on the vTextToFile node.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +48,5 @@ Writes a Text string to a file The "Input" text-field holds the textual content 
 </div>
 
 {/*
-Generated page — node: vTextToFile (Core/Text/IO).
-Source: fuse vTextToFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vGradientAccumulator
-description: "Temporally concatenate Gradients"
+description: "Temporally concatenate Gradients."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vGradientAccumulator
 
-Temporally concatenate Gradients
+Temporally concatenate Gradients.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Gradient</span>
@@ -27,7 +27,7 @@ Temporally concatenate Gradients
 | Gradient | Gradient | `—` | Gradient sampled once per frame across the Start/End range and concatenated into a single output. |
 | Start Frame | Integer | `0` | First frame to sample. |
 | End Frame | Integer | `0` | Last frame to sample. |
-| Step | Float | `1` | Frame increment between samples — use a value above 1 to sample more sparsely. |
+| Step | Float | `1` | Frame increment between samples. Use a value above 1 to sample more sparsely. |
 | Show Dump | Integer | `0.0` | Prints the accumulated gradient to the console each frame. |
 
 <details>
@@ -40,6 +40,7 @@ Temporally concatenate Gradients
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -48,6 +49,5 @@ Temporally concatenate Gradients
 </div>
 
 {/*
-Generated page — node: vGradientAccumulator (Core/Gradient/Temporal).
-Source: fuse vGradientAccumulator.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

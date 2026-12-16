@@ -3,7 +3,7 @@ datatype: Point
 function: Operators
 legacy_names: []
 curated:
-  tagline: Performs linear interpolation between two Fusion Point objects
+  tagline: Performs linear interpolation between two Fusion Point objects.
   overview: null
   description: []
   features: []
@@ -24,7 +24,7 @@ curated:
 legacy_text: Performs linear interpolation between two Fusion Point objects
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4f21bc4a5c3d

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vScriptValFromListFiles
-description: "Create a Fusion ScriptVal object from a bmd.readdir() listing of files"
+description: "Create a Fusion ScriptVal object from a bmd.readdir() listing of files."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromListFiles
 
-Create a Fusion ScriptVal object from a bmd.readdir() listing of files
+Create a Fusion ScriptVal object from a bmd.readdir() listing of files.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -31,6 +31,7 @@ Create a Fusion ScriptVal object from a bmd.readdir() listing of files
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -41,6 +42,5 @@ Create a Fusion ScriptVal object from a bmd.readdir() listing of files
 </div>
 
 {/*
-Generated page — node: vScriptValFromListFiles (Core/ScriptVal/Create).
-Source: fuse vScriptValFromListFiles.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

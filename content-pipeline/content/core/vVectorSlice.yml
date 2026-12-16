@@ -3,7 +3,7 @@ datatype: Vector
 function: Operators
 legacy_names: []
 curated:
-  tagline: Slices a vector
+  tagline: Slices a vector.
   overview: null
   description: []
   features: []
@@ -21,7 +21,7 @@ curated:
 legacy_text: Slices a vector
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 697b1b73586b

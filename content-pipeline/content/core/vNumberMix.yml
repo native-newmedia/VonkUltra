@@ -3,7 +3,7 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: Performs a linear interpolation between two numbers
+  tagline: Performs a linear interpolation between two numbers.
   overview: null
   description: []
   features: []
@@ -24,7 +24,7 @@ curated:
 legacy_text: Performs a linear interpolation between two numbers
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 7
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6f1ee8c31491

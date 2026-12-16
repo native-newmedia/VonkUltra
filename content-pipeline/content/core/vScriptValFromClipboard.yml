@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: IO
 legacy_names: []
 curated:
-  tagline: Grabs the current clipboard as a Fusion ScriptVal object
+  tagline: Grabs the current clipboard as a Fusion ScriptVal object.
   overview: null
   description: []
   features: []
@@ -19,7 +19,7 @@ curated:
 legacy_text: Grabs the current clipboard as a Fusion ScriptVal object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b5a71278639f

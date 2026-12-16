@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vPointMix
-description: "Performs linear interpolation between two Fusion Point objects"
+description: "Performs linear interpolation between two Fusion Point objects."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vPointMix
 
-Performs linear interpolation between two Fusion Point objects
+Performs linear interpolation between two Fusion Point objects.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Point</span>
@@ -30,6 +30,7 @@ Performs linear interpolation between two Fusion Point objects
 | Show Input | Integer | `1.0` | Reveals the wires for the Point1/Point2 connections in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -40,6 +41,5 @@ Performs linear interpolation between two Fusion Point objects
 </div>
 
 {/*
-Generated page — node: vPointMix (Core/Point/Operators).
-Source: fuse vPointMix.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

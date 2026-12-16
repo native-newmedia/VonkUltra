@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vScriptValToCBORFile
-description: "Writes a Fusion ScriptVal object to a CBOR binary file"
+description: "Writes a Fusion ScriptVal object to a CBOR binary file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToCBORFile
 
-Writes a Fusion ScriptVal object to a CBOR binary file
+Writes a Fusion ScriptVal object to a CBOR binary file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / CBOR</span>
@@ -29,6 +29,7 @@ Writes a Fusion ScriptVal object to a CBOR binary file
 | Show Input | Integer | `0.0` | Reveals the File path control so a destination can be chosen or typed. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -36,6 +37,5 @@ Writes a Fusion ScriptVal object to a CBOR binary file
 </div>
 
 {/*
-Generated page — node: vScriptValToCBORFile (Core/CBOR/ScriptVal).
-Source: fuse vScriptValToCBORFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

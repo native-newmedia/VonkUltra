@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vArrayCountElement
-description: "Counts the elements in an Array"
+description: "Counts the elements in an Array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayCountElement
 
-Counts the elements in an Array
+Counts the elements in an Array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -27,6 +27,7 @@ Counts the elements in an Array
 | Text | DATATYPE | `—` | JSON array text to count. Output is the number of top-level elements it contains. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Counts the elements in an Array
 </div>
 
 {/*
-Generated page — node: vArrayCountElement (Core/Array/Utility).
-Source: fuse vArrayCountElement.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

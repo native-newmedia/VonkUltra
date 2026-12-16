@@ -3,9 +3,10 @@ datatype: ScriptVal
 function: XML
 legacy_names: []
 curated:
-  tagline: Creates a ScriptVal object from XML This node accepts a text based input in an XML format.
+  tagline: Creates a ScriptVal object from XML.
   overview: null
   description:
+    - This node accepts a text based input in an XML format.
     - The result is translated into a ScriptVal object on the output.
   features: []
   connections: []
@@ -19,7 +20,7 @@ legacy_text: >-
   result is translated into a ScriptVal object on the output.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 28
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: cf656b192374

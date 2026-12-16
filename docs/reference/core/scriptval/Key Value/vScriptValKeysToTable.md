@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vScriptValKeysToTable
-description: "Returns the keys present in a ScriptVal object as a table"
+description: "Returns the keys present in a ScriptVal object as a table."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValKeysToTable
 
-Returns the keys present in a ScriptVal object as a table
+Returns the keys present in a ScriptVal object as a table.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,7 +24,8 @@ Returns the keys present in a ScriptVal object as a table
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| ScriptVal | ScriptVal | `—` | ScriptVal object to inspect — Output lists its key names as a ScriptVal (table). |
+| ScriptVal | ScriptVal | `—` | ScriptVal object to inspect. Output lists its key names as a ScriptVal (table). |
+
 
 
 ## Related Nodes
@@ -37,6 +38,5 @@ Returns the keys present in a ScriptVal object as a table
 </div>
 
 {/*
-Generated page — node: vScriptValKeysToTable (Core/ScriptVal/Key Value).
-Source: fuse vScriptValKeysToTable.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

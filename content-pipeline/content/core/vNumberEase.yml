@@ -3,7 +3,7 @@ datatype: Number
 function: Operators
 legacy_names: []
 curated:
-  tagline: Performs a specific interpolation between two numbers during a defined time duration
+  tagline: Performs a specific interpolation between two numbers during a defined time duration.
   overview: null
   description: []
   features: []
@@ -25,7 +25,7 @@ curated:
 legacy_text: Performs a specific interpolation between two numbers during a defined time duration
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 12
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 9945d3cb5969

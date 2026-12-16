@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: Custom Data
 legacy_names: []
 curated:
-  tagline: >-
-    Save a Fusion ScriptVal object to Custom Data The "Text" control is used to specify the key used
-    for the CustomData record.
+  tagline: Save a Fusion ScriptVal object to Custom Data.
   overview: null
   description:
+    - The "Text" control is used to specify the key used for the CustomData record.
     - >-
       CustomData entries use a dot syntax for the hierarchy. If you define a lower level name it
       will return the full Lua table structure with multiple preference items at the same time. The
@@ -30,7 +29,7 @@ legacy_text: >-
   scope.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 69
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 6ad4a5ba7fae

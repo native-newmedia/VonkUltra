@@ -28,7 +28,7 @@ curated:
     - name: vColorPermutations
   params:
     PaletteArray: >-
-      A single RRGGBB hex colour used to fill the background, e.g. `FF0000` for red — see the sample
+      A single RRGGBB hex colour used to fill the background, e.g. `FF0000` for red. See the sample
       values above. Hidden by default; enable Show Input to edit.
     ShowInput: Reveals the Palette Array field for editing or wiring.
     AlphaKeep: >-
@@ -36,7 +36,7 @@ curated:
       of 1.
     AlphaMult: Pre-multiplies the output by alpha, turning transparent areas black in the RGB channels.
     AffectCanvas: >-
-      Extends the fill beyond the current DoD by also setting the background canvas colour — useful
+      Extends the fill beyond the current DoD by also setting the background canvas colour. Useful
       when a later Crop node expands the image beyond its original size.
     Input: >-
       Source image. Its alpha channel is preserved when Preserve Alpha is on; otherwise only its
@@ -57,7 +57,7 @@ legacy_text: >-
   dimensions using a Crop node.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 203
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8eed34931f78

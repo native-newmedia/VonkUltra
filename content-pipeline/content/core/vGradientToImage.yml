@@ -3,7 +3,7 @@ datatype: Gradient
 function: Image
 legacy_names: []
 curated:
-  tagline: Create an image from a Fusion Gradient object
+  tagline: Create an image from a Fusion Gradient object.
   overview: null
   description: []
   features: []
@@ -17,7 +17,7 @@ curated:
 legacy_text: Create an image from a Fusion Gradient object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: f45f9f638c77

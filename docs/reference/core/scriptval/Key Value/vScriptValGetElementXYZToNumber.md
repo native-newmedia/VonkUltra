@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vScriptValGetElementXYZToNumber
-description: "Gets a set of XYZ elements from a ScriptVal array"
+description: "Gets a set of XYZ elements from a ScriptVal array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValGetElementXYZToNumber
 
-Gets a set of XYZ elements from a ScriptVal array
+Gets a set of XYZ elements from a ScriptVal array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -43,6 +43,7 @@ Gets a set of XYZ elements from a ScriptVal array
 </details>
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -53,6 +54,5 @@ Gets a set of XYZ elements from a ScriptVal array
 </div>
 
 {/*
-Generated page — node: vScriptValGetElementXYZToNumber (Core/ScriptVal/Key Value).
-Source: fuse vScriptValGetElementXYZToNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

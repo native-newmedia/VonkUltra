@@ -3,11 +3,12 @@ datatype: Text
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a unique Fusion Text object per CPU architecture This node provides a series of text
-    fields that allow you to enter three different string values.
+  tagline: Creates a unique Fusion Text object per CPU architecture.
   overview: null
   description:
+    - >-
+      This node provides a series of text fields that allow you to enter three different string
+      values.
     - >-
       The correct string that matches the current CPU architecture will be returned when the comp is
       rendered.
@@ -29,7 +30,7 @@ legacy_text: >-
   current CPU architecture will be returned when the comp is rendered.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 43
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: d1ba858621d7

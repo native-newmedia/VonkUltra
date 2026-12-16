@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValCount
-description: "Count the number of items in a Fusion ScriptVal object This node returns a number data type that indicates how many array elements exist at this level in a ScriptVal hierarchy."
+description: "Count the number of items in a Fusion ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValCount
 
-Count the number of items in a Fusion ScriptVal object This node returns a number data type that indicates how many array elements exist at this level in a ScriptVal hierarchy. This return value could be used to drive a vTextAccumulator node's EndFrame attribute if you wanted to increment through each of the array elements.
+Count the number of items in a Fusion ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -24,7 +24,16 @@ Count the number of items in a Fusion ScriptVal object This node returns a numbe
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| ScriptVal | ScriptVal | `—` | ScriptVal array to count. Output is the number of elements at this level of the hierarchy — useful for driving a vTextAccumulator's EndFrame to step through each element. |
+| ScriptVal | ScriptVal | `—` | ScriptVal array to count. Output is the number of elements at this level of the hierarchy. Useful for driving a vTextAccumulator's EndFrame to step through each element. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node returns a number data type that indicates how many array elements exist at this level in a ScriptVal hierarchy.
+
+This return value could be used to drive a vTextAccumulator node's EndFrame attribute if you wanted to increment through each of the array elements.
+
+</details>
 
 
 ## Related Nodes
@@ -36,6 +45,5 @@ Count the number of items in a Fusion ScriptVal object This node returns a numbe
 </div>
 
 {/*
-Generated page — node: vScriptValCount (Core/ScriptVal/Utility).
-Source: fuse vScriptValCount.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

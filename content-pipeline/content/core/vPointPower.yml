@@ -3,7 +3,7 @@ datatype: Point
 function: Operators
 legacy_names: []
 curated:
-  tagline: Returns the power of a Fusion Point object
+  tagline: Returns the power of a Fusion Point object.
   overview: null
   description: []
   features: []
@@ -21,7 +21,7 @@ curated:
 legacy_text: Returns the power of a Fusion Point object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 8
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 87937420d945

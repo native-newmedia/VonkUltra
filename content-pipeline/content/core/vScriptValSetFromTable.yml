@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Key Value
 legacy_names: []
 curated:
-  tagline: Sets the value of a ScriptVal key from a ScriptVal Table object
+  tagline: Sets the value of a ScriptVal key from a ScriptVal Table object.
   overview: null
   description: []
   features: []
@@ -22,7 +22,7 @@ curated:
 legacy_text: Sets the value of a ScriptVal key from a ScriptVal Table object
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 12
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 8396f3985e86

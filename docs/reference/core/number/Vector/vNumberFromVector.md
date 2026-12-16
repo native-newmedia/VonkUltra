@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vNumberFromVector
-description: "Returns a number from a vector"
+description: "Returns a number from a vector."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberFromVector
 
-Returns a number from a vector
+Returns a number from a vector.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -30,7 +30,7 @@ Returns a number from a vector
 
 
 
+
 {/*
-Generated page — node: vNumberFromVector (Core/Number/Vector).
-Source: fuse vNumberFromVector.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

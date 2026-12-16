@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromNumber
-description: "Convert a Fusion Number object into a ScriptVal"
+description: "Convert a Fusion Number object into a ScriptVal."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromNumber
 
-Convert a Fusion Number object into a ScriptVal
+Convert a Fusion Number object into a ScriptVal.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -28,6 +28,7 @@ Convert a Fusion Number object into a ScriptVal
 | Show Input | Integer | `1.0` | Reveals the wire for the Number connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -35,6 +36,5 @@ Convert a Fusion Number object into a ScriptVal
 </div>
 
 {/*
-Generated page — node: vScriptValFromNumber (Core/ScriptVal/Number).
-Source: fuse vScriptValFromNumber.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

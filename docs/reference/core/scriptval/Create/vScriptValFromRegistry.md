@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: vScriptValFromRegistry
-description: "Create a Fusion ScriptVal object from the Fusion registry"
+description: "Create a Fusion ScriptVal object from the Fusion registry."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromRegistry
 
-Create a Fusion ScriptVal object from the Fusion registry
+Create a Fusion ScriptVal object from the Fusion registry.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -19,6 +19,7 @@ Create a Fusion ScriptVal object from the Fusion registry
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/core/scriptval/vScriptValFromRegistry.png" alt="vScriptValFromRegistry node" />
 </div>
+
 
 
 
@@ -32,6 +33,5 @@ Create a Fusion ScriptVal object from the Fusion registry
 </div>
 
 {/*
-Generated page — node: vScriptValFromRegistry (Core/ScriptVal/Create).
-Source: fuse vScriptValFromRegistry.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

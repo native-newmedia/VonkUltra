@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vArrayFromMetadata
-description: "Casts metadata to an array This node translates metadata records into a JSON based array structure."
+description: "Casts metadata to an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vArrayFromMetadata
 
-Casts metadata to an array This node translates metadata records into a JSON based array structure. This supports tasks like parsing EXR formatted image metadata to extract Cryptomatte matte manifest records.
+Casts metadata to an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Array</span>
@@ -24,7 +24,16 @@ Casts metadata to an array This node translates metadata records into a JSON bas
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Input | Image | `—` | Image whose metadata is converted into a JSON array — useful for parsing things like an EXR's Cryptomatte matte manifest. |
+| Input | Image | `—` | Image whose metadata is converted into a JSON array. Useful for parsing things like an EXR's Cryptomatte matte manifest. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node translates metadata records into a JSON based array structure.
+
+This supports tasks like parsing EXR formatted image metadata to extract Cryptomatte matte manifest records.
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +46,5 @@ Casts metadata to an array This node translates metadata records into a JSON bas
 </div>
 
 {/*
-Generated page — node: vArrayFromMetadata (Core/Array/Create).
-Source: fuse vArrayFromMetadata.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

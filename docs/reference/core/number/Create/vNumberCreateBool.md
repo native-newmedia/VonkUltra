@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vNumberCreateBool
-description: "Returns a 0-1 range integer Fusion Number object This node uses a checkbox control to output a true (1) or false (0) logic state."
+description: "Returns a 0-1 range integer Fusion Number object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vNumberCreateBool
 
-Returns a 0-1 range integer Fusion Number object This node uses a checkbox control to output a true (1) or false (0) logic state. Usage tip: This node's boolean like checkbox value can be used to drive a Switch node's "Which" control. This checkbox control makes it a single click operation in a macro node (MacroOperator or GroupOperator) to be able to toggle between an input1 / input2 connection. To do this you simply have to insert an vNumberAdd node, (that is set to increment the value up by 1), between the vNumberCreate node's output (0-1) logic state, and the Switch node: vNumberCreateBool.Output > vNumberAdd.Term1 > Switch.Which Node setting to change: vNumberAdd.Term2 = 1
+Returns a 0-1 range integer Fusion Number object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Number</span>
@@ -24,7 +24,16 @@ Returns a 0-1 range integer Fusion Number object This node uses a checkbox contr
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Number | Integer | `0` | Checkbox — outputs 1 when checked, 0 when unchecked. |
+| Number | Integer | `0` | Checkbox. Outputs 1 when checked, 0 when unchecked. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node uses a checkbox control to output a true (1) or false (0) logic state.
+
+Usage tip: This node's boolean like checkbox value can be used to drive a Switch node's "Which" control. This checkbox control makes it a single click operation in a macro node (MacroOperator or GroupOperator) to be able to toggle between an input1 / input2 connection. To do this you simply have to insert an vNumberAdd node, (that is set to increment the value up by 1), between the vNumberCreate node's output (0-1) logic state, and the Switch node: vNumberCreateBool.Output > vNumberAdd.Term1 > Switch.Which Node setting to change: vNumberAdd.Term2 = 1
+
+</details>
 
 
 ## Related Nodes
@@ -37,6 +46,5 @@ Returns a 0-1 range integer Fusion Number object This node uses a checkbox contr
 </div>
 
 {/*
-Generated page — node: vNumberCreateBool (Core/Number/Create).
-Source: fuse vNumberCreateBool.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

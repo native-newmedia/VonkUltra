@@ -3,11 +3,10 @@ datatype: Meta
 function: Resolve
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion image with MediaIn MediaProps metadata This node is connected directly to a
-    MediaIn node.
+  tagline: Creates a Fusion image with MediaIn MediaProps metadata.
   overview: null
   description:
+    - This node is connected directly to a MediaIn node.
     - >-
       It extracts the MediaProps record from a MediaIn node and places that data into the image's
       metadata Lua table. The MediaProps based Metadata Lua table output is formatted like: \{
@@ -22,7 +21,7 @@ curated:
   related: []
   params:
     Input: >-
-      The image connected directly from a MediaIn node — its MediaProps record is extracted and
+      The image connected directly from a MediaIn node. Its MediaProps record is extracted and
       written into this node's output metadata.
     ShowInput: Reveals the wire for the MediaIn Input connection in the Flow view.
 legacy_text: >-
@@ -36,7 +35,7 @@ legacy_text: >-
   \}
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 63
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 2867937dd4a8

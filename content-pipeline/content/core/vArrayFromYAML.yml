@@ -3,13 +3,12 @@ datatype: Array
 function: Create
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a JSON array from YAML Technology Note: [YAML](https://yaml.org/) is used as part of
-    Film & TV production lens metadata workflows by Cine lenses with
+  tagline: Creates a JSON array from YAML.
   overview: null
   description:
     - >-
-      sensors and encoders like the [Cooke Optics /i
+      Technology Note: [YAML](https://yaml.org/) is used as part of Film & TV production lens
+      metadata workflows by Cine lenses with sensors and encoders like the [Cooke Optics /i
       Technology](https://cookeoptics.com/i-technology/) metadata system. YAML metadata exchange is
       also starting to be used by other Cine lens manufacturers, in match-moving and tracking
       packages like [SynthEyes](https://www.ssontech.com/) and PFTrack, and as part of data exchange
@@ -45,7 +44,7 @@ legacy_text: >-
   vendors.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 124
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 7d2fa2f986e7

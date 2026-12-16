@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextEqual
-description: "Compares two strings to see if they are equal The result is a false/true based number result of 0-1."
+description: "Compares two strings to see if they are equal."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextEqual
 
-Compares two strings to see if they are equal The result is a false/true based number result of 0-1.
+Compares two strings to see if they are equal.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,9 +25,15 @@ Compares two strings to see if they are equal The result is a false/true based n
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Term 1 | Text | `—` | First string to compare. |
-| Term1Separator | Float | `—` | A UI separator, not a real setting. |
-| Term 2 | Text | `—` | Second string to compare — Output is 1 if Term 1 equals Term 2, otherwise 0. |
+| Term 2 | Text | `—` | Second string to compare. Output is the text 1 if Term 1 equals Term 2, otherwise the text 0. |
 | Show Input | Integer | `0.0` | Reveals the wires for the Term 1/Term 2 connections in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+The result is a false/true based number result of 0-1.
+
+</details>
 
 
 ## Related Nodes
@@ -38,6 +44,5 @@ Compares two strings to see if they are equal The result is a false/true based n
 </div>
 
 {/*
-Generated page — node: vTextEqual (Core/Text/Logic).
-Source: fuse vTextEqual.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: vFileSystemRemoveFile
-description: "Remove a file"
+description: "Remove a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemRemoveFile
 
-Remove a file
+Remove a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -28,6 +28,7 @@ Remove a file
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Remove a file
 </div>
 
 {/*
-Generated page — node: vFileSystemRemoveFile (Core/FileSystem/Utility).
-Source: fuse vFileSystemRemoveFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

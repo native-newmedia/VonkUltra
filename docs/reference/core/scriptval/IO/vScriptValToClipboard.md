@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vScriptValToClipboard
-description: "Send a ScriptVal Lua table to the clipboard"
+description: "Send a ScriptVal Lua table to the clipboard."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValToClipboard
 
-Send a ScriptVal Lua table to the clipboard
+Send a ScriptVal Lua table to the clipboard.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -28,6 +28,7 @@ Send a ScriptVal Lua table to the clipboard
 | Show Input | Integer | `1.0` | Reveals the wire for the ScriptVal connection in the Flow view. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -38,6 +39,5 @@ Send a ScriptVal Lua table to the clipboard
 </div>
 
 {/*
-Generated page — node: vScriptValToClipboard (Core/ScriptVal/IO).
-Source: fuse vScriptValToClipboard.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

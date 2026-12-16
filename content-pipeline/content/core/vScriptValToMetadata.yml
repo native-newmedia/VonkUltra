@@ -3,11 +3,12 @@ datatype: ScriptVal
 function: Meta
 legacy_names: []
 curated:
-  tagline: >-
-    Creates a Fusion image with metadata added from a ScriptVal object This node has two input
-    connections which are used for connecting an image and a ScriptVal data type.
+  tagline: Creates a Fusion image with metadata added from a ScriptVal object.
   overview: null
   description:
+    - >-
+      This node has two input connections which are used for connecting an image and a ScriptVal
+      data type.
     - The output from the node is the image with metadata added.
   features: []
   connections: []
@@ -24,7 +25,7 @@ legacy_text: >-
   node is the image with metadata added.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 40
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 49120edb8f9e

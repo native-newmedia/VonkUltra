@@ -46,17 +46,17 @@ curated:
     - name: vTextPopulateToolsByCategory_ArraysModify
     - name: vTextPopulateToolsByCategory_x
   params:
-    Refresh: Button — re-checks/refreshes the submitted render job's status.
+    Refresh: Button. Re-checks/refreshes the submitted render job's status.
     File: Path to the .comp or .dfq file to submit to the Render Manager.
     RenderMode: >-
-      Which frame range gets rendered — the current frame, the comp's Render Start/End range, a
+      Which frame range gets rendered. The current frame, the comp's Render Start/End range, a
       manual Custom Frame Range, or the range stored in the comp file itself (Predefined Frame
       Range).
     StartFrame: First frame to render, used when Render Mode is Custom Frame Range.
     EndFrame: Last frame to render, used when Render Mode is Custom Frame Range.
     ShowDump: Shows raw submission/debug output from the Render Manager.
     ShowInput: Reveals the wire for the Comp File connection in the Flow view.
-    ShowRenderManager: Button — opens the Fusion Render Manager window.
+    ShowRenderManager: Button. Opens the Fusion Render Manager window.
 legacy_text: >-
   Submit a .comp or .dfq file to the Fusion Studio Render Manager. The vTextRenderManager node is
   processed when you hit the "render" button in the comp, so it avoids accidentally launching
@@ -90,7 +90,7 @@ legacy_text: >-
   Example.comp - Example.lua
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 480
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ce4ea433edae

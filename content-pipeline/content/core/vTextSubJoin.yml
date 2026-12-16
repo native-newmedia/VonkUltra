@@ -3,7 +3,7 @@ datatype: Text
 function: Substring
 legacy_names: []
 curated:
-  tagline: Dynamically joins strings into one
+  tagline: Dynamically joins strings into one.
   overview: null
   description: []
   features: []
@@ -17,16 +17,17 @@ curated:
   params:
     Which: Reserved input, referenced by name from inside the node's internal script.
     Text1: >-
-      First string to join — more Text inputs (Text2, Text3…) are added automatically as each prior
+      First string to join. More Text inputs (Text2, Text3…) are added automatically as each prior
       one gets wired.
     Separator: Character(s) placed between each joined string.
+    TextN: Additional input. A new input is added each time the last one is connected.
 legacy_text: Dynamically joins strings into one
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 5
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 978f82c39733
   page_only_params:
     - '"Text" .. i'
     - '"Text" .. (inp_nr + 1)'

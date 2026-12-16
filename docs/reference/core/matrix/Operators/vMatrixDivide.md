@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vMatrixDivide
-description: "Divides two matrices"
+description: "Divides one matrix by another."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixDivide
 
-Divides two matrices, element-wise. (The old Docsify source text said "Divides a matrix by a number" — a copy-paste leftover from vMatrixDivideNumber; the fuse's own `REGS_OpDescription` and its two-matrix `Matrix1`/`Matrix2` inputs confirm it actually operates on two matrices.)
+Divides one matrix by another.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -25,8 +25,9 @@ Divides two matrices, element-wise. (The old Docsify source text said "Divides a
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Matrix1 | Text | `—` | First matrix operand. |
-| Matrix2 | Text | `—` | Second matrix operand — Matrix1 is divided by it, element-wise. |
+| Matrix2 | Text | `—` | Second matrix operand. Matrix1 is divided by it with the matrix module's div function. |
 | Show Input | Integer | `1.0` | Reveals the wires for the Matrix1/Matrix2 connections in the Flow view. |
+
 
 
 ## Related Nodes
@@ -39,6 +40,5 @@ Divides two matrices, element-wise. (The old Docsify source text said "Divides a
 </div>
 
 {/*
-Generated page — node: vMatrixDivide (Core/Matrix/Operators).
-Source: fuse vMatrixDivide.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

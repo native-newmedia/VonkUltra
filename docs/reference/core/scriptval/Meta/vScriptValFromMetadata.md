@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFromMetadata
-description: "Casts image metadata to a Fusion ScriptVal object This node takes an image as the input."
+description: "Casts image metadata to a Fusion ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFromMetadata
 
-Casts image metadata to a Fusion ScriptVal object This node takes an image as the input. The output is the image metadata encoded in a ScriptVal object format.
+Casts image metadata to a Fusion ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -25,8 +25,17 @@ Casts image metadata to a Fusion ScriptVal object This node takes an image as th
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Image | `—` | Image whose metadata is converted to a ScriptVal object. |
-| Key | Text | `—` | Optional metadata field name to isolate — leave empty to return the full metadata record. |
+| Key | Text | `—` | Optional metadata field name to isolate. Leave empty to return the full metadata record. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+This node takes an image as the input.
+
+The output is the image metadata encoded in a ScriptVal object format.
+
+</details>
 
 
 ## Related Nodes
@@ -36,6 +45,5 @@ Casts image metadata to a Fusion ScriptVal object This node takes an image as th
 </div>
 
 {/*
-Generated page — node: vScriptValFromMetadata (Core/ScriptVal/Meta).
-Source: fuse vScriptValFromMetadata.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

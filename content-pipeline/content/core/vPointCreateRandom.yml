@@ -23,7 +23,7 @@ curated:
 legacy_text: Create a Fusion Point object with a random position.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5bc33df7aaef

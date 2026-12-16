@@ -3,7 +3,7 @@ datatype: Vector
 function: Operators
 legacy_names: []
 curated:
-  tagline: Multiplies a vector by a number
+  tagline: Multiplies a vector by a number.
   overview: null
   description: []
   features: []
@@ -16,12 +16,12 @@ curated:
     - name: vVectorDotProduct
   params:
     Vector: Vector operand (encoded as text).
-    Number: Scalar multiplier — each element of Vector is multiplied by this value.
+    Number: Scalar multiplier. Each element of Vector is multiplied by this value.
     ShowInput: Reveals the wire for the Vector connection in the Flow view.
 legacy_text: Multiplies a vector by a number
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4d14d179f588

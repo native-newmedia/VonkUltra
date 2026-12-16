@@ -3,7 +3,7 @@ datatype: Point
 function: Text
 legacy_names: []
 curated:
-  tagline: Returns a Fusion Point object from two Text inputs
+  tagline: Returns a Fusion Point object from two Text inputs.
   overview: null
   description: []
   features: []
@@ -12,13 +12,13 @@ curated:
   related:
     - name: vPointToText
   params:
-    InputX: Text containing the X value of the resulting Point — parsed as a number.
-    InputY: Text containing the Y value of the resulting Point — parsed as a number.
+    InputX: Text containing the X value of the resulting Point. Parsed as a number.
+    InputY: Text containing the Y value of the resulting Point. Parsed as a number.
     ShowInput: Reveals the wires for the InputX/InputY connections in the Flow view.
 legacy_text: Returns a Fusion Point object from two Text inputs
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 9
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: b852e6e0681d

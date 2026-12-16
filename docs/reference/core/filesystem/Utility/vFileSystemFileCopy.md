@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vFileSystemFileCopy
-description: "Copies a file This node allows you to define a \"Source File\" that will be copied to the disk-based filepath defined in the \"Destination File\" field."
+description: "Copies a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemFileCopy
 
-Copies a file This node allows you to define a "Source File" that will be copied to the disk-based filepath defined in the "Destination File" field. The "Create Destination Directory" checkbox is useful if you need to dynamically create the output folder at the same time.
+Copies a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -29,6 +29,15 @@ Copies a file This node allows you to define a "Source File" that will be copied
 | Create Destination Directory | Integer | `1.0` | Creates the destination folder automatically if it doesn't already exist. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Source File connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node allows you to define a "Source File" that will be copied to the disk-based filepath defined in the "Destination File" field.
+
+The "Create Destination Directory" checkbox is useful if you need to dynamically create the output folder at the same time.
+
+</details>
+
 
 ## Related Nodes
 
@@ -40,6 +49,5 @@ Copies a file This node allows you to define a "Source File" that will be copied
 </div>
 
 {/*
-Generated page — node: vFileSystemFileCopy (Core/FileSystem/Utility).
-Source: fuse vFileSystemFileCopy.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

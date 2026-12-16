@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vMatrixFromArray
-description: "Creates a matrix from an array"
+description: "Creates a matrix from an array."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vMatrixFromArray
 
-Creates a matrix from an array
+Creates a matrix from an array.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Matrix</span>
@@ -31,7 +31,7 @@ Creates a matrix from an array
 
 
 
+
 {/*
-Generated page — node: vMatrixFromArray (Core/Matrix/Array).
-Source: fuse vMatrixFromArray.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

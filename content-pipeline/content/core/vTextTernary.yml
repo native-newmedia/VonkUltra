@@ -3,7 +3,7 @@ datatype: Text
 function: Logic
 legacy_names: []
 curated:
-  tagline: Compare a value and return one of two possible strings as the result
+  tagline: Compare a value and return one of two possible strings as the result.
   overview: null
   description: []
   features: []
@@ -13,7 +13,9 @@ curated:
     - name: vTextEqual
     - name: vTextNotEqual
   params:
-    Term1: Condition — treated as false when 0, true otherwise.
+    Term1: >-
+      Condition. It counts as true when it is 1 or greater. Values below 1, including 0, count as
+      false.
     'True': String output when Term 1 is true.
     'False': String output when Term 1 is false.
     DisplayLines: Number of lines shown in the True/False text boxes in the Inspector.
@@ -22,9 +24,9 @@ curated:
 legacy_text: Compare a value and return one of two possible strings as the result
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 13
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: acd6ce5bbacb
   page_only_params:
     - Term1Separator

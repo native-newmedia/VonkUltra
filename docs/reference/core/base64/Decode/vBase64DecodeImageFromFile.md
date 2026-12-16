@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vBase64DecodeImageFromFile
-description: "Base64 decodes an image into a file."
+description: "Base64 decodes an image from a file."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vBase64DecodeImageFromFile
 
-Base64 decodes an image into a file. A Base64 encoded image is extracted from an external file, and converted into an image data type that can be displayed in the Fusion viewer window context. The "Input" field is used to specify the filepath to an image that is currently Base64 encoded.
+Base64 decodes an image from a file.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Base64</span>
@@ -25,6 +25,14 @@ Base64 decodes an image into a file. A Base64 encoded image is extracted from an
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Input | Text | `—` | Path to a file containing Base64-encoded image data to decode. |
+| Show Input | Integer | `0.0` | Shows or hides the Input connection in the Flow view. |
+
+<details>
+<summary>Read the full description</summary>
+
+A Base64 encoded image is extracted from an external file, and converted into an image data type that can be displayed in the Fusion viewer window context. The "Input" field is used to specify the filepath to an image that is currently Base64 encoded.
+
+</details>
 
 
 ## Related Nodes
@@ -35,6 +43,5 @@ Base64 decodes an image into a file. A Base64 encoded image is extracted from an
 </div>
 
 {/*
-Generated page — node: vBase64DecodeImageFromFile (Core/Base64/Decode).
-Source: fuse vBase64DecodeImageFromFile.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

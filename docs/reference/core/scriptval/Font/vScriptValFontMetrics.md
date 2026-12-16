@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vScriptValFontMetrics
-description: "Return font measurements as a Fusion ScriptVal object Sample output from the \"vScriptValFontMetrics\" node when formatted as text based Lua table output looks…"
+description: "Returns font measurements as a ScriptVal object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValFontMetrics
 
-Return font measurements as a Fusion ScriptVal object Sample output from the "vScriptValFontMetrics" node when formatted as text based Lua table output looks like: \{ FontMetrics = \{ TypeName = "TextStyleFontMetrics", CharWidthAverage = 0, UnderlineThickness = 123, TextExternalLeading = 0, TextInternalLeading = 0.0232686980609418, TypeNamePtr = "TextStyleFontMetrics*", TextDescent = 0.0175623268698061, Scale = 3610, TextAscent = 0.0624376731301939, FontSize = 0.1, CharWidthSpace = 0.0189196675900277 \}, Font = "Arial Black", Text = "Hello", Style = "Regular", Size = 0.1 \}
+Returns font measurements as a ScriptVal object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / ScriptVal</span>
@@ -29,6 +29,13 @@ Return font measurements as a Fusion ScriptVal object Sample output from the "vS
 | Styled Text | Text | `—` | Sample text the metrics are measured against. |
 | Size | Float | `0.1` | Font size used for the measurement. |
 
+<details>
+<summary>Read the full description</summary>
+
+Sample output looks Sample output looks Sample output looks like: \&#123; FontMetrics = \&#123; TypeName = "TextStyleFontMetrics", CharWidthAverage = 0, UnderlineThickness = 123, TextExternalLeading = 0, TextInternalLeading = 0.0232686980609418, TypeNamePtr = "TextStyleFontMetrics*", TextDescent = 0.0175623268698061, Scale = 3610, TextAscent = 0.0624376731301939, FontSize = 0.1, CharWidthSpace = 0.0189196675900277 \&#125;, Font = "Arial Black", Text = "Hello", Style = "Regular", Size = 0.1 \&#125;
+
+</details>
+
 
 ## Related Nodes
 
@@ -37,6 +44,5 @@ Return font measurements as a Fusion ScriptVal object Sample output from the "vS
 </div>
 
 {/*
-Generated page — node: vScriptValFontMetrics (Core/ScriptVal/Font).
-Source: fuse vScriptValFontMetrics.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

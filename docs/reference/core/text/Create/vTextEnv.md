@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: vTextEnv
-description: "Creates an environment variable based Fusion Text object This node will read an environment variable and return the result as a string."
+description: "Creates an environment variable based Fusion Text object."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextEnv
 
-Creates an environment variable based Fusion Text object This node will read an environment variable and return the result as a string. This is useful if you need to access a value like a SITE, SHOW, or SHOT env variable inside your composite. The "Text" field is used to enter the environment variable name like "PATH", "HOME", "USER", etc... If you need to troubleshoot the active environment variables on your Windows system using the Command Prompt you can type in "set". In the macOS/Linux terminal program you can type in "env \| sort" to see an alphabetically sorted list of the active environment variables.
+Creates an environment variable based Fusion Text object.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,6 +27,15 @@ Creates an environment variable based Fusion Text object This node will read an 
 | Text | Text | `—` | Name of the environment variable to read (e.g. `PATH`, `HOME`, `USER`). |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node will read an environment variable and return the result as a string.
+
+This is useful if you need to access a value like a SITE, SHOW, or SHOT env variable inside your composite. The "Text" field is used to enter the environment variable name like "PATH", "HOME", "USER", etc... If you need to troubleshoot the active environment variables on your Windows system using the Command Prompt you can type in "set". In the macOS/Linux terminal program you can type in "env \| sort" to see an alphabetically sorted list of the active environment variables.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Creates an environment variable based Fusion Text object This node will read an 
 </div>
 
 {/*
-Generated page — node: vTextEnv (Core/Text/Create).
-Source: fuse vTextEnv.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

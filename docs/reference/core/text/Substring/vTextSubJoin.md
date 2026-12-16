@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vTextSubJoin
-description: "Dynamically joins strings into one"
+description: "Dynamically joins strings into one."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextSubJoin
 
-Dynamically joins strings into one
+Dynamically joins strings into one.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,10 +25,10 @@ Dynamically joins strings into one
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Which | Integer | `—` | Reserved input, referenced by name from inside the node's internal script. |
-| Text1 | Text | `—` | First string to join — more Text inputs (Text2, Text3…) are added automatically as each prior one gets wired. |
+| Text1 | Text | `—` | First string to join. More Text inputs (Text2, Text3…) are added automatically as each prior one gets wired. |
 | Separator | Text | `—` | Character(s) placed between each joined string. |
-| "Text" .. i | Text | `—` | Additional string to join, added automatically as each prior input gets wired — appears in the UI as Text2, Text3, and so on. (The literal `"Text" .. i` label is a known display quirk in how this dynamically-generated input's name is parsed for these docs, not something visible in Fusion itself.) |
-| "Text" .. (inp_nr + 1) | Text | `—` | The next available join slot, added automatically once the one before it is connected. Same display quirk as above — shows in Fusion as Text3, Text4, etc. |
+| TextN | Text | `—` | Additional input. A new input is added each time the last one is connected. |
+
 
 
 ## Related Nodes
@@ -41,6 +41,5 @@ Dynamically joins strings into one
 </div>
 
 {/*
-Generated page — node: vTextSubJoin (Core/Text/Substring).
-Source: fuse vTextSubJoin.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

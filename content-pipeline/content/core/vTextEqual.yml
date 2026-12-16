@@ -3,11 +3,10 @@ datatype: Text
 function: Logic
 legacy_names: []
 curated:
-  tagline: >-
-    Compares two strings to see if they are equal The result is a false/true based number result of
-    0-1.
+  tagline: Compares two strings to see if they are equal.
   overview: null
-  description: []
+  description:
+    - The result is a false/true based number result of 0-1.
   features: []
   connections: []
   difficulty: null
@@ -16,16 +15,16 @@ curated:
     - name: vTextTernary
   params:
     Term1: First string to compare.
-    Term2: Second string to compare — Output is 1 if Term 1 equals Term 2, otherwise 0.
+    Term2: Second string to compare. Output is the text 1 if Term 1 equals Term 2, otherwise the text 0.
     ShowInput: Reveals the wires for the Term 1/Term 2 connections in the Flow view.
 legacy_text: >-
   Compares two strings to see if they are equal The result is a false/true based number result of
   0-1.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 19
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 95ecbb673392
   page_only_params:
     - Term1Separator

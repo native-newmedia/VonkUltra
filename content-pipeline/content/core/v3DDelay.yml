@@ -33,7 +33,7 @@ legacy_text: >-
   the Vonk 3DProcessOpen node the system requires a momentary pause to work reliably.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 98
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5b847aad13f3

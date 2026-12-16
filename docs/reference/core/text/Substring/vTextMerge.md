@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vTextMerge
-description: "Dynamically joins strings into one Merge together several strings that are connected to the node's text based input connections."
+description: "Dynamically joins strings into one."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextMerge
 
-Dynamically joins strings into one Merge together several strings that are connected to the node's text based input connections. The combined strings are joined with the addition of a user defined separator character.
+Dynamically joins strings into one.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -25,8 +25,18 @@ Dynamically joins strings into one Merge together several strings that are conne
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Which | Integer | `—` | Reserved input, referenced by name from inside the node's internal script. |
-| Text1 | Text | `—` | First string to merge — more Text inputs (Text2, Text3…) are added automatically as each prior one gets wired. |
+| Text1 | Text | `—` | First string to merge. More Text inputs (Text2, Text3…) are added automatically as each prior one gets wired. |
 | Separator | Text | `—` | Character(s) placed between each merged string. |
+| TextN | Text | `—` | Additional input. A new input is added each time the last one is connected. |
+
+<details>
+<summary>Read the full description</summary>
+
+Merges together several strings that are connected to the node's text based input connections.
+
+The combined strings are joined with the addition of a user defined separator character.
+
+</details>
 
 
 ## Related Nodes
@@ -39,6 +49,5 @@ Dynamically joins strings into one Merge together several strings that are conne
 </div>
 
 {/*
-Generated page — node: vTextMerge (Core/Text/Substring).
-Source: fuse vTextMerge.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

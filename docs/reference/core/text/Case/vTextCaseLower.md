@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vTextCaseLower
-description: "Converts the case of a Fusion Text object to lower A Text based input of \"Hello World!\" would be converted to \"hello world!\"."
+description: "Converts the case of a Fusion Text object to lower."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCaseLower
 
-Converts the case of a Fusion Text object to lower A Text based input of "Hello World!" would be converted to "hello world!".
+Converts the case of a Fusion Text object to lower.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,6 +27,13 @@ Converts the case of a Fusion Text object to lower A Text based input of "Hello 
 | Text | Text | `—` | Text to convert to all lowercase. |
 | Show Input | Integer | `0.0` | Reveals the wire for the Text connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+A Text based input of "Hello World!" would be converted to "hello world!".
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +45,5 @@ Converts the case of a Fusion Text object to lower A Text based input of "Hello 
 </div>
 
 {/*
-Generated page — node: vTextCaseLower (Core/Text/Case).
-Source: fuse vTextCaseLower.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

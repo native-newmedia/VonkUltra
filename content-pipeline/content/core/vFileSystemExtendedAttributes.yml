@@ -3,7 +3,7 @@ datatype: FileSystem
 function: General
 legacy_names: []
 curated:
-  tagline: Edit macOS xattr flags on files
+  tagline: Removes the macOS quarantine flag from a file or folder.
   overview: null
   description: []
   features: []
@@ -16,12 +16,15 @@ curated:
     - name: vFileSystemDirExists
   params:
     File: >-
-      Path to the file whose extended attributes (macOS `xattr` flags, e.g. the quarantine flag on
-      downloaded files) are edited.
+      Path to the file or folder. On macOS the node runs `xattr -dr com.apple.quarantine` on it,
+      recursively. On other systems it does nothing.
 legacy_text: Edit macOS xattr flags on files
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 6
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 76979a76411f
+note: >-
+  The registered description says the node edits xattr flags. Process() only removes the
+  com.apple.quarantine attribute; there is no way to choose a flag.

@@ -3,11 +3,10 @@ datatype: Text
 function: Order
 legacy_names: []
 curated:
-  tagline: >-
-    Shuffles the order of a Fusion Text object The "Text" field contents will be output with a
-    randomized order.
+  tagline: Shuffles the order of a Fusion Text object.
   overview: null
   description:
+    - The "Text" field contents will be output with a randomized order.
     - >-
       This is done using an approach known as a
       [Fisher--Yates](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) shuffle. If you
@@ -27,7 +26,7 @@ legacy_text: >-
   in "Hello Shuffle World!" the output would be "Wdool uhSffod rlHoe!".
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 44
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 5499564f7208

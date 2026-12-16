@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vTextCompName
-description: "Returns the name of the comp An example output from this node would be the base filename for the currently open .comp file like: \"Demo Text.comp\" If the…"
+description: "Returns the name of the comp."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextCompName
 
-Returns the name of the comp An example output from this node would be the base filename for the currently open .comp file like: "Demo Text.comp" If the currently open composite is an unsaved document the node would output a string like: "Composition1"
+Returns the name of the comp.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -20,6 +20,13 @@ Returns the name of the comp An example output from this node would be the base 
   <img src="/VonkUltra/img/reference/core/text/vTextCompName.png" alt="vTextCompName node" />
 </div>
 
+
+<details>
+<summary>Read the full description</summary>
+
+An example output from this node would be the base filename for the currently open .comp file like: "Demo Text.comp" If the currently open composite is an unsaved document the node would output a string like: "Composition1"
+
+</details>
 
 
 ## Related Nodes
@@ -32,6 +39,5 @@ Returns the name of the comp An example output from this node would be the base 
 </div>
 
 {/*
-Generated page — node: vTextCompName (Core/Text/Comp).
-Source: fuse vTextCompName.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

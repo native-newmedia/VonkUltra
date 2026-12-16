@@ -3,7 +3,7 @@ datatype: ScriptVal
 function: Utility
 legacy_names: []
 curated:
-  tagline: Dump the contents of a Fusion ScriptVal object to the Console
+  tagline: Dump the contents of a Fusion ScriptVal object to the Console.
   overview: null
   description: []
   features: []
@@ -18,7 +18,7 @@ curated:
 legacy_text: Dump the contents of a Fusion ScriptVal object to the Console
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 11
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 35927e5b24a9

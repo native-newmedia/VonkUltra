@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: vFileSystemURLOpen
-description: "Opens a file This node opens a URL in an external web-browser."
+description: "Opens a URL in the default web browser."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vFileSystemURLOpen
 
-Opens a file This node opens a URL in an external web-browser. This is useful if you need to display reference material, or assist a user in checking out an asset from a web-based content management system.
+Opens a URL in the default web browser.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / FileSystem</span>
@@ -27,6 +27,15 @@ Opens a file This node opens a URL in an external web-browser. This is useful if
 | Source URL | Text | `—` | URL to open in the system's default web browser. |
 | Show Input | Integer | `1.0` | Reveals the wire for the Source URL connection in the Flow view. |
 
+<details>
+<summary>Read the full description</summary>
+
+This node opens a URL in an external web-browser.
+
+This is useful if you need to display reference material, or assist a user in checking out an asset from a web-based content management system.
+
+</details>
+
 
 ## Related Nodes
 
@@ -38,6 +47,5 @@ Opens a file This node opens a URL in an external web-browser. This is useful if
 </div>
 
 {/*
-Generated page — node: vFileSystemURLOpen (Core/FileSystem/Utility).
-Source: fuse vFileSystemURLOpen.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

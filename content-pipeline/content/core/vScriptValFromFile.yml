@@ -3,11 +3,10 @@ datatype: ScriptVal
 function: IO
 legacy_names: []
 curated:
-  tagline: >-
-    Reads a Fusion ScriptVal object from a file This node reads a text formatted version of a Lua
-    table structure from disk.
+  tagline: Reads a Fusion ScriptVal object from a file.
   overview: null
   description:
+    - This node reads a text formatted version of a Lua table structure from disk.
     - The result is translated into a ScriptVal object on the output.
   features: []
   connections: []
@@ -19,12 +18,13 @@ curated:
     - name: vScriptValToClipboard
   params:
     Input: Path to a Lua table-formatted text file to read.
+    ShowInput: Shows or hides the Input connection in the Flow view.
 legacy_text: >-
   Reads a Fusion ScriptVal object from a file This node reads a text formatted version of a Lua
   table structure from disk. The result is translated into a ScriptVal object on the output.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 33
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: ace726b60cfb

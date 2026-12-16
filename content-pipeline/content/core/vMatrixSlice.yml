@@ -3,7 +3,7 @@ datatype: Matrix
 function: Utility
 legacy_names: []
 curated:
-  tagline: Slices a matrix
+  tagline: Slices a matrix.
   overview: null
   description: []
   features: []
@@ -21,7 +21,7 @@ curated:
 legacy_text: Slices a matrix
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 3
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 14f7896a25e2

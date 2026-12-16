@@ -3,7 +3,7 @@ datatype: Number
 function: Logic
 legacy_names: []
 curated:
-  tagline: Compare a value and return one of two possible results
+  tagline: Compare a value and return one of two possible results.
   overview: null
   description: []
   features: []
@@ -15,16 +15,18 @@ curated:
     - name: vNumberGreater
     - name: vNumberGreaterEqual
   params:
-    Term1: Condition — treated as false when 0, true otherwise.
+    Term1: >-
+      Condition. It counts as true when it is 1 or greater. Values below 1, including 0 and
+      fractions, count as false.
     'True': Value output when Term 1 is true.
     'False': Value output when Term 1 is false.
     ShowInput: Reveals the wire for the Term 1 connection in the Flow view.
 legacy_text: Compare a value and return one of two possible results
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 10
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 75c62c838c2c
   page_only_params:
     - Term1Separator

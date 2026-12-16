@@ -3,11 +3,10 @@ datatype: JSON
 function: Key Value
 legacy_names: []
 curated:
-  tagline: >-
-    Gets the element of a JSON array The "Index" control is used to access individual entries from a
-    JSON array type of object.
+  tagline: Gets the element of a JSON array.
   overview: null
   description:
+    - The "Index" control is used to access individual entries from a JSON array type of object.
     - >-
       The node expects a text based JSON array object as the input. The output from the
       vJSONGetElement node is a text based data type. It is possible to translate the text based
@@ -31,7 +30,7 @@ legacy_text: >-
   item is accessed at Index position 1.
 status:
   source: docsify
-  state: imported-unverified
+  state: reviewed
   lead_words: 75
   params_source: content-pass-2026-09-18
-  reviewed_hash: null
+  reviewed_hash: 4988ea8e00ac

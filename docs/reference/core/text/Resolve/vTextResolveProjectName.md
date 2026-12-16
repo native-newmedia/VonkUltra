@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vTextResolveProjectName
-description: "Returns the current Resolve project name This node outputs a Text based string that holds the name of the current Resolve editing project as listed in the Resolve \"Project Manager\" window."
+description: "Returns the current Resolve project name."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextResolveProjectName
 
-Returns the current Resolve project name This node outputs a Text based string that holds the name of the current Resolve editing project as listed in the Resolve "Project Manager" window.
+Returns the current Resolve project name.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -21,6 +21,13 @@ Returns the current Resolve project name This node outputs a Text based string t
 </div>
 
 
+<details>
+<summary>Read the full description</summary>
+
+This node outputs a Text based string that holds the name of the current Resolve editing project as listed in the Resolve "Project Manager" window.
+
+</details>
+
 
 ## Related Nodes
 
@@ -29,6 +36,5 @@ Returns the current Resolve project name This node outputs a Text based string t
 </div>
 
 {/*
-Generated page — node: vTextResolveProjectName (Core/Text/Resolve).
-Source: fuse vTextResolveProjectName.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}

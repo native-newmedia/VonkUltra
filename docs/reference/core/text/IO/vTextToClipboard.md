@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vTextToClipboard
-description: "Send text to the clipboard"
+description: "Send text to the clipboard."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # vTextToClipboard
 
-Send text to the clipboard
+Send text to the clipboard.
 
 <div className="node-badge-row">
   <span className="node-badge">Core / Text</span>
@@ -27,6 +27,7 @@ Send text to the clipboard
 | Text | Text | `—` | The text to copy to the system clipboard. |
 
 
+
 ## Related Nodes
 
 <div className="node-chip-row">
@@ -37,6 +38,5 @@ Send text to the clipboard
 </div>
 
 {/*
-Generated page — node: vTextToClipboard (Core/Text/IO).
-Source: fuse vTextToClipboard.fuse + Docsify mega-page. Param descriptions written 18 Sep 2026 (manual content pass).
+Rendered from content-pipeline record (reviewed).
 */}
