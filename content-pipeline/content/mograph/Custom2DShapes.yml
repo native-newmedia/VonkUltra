@@ -5,33 +5,64 @@ tools:
   JSON: vJSONCustom2DShapes
 legacy_names: []
 curated:
-  tagline: Create a built-in 2D outline as a shape.
+  tagline: Creates a built-in 2D outline from five libraries and outputs it as a shape.
   overview: >-
-    Picks an outline from the built-in sets (ticks, lines, frames, symbols, others) and outputs it
-    as a ScriptVal shape table with the offset, rotation and scale applied.
-  description: []
-  features: []
+    Picks a ticks, lines, frames, symbols or others outline with Shape Type and Shape Selector,
+    transforms it, and outputs a ScriptVal shape table.
+  description:
+    - >-
+      Custom2DShapes builds one outline from a built-in library. Shape Type chooses the library
+      (None, Ticks, Lines, Frames, Symbols or Others) and Shape Selector (1 to 100) chooses the
+      item. A selector above the number of items in the library uses the last item.
+    - >-
+      The outline is then scaled by XY Scale (default 0.05), rotated about X, Y and Z in degrees,
+      and moved by the X, Y and Z offsets. Scale is applied before rotation.
+    - >-
+      The output is a table holding the shape. Connect it to the shape input of a render node. Use
+      None to output an empty shape. The ScriptVal and JSON versions give the same results; only the
+      socket data type differs.
+  features:
+    - title: Five libraries
+      desc: Ticks, lines, frames, symbols and others.
+    - title: Selector
+      desc: Items numbered from 1, up to 100.
+    - title: Full transform
+      desc: Offset, rotation in degrees and uniform scale.
+    - title: Shape output
+      desc: A ScriptVal shape table.
   connections:
-    - label: Example 1
+    - label: Marks at points
       lines:
-        - vArrayPointsOnCircle1.Output -> vArrayUnPacker.ArrayB
-        - vArrayUnPacker.OutputArray -> vArraySin.ArrayA
-        - vArraySin.Output -> vArrayPacker.ArrayA
-        - vArrayPacker.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
+        - vArrayPointsOnCircle.Output -> vArrayShapeRender.ArrayPoint
         - vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
         - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+    - label: Projected points with symbols
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayCameraProjection.ArrayA
+        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
+        - vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
+  difficulty: Beginner
+  related:
+    - name: vArrayCustom3DShapes
+      desc: Builds solids as shapes.
+    - name: vArrayShapeRender
+      desc: Draws a shape at each point.
+    - name: vArrayRandomShape
+      desc: Picks random library shapes.
   params:
     shapetype: None, Ticks, Lines, Frames, Symbols, or Others.
     shapeselector: Which outline of the chosen set is used.
     Translate.Y: Moves the shape along X and Y.
     Rotate.Z: Rotates the shape.
     Scale.XY: Uniform scale.
+    Translate.X: Moves the shape along X. Default 0.
+    Translate.Z: Moves the shape along Z. Default 0.
+    Rotate.X: Rotation about X in degrees. Default 0.
+    Rotate.Y: Rotation about Y in degrees. Default 0.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
 legacy_text: Dynamically create 2D Shape elements

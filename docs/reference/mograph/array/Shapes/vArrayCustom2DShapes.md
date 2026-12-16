@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: vArrayCustom2DShapes
-description: "Dynamically create 2D Shape elements"
+description: "Creates a built-in 2D outline from five libraries and outputs it as a shape."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayCustom2DShapes
 
-Dynamically create 2D Shape elements
+Creates a built-in 2D outline from five libraries and outputs it as a shape.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,42 +23,60 @@ Dynamically create 2D Shape elements
   <img src="/VonkUltra/img/reference/mograph/array/vArrayCustom2DShapes.png" alt="vArrayCustom2DShapes node" />
 </div>
 
+Picks a ticks, lines, frames, symbols or others outline with Shape Type and Shape Selector, transforms it, and outputs a ScriptVal shape table.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Shape Type | Dropdown | `Ticks` | None, Ticks, Lines, Frames, Symbols, or Others. |
 | Shape Selector | Integer | `1` | Which outline of the chosen set is used. |
-| X Offset | Float | `—` | — |
+| X Offset | Float | `—` | Moves the shape along X. Default 0. |
 | Y Offset | Float | `—` | Moves the shape along X and Y. |
-| Z Offset | Float | `—` | — |
+| Z Offset | Float | `—` | Moves the shape along Z. Default 0. |
 
 <details>
 <summary>+5 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| X Rotation | Float | `—` | — |
-| Y Rotation | Float | `—` | — |
+| X Rotation | Float | `—` | Rotation about X in degrees. Default 0. |
+| Y Rotation | Float | `—` | Rotation about Y in degrees. Default 0. |
 | Z Rotation | Float | `—` | Rotates the shape. |
 | XY Scale | Float | `0.05` | Uniform scale. |
 | Input | DATATYPE | `—` | Data to process. |
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+Custom2DShapes builds one outline from a built-in library. Shape Type chooses the library (None, Ticks, Lines, Frames, Symbols or Others) and Shape Selector (1 to 100) chooses the item. A selector above the number of items in the library uses the last item.
+
+The outline is then scaled by XY Scale (default 0.05), rotated about X, Y and Z in degrees, and moved by the X, Y and Z offsets. Scale is applied before rotation.
+
+The output is a table holding the shape. Connect it to the shape input of a render node. Use None to output an empty shape. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="marks-at-points" label="Marks at points" default>
 
 ```
-vArrayPointsOnCircle1.Output -> vArrayUnPacker.ArrayB
-    vArrayUnPacker.OutputArray -> vArraySin.ArrayA 
-    vArraySin.Output -> vArrayPacker.ArrayA
-    vArrayPacker.Output -> vArrayCameraProjection.ArrayA
-    vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-    vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
-    Background.Output -> vArrayShapeRender.Input
+vArrayPointsOnCircle.Output -> vArrayShapeRender.ArrayPoint
+vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
+Background.Output -> vArrayShapeRender.Input
+```
+
+</TabItem>
+<TabItem value="projected-points-with-symbols" label="Projected points with symbols">
+
+```
+vArrayPointsOnGrid.Output -> vArrayCameraProjection.ArrayA
+vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
+vArrayCustom2DShapes.Output -> vArrayShapeRender.ArrayShape
 ```
 
 </TabItem>
@@ -66,14 +85,11 @@ vArrayPointsOnCircle1.Output -> vArrayUnPacker.ArrayB
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Modify/vArrayUnPacker">vArrayUnPacker</a>
-  <a className="node-chip" href="../Modify/vArraySin">vArraySin</a>
-  <a className="node-chip" href="../Modify/vArrayPacker">vArrayPacker</a>
-  <a className="node-chip" href="../Modify/vArrayCameraProjection">vArrayCameraProjection</a>
+  <a className="node-chip" href="./vArrayCustom3DShapes">vArrayCustom3DShapes</a>
   <a className="node-chip" href="../ShapeRender/vArrayShapeRender">vArrayShapeRender</a>
+  <a className="node-chip" href="./vArrayRandomShape">vArrayRandomShape</a>
 </div>
 
 {/*
-Generated page — node: vArrayCustom2DShapes (Array/Shapes).
-Source: fuse vArrayCustom2DShapes.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

@@ -5,22 +5,50 @@ tools:
   JSON: vJSONShapeText
 legacy_names: []
 curated:
-  tagline: Generate text values and build them as shapes.
+  tagline: Creates text shapes from a Text input or from random text.
   overview: >-
-    Creates text items from a random generator, from the input array, or from the input text, and
-    outputs them as ScriptVal shapes. Fonts can be set directly or picked from a font array by
-    probability.
-  description: []
-  features: []
+    Turns a text string into shapes with font, size, case, justification and an optional box
+    background. Generate Random can create text instead of reading the input.
+  description:
+    - >-
+      ShapeText builds shapes from text and outputs them as a ScriptVal shape table. The text comes
+      from the Text input, a ScriptVal text input, or the Generate Random list, which offers picking
+      from an array or text, words, names, numbers, colors, addresses and more.
+    - >-
+      Font Select chooses one Font or a Font Array, and Font Select Probability weights a pick from
+      the array. Size defaults to 0.08. Character Spacing, Letter Case (NONE, UPPER, LOWER) and
+      Justification (Left, Center, Right) shape the layout, with horizontal and vertical
+      adjustments.
+    - >-
+      A box background can be added with padding, vertical adjustment and rounded corners. Seed and
+      Array length control the random generation. The ScriptVal and JSON versions give the same
+      results; only the socket data type differs.
+  features:
+    - title: Text or random text
+      desc: Input text, or about thirty generators.
+    - title: Font Array
+      desc: Pick fonts from a FontArray by probability.
+    - title: Layout controls
+      desc: Spacing, case, justification and adjustments.
+    - title: Box background
+      desc: Optional padded box with rounded corners.
   connections:
-    - label: Example 1
+    - label: Labels at points
       lines:
-        - vArrayPointsOnCircle.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
         - vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
-  difficulty: null
-  related: []
+        - vArrayPointsOnGrid.Output -> vArrayShapeRender.ArrayPoint
+    - label: Fonts from a list
+      lines:
+        - vArrayFontArray.Output -> vArrayShapeText.ScriptValFont
+        - vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayRandomShape
+      desc: Random shapes and characters.
+    - name: vArrayFontArray
+      desc: Provides a font list.
+    - name: vArrayRenderTextPath
+      desc: Renders text along a path.
   params:
     chanceOperation: >-
       None, Pick from input Array, Pick from input Text, Bool, Character, Word, Letter, Vowel, Name,
@@ -42,9 +70,17 @@ curated:
     Box_Ver_adjustment: Vertical box offset.
     Box_roundCorners: Corner radius of the box.
     pos_adjustment: Position offset of the items.
+    Probability: Weight used when picking a font from the Font Array. Range 0 to 1, default 0.
+    ScriptValFont: Font table, for example from FontArray.
+    ScriptValtext: Text items as a ScriptVal table.
+    text: Text input.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Generate Random default is the entry at index 3 (Bool); check in Fusion that plain input text is
+    used as expected.
 legacy_text: Example, using Text and Strings

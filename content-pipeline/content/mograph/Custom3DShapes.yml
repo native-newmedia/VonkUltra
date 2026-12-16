@@ -5,21 +5,48 @@ tools:
   JSON: vJSONCustom3DShapes
 legacy_names: []
 curated:
-  tagline: Create a 3D solid as a shape.
-  overview: >-
-    Builds a cube, tetrahedron, octahedron, dodecahedron or sphere and outputs it as a ScriptVal
-    shape table with the offset, rotation and scale applied.
-  description: []
-  features: []
+  tagline: Creates a cube, tetrahedron, octahedron, dodecahedron or sphere as a flat shape.
+  overview: Builds one solid, scales, rotates and moves it, and outputs it as a ScriptVal shape table.
+  description:
+    - >-
+      Custom3DShapes builds the solid chosen with Shape Selector: None, Cube, Tetrahedron,
+      Octahedron, Dodecahedron or Sphere. Each face becomes a closed outline, and the shape holds
+      all faces.
+    - >-
+      XY Scale (default 1) and the X, Y and Z rotations in degrees are applied to the vertices. The
+      faces are drawn using X and Y only, so Z does not change the outline except through rotation.
+      The Sphere is an icosahedron subdivided Sphere Detail Level times (default 1, up to 4).
+    - >-
+      A fixed scale of 0.1 in X and Y is applied after the solid is built, then the offsets move the
+      result. Use None for an empty shape. The ScriptVal and JSON versions give the same results;
+      only the socket data type differs.
+  features:
+    - title: Five solids
+      desc: Cube, tetrahedron, octahedron, dodecahedron and sphere.
+    - title: Rotation in degrees
+      desc: Rotate X, Y and Z.
+    - title: Sphere Detail Level
+      desc: Default 1, up to 4.
+    - title: Flat output
+      desc: Faces are drawn with X and Y.
   connections:
-    - label: Example 1
+    - label: Solids at points
       lines:
         - vArrayPointsOnCircle.Output -> vArrayCameraProjection.ArrayA
         - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
         - vArrayCustom3DShapes.Output -> vArrayShapeRender.ArrayShape
         - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+    - label: Wireframe look
+      lines:
+        - vArrayCustom3DShapes.Output -> vArrayShapeRender.ArrayShape
+  difficulty: Beginner
+  related:
+    - name: vArrayCustom2DShapes
+      desc: Built-in 2D outlines.
+    - name: vArrayShapeRender
+      desc: Draws a shape at each point.
+    - name: vArrayRenderMesh
+      desc: Renders a real mesh.
   params:
     shapeselector: None, Cube, Tetrahedron, Octahedron, Dodecahedron, or Sphere.
     Translate.Y: Moves the shape along X and Y.
@@ -27,9 +54,17 @@ curated:
     Scale.XY: Uniform scale.
     SphereLevel: Number of subdivisions of the sphere.
     ShowInput: Shows the transform input sockets on the node.
+    Translate.X: Moves the shape along X. Default 0.
+    Translate.Z: Moves the shape along Z. Default 0.
+    Rotate.X: Rotation about X in degrees. Default 0.
+    Rotate.Y: Rotation about Y in degrees. Default 0.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Faces use X and Y only and hidden faces are not removed, so the solid looks like an overlay of
+    outlines.
 legacy_text: Dynamically create Shape elements

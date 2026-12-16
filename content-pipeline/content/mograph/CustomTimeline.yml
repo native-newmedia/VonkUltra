@@ -5,15 +5,50 @@ tools:
   JSON: vJSONCustomTimeline
 legacy_names: []
 curated:
-  tagline: Draw a timeline with ticks, numbers, nodes and a pointer.
+  tagline: Draws a timeline with major and minor ticks, numbers, nodes and a pointer.
   overview: >-
-    Draws a timeline from main and small tick marks, optional numbers and node polygons, and an
-    optional animated pointer. Outputs an image of the timeline and the timeline shape.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Builds a timeline from lines, tick marks, nodes and optional numbers, and outputs an image and a
+    shape. The pointer can move by itself.
+  description:
+    - >-
+      CustomTimeline draws a base line with Main Lines Count major ticks (default 1) and Small Lines
+      Count minor ticks (default 5, minimum 2) between them. Sizes, line Thickness (default 0.001)
+      and line Type (Solid, Dash, Dot, Dash Dot or Dash Dot Dot) are set separately. Colors are set
+      with RGB groups.
+    - >-
+      Numbers can be shown from Number Start At in steps of Number Step. Timeline Nodes add polygons
+      at the ticks, with Sides, Size, Offset and Rotation. The Animation control is None, Auto or
+      Manual. Auto moves the pointer by Animation Speed, Manual uses Animation Offset, and Loop
+      Animation repeats it. Pointer Shape is None, Arrow or Custom.
+    - >-
+      The whole timeline can be rotated, scaled and moved. Output draws into the input image or a
+      transparent image. Output Shape holds the shapes. The ScriptVal and JSON versions give the
+      same results; only the socket data type differs.
+  features:
+    - title: Major and minor ticks
+      desc: Counts and sizes are separate.
+    - title: Numbers and nodes
+      desc: Optional numbers and polygon nodes at the ticks.
+    - title: Animated pointer
+      desc: None, Auto or Manual, with an arrow or custom shape.
+    - title: Image and shape outputs
+      desc: Output and Output Shape.
+  connections:
+    - label: Timeline over a background
+      lines:
+        - Background.Output -> vArrayCustomTimeline.Input
+        - vArrayCustomTimeline.Output -> MediaOut1.Input
+    - label: Use the shape
+      lines:
+        - vArrayCustomTimeline.OutputShape -> vArrayShapeRender.ArrayShape
+  difficulty: Advanced
+  related:
+    - name: vArrayShapeRender
+      desc: Draws shapes at points.
+    - name: vArrayCustom2DShapes
+      desc: Library outlines.
+    - name: vArrayRenderHistogram
+      desc: Draws a data graph.
   params:
     mainNumbers: Number of main sections.
     M_timelineSize: Height of the main tick marks.
@@ -49,8 +84,27 @@ curated:
     R_shape_posX: Position of the timeline.
     R_shape_posY: Position of the timeline.
     ShowInput: Draws over a copy of the input image instead of a transparent image.
+    Red_1: Red level of the color group 1. Range 0 to 1.
+    Red_2: Red level of the color group 2. Range 0 to 1.
+    Red_3: Red level of the color group 3. Range 0 to 1.
+    Red_4: Red level of the color group 4. Range 0 to 1.
+    Red_5: Red level of the color group 5. Range 0 to 1.
+    Green_1: Green level of the color group 1. Range 0 to 1.
+    Green_2: Green level of the color group 2. Range 0 to 1.
+    Green_3: Green level of the color group 3. Range 0 to 1.
+    Green_4: Green level of the color group 4. Range 0 to 1.
+    Green_5: Green level of the color group 5. Range 0 to 1.
+    Blue_1: Blue level of the color group 1. Range 0 to 1.
+    Blue_2: Blue level of the color group 2. Range 0 to 1.
+    Blue_3: Blue level of the color group 3. Range 0 to 1.
+    Blue_4: Blue level of the color group 4. Range 0 to 1.
+    Blue_5: Blue level of the color group 5. Range 0 to 1.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Color groups Red/Green/Blue 1 to 5 are written by number; which group colors which part (lines,
+    nodes, numbers, pointer) was not traced.
 legacy_text: Stylized timeline with major and minor tick marks

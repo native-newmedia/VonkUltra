@@ -5,22 +5,49 @@ tools:
   JSON: vJSONTangentVectorItem
 legacy_names: []
 curated:
-  tagline: Create tangent lines along a path.
+  tagline: Draws a tangent line and a node at every point of a path.
   overview: >-
-    Builds a short line at every point of a 2D or 3D path, pointing along the path direction, with
-    optional wave modulation of the length and a polygon at the end of each line.
-  description: []
-  features: []
+    For each point of a 2D or 3D path, builds a line along the direction to the next point, with a
+    polygon node at its end. Outputs the shapes and the path.
+  description:
+    - >-
+      TangentVectorItem takes the path from Path. The direction at each point goes toward the next
+      point; the last point reuses the previous direction. The line length is Line length times
+      Scale Factor (default 1 and 1).
+    - >-
+      Damping Mode adds a wave to the length: -- (none), DMP (damped sine), Sin, SQU, TRI or SAW,
+      with Amplitude, Frequency, Damping, Phase and Time. Max angle rotates every tangent. Nodes are
+      polygons with Node Sides (default 6), Size and Rotation.
+    - >-
+      The path must have at least 2 points, all with 2 or all with 3 values, or the node reports an
+      error. Output holds the shapes and Output_Data returns the path. The ScriptVal and JSON
+      versions give the same results; only the socket data type differs.
+  features:
+    - title: Tangent per point
+      desc: Direction to the next point.
+    - title: Wave on the length
+      desc: Damped sine, sine, square, triangle or saw.
+    - title: Node markers
+      desc: Polygon at the end of each line.
+    - title: Two outputs
+      desc: Shapes and the path.
   connections:
-    - label: Example 1
+    - label: Tangents on a curve
       lines:
-        - vArrayLogarithmicSpiral.Output -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayTangentVectorItem.ArrayPath
+        - vArrayFromSpline.Output -> vArrayTangentVectorItem.ArrayPath
         - vArrayTangentVectorItem.Output -> vArrayShapeRender.ArrayShape
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+        - vArrayFromSpline.Output -> vArrayShapeRender.ArrayPoint
+    - label: Smooth path first
+      lines:
+        - vArraySubDividePath.Output -> vArrayTangentVectorItem.ArrayPath
+  difficulty: Intermediate
+  related:
+    - name: vArraySubDividePath
+      desc: Smooths a path before.
+    - name: vArrayFromSpline
+      desc: Creates a path.
+    - name: vArrayShapeRender
+      desc: Draws the shapes.
   params:
     num_c: Rotates each tangent by this angle.
     linelength: Base length of each tangent.
@@ -34,9 +61,16 @@ curated:
     nodesize: Size of the polygon.
     noderot: Rotation of the polygon.
     _time: Time value that drives the wave.
+    ArrayPath: Array of points, all 2D or all 3D, at least 2.
+    ScriptVal1: Path as a ScriptVal table of points, all 2D or all 3D, at least 2.
+    JSONPath: Path as JSON text with an array of points, all 2D or all 3D, at least 2.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
+  note: >-
+    Max angle rotates the tangent by the given angle; the rotation axis was not traced. Frequency is
+    multiplied by pi in the code.
 legacy_text: Create a vector that is tangent to a curve or surface at a given point

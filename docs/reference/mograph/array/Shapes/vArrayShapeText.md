@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vArrayShapeText
-description: "Example, using Text and Strings"
+description: "Creates text shapes from a Text input or from random text."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayShapeText
 
-Example, using Text and Strings
+Creates text shapes from a Text input or from random text.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Example, using Text and Strings
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayShapeText.png" alt="vArrayShapeText node" />
 </div>
+
+Turns a text string into shapes with font, size, case, justification and an optional box background. Generate Random can create text instead of reading the input.
 
 ## Parameters
 
@@ -38,7 +41,7 @@ Example, using Text and Strings
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | Style | Text | `—` | Font style. Hidden when the font array is used. |
-| Font Select Probability | Float | `0` | — |
+| Font Select Probability | Float | `0` | Weight used when picking a font from the Font Array. Range 0 to 1, default 0. |
 | Size | Float | `0.08` | Text size. |
 | Character Spacing | Float | `0.0` | Extra spacing between characters. |
 | Letter Case | Dropdown | `NONE` | NONE, UPPER, or LOWER. |
@@ -50,22 +53,39 @@ Example, using Text and Strings
 | Box Vertical Adjustment | Float | `0.0` | Vertical box offset. |
 | Box Round Corners | Float | `0.01` | Corner radius of the box. |
 | Pos Adjustment | Float | `0.0` | Position offset of the items. |
-| ScriptVal Font | ScriptVal | `—` | — |
-| ScriptVal Text | ScriptVal | `—` | — |
-| Text | Text | `—` | — |
+| ScriptVal Font | ScriptVal | `—` | Font table, for example from FontArray. |
+| ScriptVal Text | ScriptVal | `—` | Text items as a ScriptVal table. |
+| Text | Text | `—` | Text input. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+ShapeText builds shapes from text and outputs them as a ScriptVal shape table. The text comes from the Text input, a ScriptVal text input, or the Generate Random list, which offers picking from an array or text, words, names, numbers, colors, addresses and more.
+
+Font Select chooses one Font or a Font Array, and Font Select Probability weights a pick from the array. Size defaults to 0.08. Character Spacing, Letter Case (NONE, UPPER, LOWER) and Justification (Left, Center, Right) shape the layout, with horizontal and vertical adjustments.
+
+A box background can be added with padding, vertical adjustment and rounded corners. Seed and Array length control the random generation. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="labels-at-points" label="Labels at points" default>
 
 ```
-vArrayPointsOnCircle.Output -> vArrayCameraProjection.ArrayA
-    vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-    Background.Output -> vArrayShapeRender.Input
-    vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
+vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
+vArrayPointsOnGrid.Output -> vArrayShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="fonts-from-a-list" label="Fonts from a list">
+
+```
+vArrayFontArray.Output -> vArrayShapeText.ScriptValFont
+vArrayShapeText.OutputValShape -> vArrayShapeRender.ArrayShape
 ```
 
 </TabItem>
@@ -74,12 +94,11 @@ vArrayPointsOnCircle.Output -> vArrayCameraProjection.ArrayA
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vArrayPointsOnCircle">vArrayPointsOnCircle</a>
-  <a className="node-chip" href="../Modify/vArrayCameraProjection">vArrayCameraProjection</a>
-  <a className="node-chip" href="../ShapeRender/vArrayShapeRender">vArrayShapeRender</a>
+  <a className="node-chip" href="./vArrayRandomShape">vArrayRandomShape</a>
+  <a className="node-chip" href="../Utility/vArrayFontArray">vArrayFontArray</a>
+  <a className="node-chip" href="../ShapeRender/vArrayRenderTextPath">vArrayRenderTextPath</a>
 </div>
 
 {/*
-Generated page — node: vArrayShapeText (Array/Shapes).
-Source: fuse vArrayShapeText.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

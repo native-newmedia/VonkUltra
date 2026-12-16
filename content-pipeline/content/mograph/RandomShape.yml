@@ -5,16 +5,49 @@ tools:
   JSON: vJSONRandomShape
 legacy_names: []
 curated:
-  tagline: Generate random shapes or text.
+  tagline: Generates random library shapes, characters, letters or integers as shapes.
   overview: >-
-    Generates an array of random shapes, characters, letters or integers and outputs them as
-    ScriptVal shapes. Text items can be set with a font, size, case and justification, and can sit
-    on a rounded box.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Makes a list of Array length random items and outputs them as shapes. Generate Random chooses
+    the kind of item.
+  description:
+    - >-
+      RandomShape produces Array length items (default 2) using the Seed. Generate Random is None,
+      Shapes, Character (default), Letter or Integer. Shapes uses the library chosen by Shape Type
+      with Shape Scale (default 0.05) and Shape Rotation.
+    - >-
+      Character, Letter and Integer items are turned into text shapes with the Font, Style and Size
+      (default 0.08) settings. Character Spacing, Letter Case (NONE, UPPER, LOWER), Justification,
+      the adjustments and an optional box background control the layout.
+    - >-
+      The same seed gives the same result. A seed above 0 also shuffles the order of the shapes.
+      Fonts can come from the ScriptVal Font input, for example from FontArray. The ScriptVal and
+      JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Five kinds
+      desc: None, shapes, characters, letters and integers.
+    - title: Seed
+      desc: Repeatable results.
+    - title: Text layout
+      desc: Spacing, case, justification and optional box.
+    - title: Font input
+      desc: Fonts from a FontArray.
+  connections:
+    - label: Random characters at points
+      lines:
+        - vArrayRandomShape.OutputValShape -> vArrayShapeRender.ArrayShape
+        - vArrayPointsOnGrid.Output -> vArrayShapeRender.ArrayPoint
+    - label: Use fonts from FontArray
+      lines:
+        - vArrayFontArray.Output -> vArrayRandomShape.ScriptValFont
+        - vArrayRandomShape.OutputValShape -> vArrayShapeRender.ArrayShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayShapeText
+      desc: Text shapes from input text.
+    - name: vArrayFontArray
+      desc: Provides a font list.
+    - name: vArrayCustom2DShapes
+      desc: Picks one library shape.
   params:
     chanceOperation: None, Shapes, Character, Letter, or Integer.
     shapetype: None, Ticks, Lines, Frames, Symbols, or Others.
@@ -36,7 +69,12 @@ curated:
     Box_Ver_adjustment: Vertical box offset.
     Box_roundCorners: Corner radius of the box.
     pos_adjustment: Position offset of the items.
+    ScriptValFont: Font table, for example from FontArray. Overrides the Font control when connected.
+    ScriptValtext: Text items as a ScriptVal table.
+    text: Text input.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: Generate Random default is Character (index 2).

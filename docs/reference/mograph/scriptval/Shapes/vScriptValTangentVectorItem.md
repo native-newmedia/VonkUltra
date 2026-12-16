@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vScriptValTangentVectorItem
-description: "Create a vector that is tangent to a curve or surface at a given point"
+description: "Draws a tangent line and a node at every point of a path."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValTangentVectorItem
 
-Create a vector that is tangent to a curve or surface at a given point
+Draws a tangent line and a node at every point of a path.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -21,6 +22,8 @@ Create a vector that is tangent to a curve or surface at a given point
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValTangentVectorItem.png" alt="vScriptValTangentVectorItem node" />
 </div>
+
+For each point of a 2D or 3D path, builds a line along the direction to the next point, with a polygon node at its end. Outputs the shapes and the path.
 
 ## Parameters
 
@@ -44,21 +47,37 @@ Create a vector that is tangent to a curve or surface at a given point
 | Node Size | Float | `0.01` | Size of the polygon. |
 | Node Rotation | Float | `0` | Rotation of the polygon. |
 | Time | Float | `0` | Time value that drives the wave. |
-| Path | DATATYPE | `—` | — |
+| Path | DATATYPE | `—` | Path as a ScriptVal table of points, all 2D or all 3D, at least 2. |
+
+</details>
+
+<details>
+<summary>Read the full description</summary>
+
+TangentVectorItem takes the path from Path. The direction at each point goes toward the next point; the last point reuses the previous direction. The line length is Line length times Scale Factor (default 1 and 1).
+
+Damping Mode adds a wave to the length: -- (none), DMP (damped sine), Sin, SQU, TRI or SAW, with Amplitude, Frequency, Damping, Phase and Time. Max angle rotates every tangent. Nodes are polygons with Node Sides (default 6), Size and Rotation.
+
+The path must have at least 2 points, all with 2 or all with 3 values, or the node reports an error. Output holds the shapes and Output_Data returns the path. The ScriptVal and JSON versions give the same results; only the socket data type differs.
 
 </details>
 
 ## Example Connections
 
 <Tabs>
-<TabItem value="example-1" label="Example 1" default>
+<TabItem value="tangents-on-a-curve" label="Tangents on a curve" default>
 
 ```
-vScriptValLogarithmicSpiral.Output -> vScriptValCameraProjection.ScriptVal
-    vScriptValCameraProjection.Output -> vScriptValTangentVectorItem.ScriptVal1
-    vScriptValTangentVectorItem.Output -> vScriptValShapeRender.ScriptValShape
-    vScriptValCameraProjection.Output -> vScriptValShapeRender.ScriptValPoint
-    Background.Output -> vScriptValShapeRender.Input
+vScriptValFromSpline.Output -> vScriptValTangentVectorItem.ArrayPath
+vScriptValTangentVectorItem.Output -> vScriptValShapeRender.ArrayShape
+vScriptValFromSpline.Output -> vScriptValShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="smooth-path-first" label="Smooth path first">
+
+```
+vScriptValSubDividePath.Output -> vScriptValTangentVectorItem.ArrayPath
 ```
 
 </TabItem>
@@ -67,12 +86,11 @@ vScriptValLogarithmicSpiral.Output -> vScriptValCameraProjection.ScriptVal
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="../Create/vScriptValLogarithmicSpiral">vScriptValLogarithmicSpiral</a>
-  <a className="node-chip" href="../Modify/vScriptValCameraProjection">vScriptValCameraProjection</a>
+  <a className="node-chip" href="../Utility/vScriptValSubDividePath">vScriptValSubDividePath</a>
+  <a className="node-chip" href="../Create/vScriptValFromSpline">vScriptValFromSpline</a>
   <a className="node-chip" href="../ShapeRender/vScriptValShapeRender">vScriptValShapeRender</a>
 </div>
 
 {/*
-Generated page — node: vScriptValTangentVectorItem (ScriptVal/Shapes).
-Source: fuse vScriptValTangentVectorItem.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}
