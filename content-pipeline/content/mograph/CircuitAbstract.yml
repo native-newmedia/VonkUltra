@@ -5,15 +5,50 @@ tools:
   JSON: vJSONCircuitAbstract
 legacy_names: []
 curated:
-  tagline: Draw abstract circuit-board lines and nodes.
+  tagline: Draws abstract circuit lines and nodes between generated points.
   overview: >-
-    Generates points with a radial, grid, organic or mixed layout, connects them with circuit-style
-    lines, and draws the lines and optional nodes onto the image.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Generates points with a radial, grid, organic or mixed pattern, connects nearby points in one of
+    nine line styles, thins them out and draws lines and nodes.
+  description:
+    - >-
+      CircuitAbstract creates points with Pattern Type (Radial, Grid, Organic or Mixed), Point
+      Density (default 0.5), Point Jitter and Global Scale (default 0.5) around Center, using Random
+      Seed (default 42). Each point is connected to neighbors within Reach distance (default 0.3),
+      up to Max Connections (default 4).
+    - >-
+      Connection Style sets the line shape: Manhattan (default), Curved, Circular Arc, Slanted
+      Manhattan, Spiral, Wavy, Diagonal, Rounded Manhattan or Smooth Curved. No Duplicate
+      Connections is on by default. Growth Iterations adds more connections and Trim Factor (default
+      0.3) removes some.
+    - >-
+      Show Nodes adds Circle, Square, Triangle or Custom nodes. Line Thickness defaults to 0.003.
+      Line Type and Join Type style the lines. The result is drawn on the Input image. The ScriptVal
+      and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Four point patterns
+      desc: Radial, grid, organic and mixed.
+    - title: Nine line styles
+      desc: Manhattan, curved, arcs, spiral, wavy and more.
+    - title: Growth and trim
+      desc: Add and remove connections.
+    - title: Seeded
+      desc: The same seed gives the same layout.
+  connections:
+    - label: Circuit lines over a background
+      lines:
+        - Background.Output -> vArrayCircuitAbstract.Input
+        - vArrayCircuitAbstract.Output -> MediaOut1.Input
+    - label: Custom node shape
+      lines:
+        - vArrayCustom2DShapes.Output -> vArrayCircuitAbstract.JSONCustomShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayCircuitPattern
+      desc: A grid based circuit pattern.
+    - name: vArrayRenderFlowField
+      desc: Draws a noise line field.
+    - name: vArrayCustom2DShapes
+      desc: Custom node shapes.
   params:
     RandomSeed: Seed of the random generator.
     PatternType: Radial, Grid, Organic, or Mixed point layout.
@@ -32,7 +67,20 @@ curated:
     NodeSize: Size of the nodes.
     LineType: Solid, Dash, Dot, Dash Dot, or Dash Dot Dot.
     JoinType: Bevel or Round corners.
+    MaxConnections: Largest number of connections from one point. Default 4.
+    Center: Center of the pattern in image coordinates.
+    TraceRed: Red level of the line color. Range 0 to 1.
+    TraceGreen: Green level of the line color. Range 0 to 1.
+    TraceBlue: Blue level of the line color. Range 0 to 1.
+    NodeRed: Red level of the node color. Range 0 to 1.
+    NodeGreen: Green level of the node color. Range 0 to 1.
+    NodeBlue: Blue level of the node color. Range 0 to 1.
+    JSONCustomShape: Shape used when Node Shape is Custom.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Pattern and connection details are based on the function comments and the controls; the geometry
+    code was not traced line by line. Connection example with a custom shape was not run in Fusion.

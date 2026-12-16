@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: vJSONRenderPathSweep
-description: "Preview swept path/profile geometry as a 2D image while also outputting mesh data."
+description: "Previews a profile swept along a path as an image and outputs the mesh data."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONRenderPathSweep
 
-Preview swept path/profile geometry as a 2D image while also outputting mesh data.
+Previews a profile swept along a path as an image and outputs the mesh data.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--advanced">Advanced</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONRenderPathSweep.png" alt="vJSONRenderPathSweep node" />
 </div>
+
+Builds swept geometry from a path packet and a profile, draws it with fill, wireframe, center path and points, and outputs the geometry.
 
 ## Parameters
 
@@ -69,23 +72,52 @@ Preview swept path/profile geometry as a 2D image while also outputting mesh dat
 | Green | Float | `0.6` | Color for the fill. |
 | Blue | Float | `0.0` | Color for the fill. |
 | Alpha | Float | `1.0` | Color for the fill. |
-| Background | Image | `—` | — |
-| Geometry / Path Packet | INPUT_DATATYPE | `—` | — |
-| Profile | INPUT_DATATYPE | `—` | — |
-| Width | INPUT_DATATYPE | `—` | — |
+| Background | Image | `—` | Image drawn behind the preview. |
+| Geometry / Path Packet | INPUT_DATATYPE | `—` | Path to sweep along: points, or a packet with frame data. |
+| Profile | INPUT_DATATYPE | `—` | 2D profile points. Used when Profile Preset is Auto / External. |
+| Width | INPUT_DATATYPE | `—` | Optional width per path point. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderPathSweep combines the sweep of RenderSweepProfile with a preview. Preview Mode is Adaptive (default), Ribbon, Tube or Wireframe Only. Profile Preset is Auto / External (default, uses the Profile input), Ribbon, Square or Circle, with Preset Sides (default 8).
+
+Close Profile (default on), Closed Path (default off) and Default Width (default 1) work as in RenderSweepProfile. The preview uses its own camera: rotation (defaults 20, 30, 0), offset (Z default 1), scale, Field of View (default 90) and Aspect Ratio.
+
+Show Fill, Show Wireframe and Show Center Path are on by default, Show Path Points is off. The image is drawn on the Background input and output as Image. Geometry outputs the mesh data. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="preview-a-swept-tube" label="Preview a swept tube" default>
+
+```
+vJSONFromSpline.Output -> vJSONRenderPathSweep.Data
+vJSONRenderPathSweep.Image -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="custom-profile" label="Custom profile">
+
+```
+vJSONPointsOnCircle.Output -> vJSONRenderPathSweep.Profile
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
-  <a className="node-chip" href="./vJSONRenderAsset">vJSONRenderAsset</a>
+  <a className="node-chip" href="./vJSONRenderSweepProfile">vJSONRenderSweepProfile</a>
+  <a className="node-chip" href="./vJSONRenderMesh">vJSONRenderMesh</a>
+  <a className="node-chip" href="../Create/vJSONFromSpline">vJSONFromSpline</a>
 </div>
 
 {/*
-Generated page — node: vJSONRenderPathSweep (JSON/ShapeRender).
-Source: fuse vJSONRenderPathSweep.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

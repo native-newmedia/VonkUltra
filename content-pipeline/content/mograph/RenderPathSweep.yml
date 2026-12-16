@@ -5,15 +5,48 @@ tools:
   JSON: vJSONRenderPathSweep
 legacy_names: []
 curated:
-  tagline: Sweep a profile along a path and preview it.
+  tagline: Previews a profile swept along a path as an image and outputs the mesh data.
   overview: >-
-    Sweeps a profile along a path with an optional width input, draws a ribbon, tube or wireframe
-    preview onto the image, and outputs the mesh data.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Builds swept geometry from a path packet and a profile, draws it with fill, wireframe, center
+    path and points, and outputs the geometry.
+  description:
+    - >-
+      RenderPathSweep combines the sweep of RenderSweepProfile with a preview. Preview Mode is
+      Adaptive (default), Ribbon, Tube or Wireframe Only. Profile Preset is Auto / External
+      (default, uses the Profile input), Ribbon, Square or Circle, with Preset Sides (default 8).
+    - >-
+      Close Profile (default on), Closed Path (default off) and Default Width (default 1) work as in
+      RenderSweepProfile. The preview uses its own camera: rotation (defaults 20, 30, 0), offset (Z
+      default 1), scale, Field of View (default 90) and Aspect Ratio.
+    - >-
+      Show Fill, Show Wireframe and Show Center Path are on by default, Show Path Points is off. The
+      image is drawn on the Background input and output as Image. Geometry outputs the mesh data.
+      The ScriptVal and JSON versions give the same results; only the socket data type differs.
+  features:
+    - title: Preview and data
+      desc: An image and the mesh in one node.
+    - title: Four preview modes
+      desc: Adaptive, ribbon, tube or wireframe.
+    - title: Profile presets
+      desc: Ribbon, square, circle or an external profile.
+    - title: Own camera
+      desc: Rotation, offset, scale and field of view.
+  connections:
+    - label: Preview a swept tube
+      lines:
+        - vArrayFromSpline.Output -> vArrayRenderPathSweep.Data
+        - vArrayRenderPathSweep.Image -> MediaOut1.Input
+    - label: Custom profile
+      lines:
+        - vArrayPointsOnCircle.Output -> vArrayRenderPathSweep.Profile
+  difficulty: Advanced
+  related:
+    - name: vArrayRenderSweepProfile
+      desc: Builds the mesh data only.
+    - name: vArrayRenderMesh
+      desc: Renders a mesh packet.
+    - name: vArrayFromSpline
+      desc: Creates a path.
   params:
     PreviewMode: Adaptive, Ribbon, Tube, or Wireframe Only.
     Translate.X: Moves the model along X.
@@ -52,7 +85,13 @@ curated:
     PathGreen: Color for the fill.
     PathBlue: Color for the fill.
     PathAlpha: Color for the fill.
+    Background: Image drawn behind the preview.
+    Data: 'Path to sweep along: points, or a packet with frame data.'
+    Profile: 2D profile points. Used when Profile Preset is Auto / External.
+    Width: Optional width per path point.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: Fill, wire and path colors and the Adaptive preview rule were not traced.
