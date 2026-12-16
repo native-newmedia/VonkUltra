@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: vJSONTaperedShape
-description: "Draws a tapered 2D path from point list with optional smoothing"
+description: "Draws a path as a tapered shape with caps and optional gradient color."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,18 +9,21 @@ import TabItem from '@theme/TabItem';
 
 # vJSONTaperedShape
 
-Draws a tapered 2D path from point list with optional smoothing
+Draws a path as a tapered shape with caps and optional gradient color.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONTaperedShape.png" alt="vJSONTaperedShape node" />
 </div>
+
+Draws a ribbon along a list of points whose radius runs from Start Width to End Width between Taper Start and Taper End.
 
 ## Parameters
 
@@ -28,7 +31,7 @@ Draws a tapered 2D path from point list with optional smoothing
 |---|---|---|---|
 | Taper Start | Float | `0.0` | Path position where the taper starts. |
 | Taper End | Float | `1.0` | Path position where the taper ends. |
-| Caps | Dropdown | `All Points` | — |
+| Caps | Dropdown | `All Points` | None, Start/End Only, All Points (default) or Middle Only. |
 | Start Width | Float | `0.05` | Width at the start. |
 | End Width | Float | `0.01` | Width at the end. |
 
@@ -40,8 +43,8 @@ Draws a tapered 2D path from point list with optional smoothing
 | Circle Segments | Integer | `16` | Segments of the round joints. |
 | Color Select | Dropdown | `Use Solid` | Use Solid or Use Gradient. |
 | Gradient | Gradient | `—` | Color gradient. |
-| Low | Integer | `1` | — |
-| High | Integer | `5` | — |
+| Low | Integer | `1` | First gradient color used. Default 1. |
+| High | Integer | `5` | Last gradient color used. Default 5. |
 | Red | Float | `1.0` | Color for the solid. |
 | Green | Float | `1.0` | Color for the solid. |
 | Blue | Float | `1.0` | Color for the solid. |
@@ -51,16 +54,45 @@ Draws a tapered 2D path from point list with optional smoothing
 
 </details>
 
+<details>
+<summary>Read the full description</summary>
+
+TaperedShape builds one shape segment between each pair of path points. The taper factor is 0 before Taper Start (default 0), 1 after Taper End (default 1) and linear between. The radius is Start Width (default 0.05) at factor 0 and End Width (default 0.01) at factor 1.
+
+Caps adds circles with Circle Segments sides (default 16): None, Start/End Only, All Points (default) or Middle Only. Color Select uses one solid color (default) or a Gradient between Low and High (default 1 and 5). The path is drawn into a copy of the Input image.
+
+The Image output holds the drawing. The Shape output exists on the node, but the code does not write to it. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="tapered-line-from-a-spline" label="Tapered line from a spline" default>
+
+```
+vJSONFromSpline.Output -> vJSONTaperedShape.ArrayA
+vJSONTaperedShape.Image -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="draw-over-a-background" label="Draw over a background">
+
+```
+Background.Output -> vJSONTaperedShape.Input
+```
+
+</TabItem>
+</Tabs>
+
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONCircuitAbstract">vJSONCircuitAbstract</a>
-  <a className="node-chip" href="./vJSONCircuitPattern">vJSONCircuitPattern</a>
-  <a className="node-chip" href="./vJSONColor">vJSONColor</a>
-  <a className="node-chip" href="./vJSONRenderAsset">vJSONRenderAsset</a>
+  <a className="node-chip" href="../Utility/vJSONSubDividePath">vJSONSubDividePath</a>
+  <a className="node-chip" href="../Shapes/vJSONTangentVectorItem">vJSONTangentVectorItem</a>
+  <a className="node-chip" href="./vJSONRenderSweepProfile">vJSONRenderSweepProfile</a>
 </div>
 
 {/*
-Generated page — node: vJSONTaperedShape (JSON/ShapeRender).
-Source: fuse vJSONRenderTaperedPath.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

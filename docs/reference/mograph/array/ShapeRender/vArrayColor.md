@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: vArrayColor
-description: "Dynamically color 2D Shape elements"
+description: "Assigns a color to every point from a gradient, by index, position, distance or pattern."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayColor
 
-Dynamically color 2D Shape elements
+Assigns a color to every point from a gradient, by index, position, distance or pattern.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Dynamically color 2D Shape elements
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayColor.png" alt="vArrayColor node" />
 </div>
+
+Reads a point list and outputs one color per point as a ScriptVal table. Default uses one solid color; Custom colors from the gradient with one of five Color By modes.
 
 ## Parameters
 
@@ -43,28 +46,57 @@ Dynamically color 2D Shape elements
 | Blend | Float | `0.0` | Blends between neighbouring colors. |
 | Patterns | Text | `—` | Pattern text for the custom mapping. |
 | Gradient | Gradient | `—` | Color gradient. |
-| Low | Integer | `0` | — |
-| High | Integer | `50` | — |
+| Low | Integer | `0` | First gradient color used. Default 0. |
+| High | Integer | `50` | Last gradient color used. Default 50. |
 | Subdiv Color Range | Integer | `0` | Number of subdivisions of the color range. |
-| Update UI Range | Float | `—` | — |
+| Update UI Range | Float | `—` | Button that refreshes Low and High from the gradient. |
 | Red | Float | `1.0` | Color for the custom. |
 | Green | Float | `0.9` | Color for the custom. |
 | Blue | Float | `0.6` | Color for the custom. |
 | Alpha | Float | `1.0` | Color for the custom. |
-| Point | Text | `—` | — |
+| Point | Text | `—` | Points to color. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+Color outputs a table with one &#123;R, G, B, A&#125; entry per input point. With Color set to Default (the default), every point gets the solid color of the Red, Green, Blue and Alpha controls. With Custom, the colors come from the Gradient.
+
+The Gradient range Low to High (default 0 to 50) is split into steps, Subdiv Color Range steps each. Color By picks the entry: Index cycles through the colors, Color mapping by range uses Repetitions, Offset, Scale, Power and Blend, spatial position maps X, Distance-Based maps the distance from ReferenceCenter (default 0.5, 0.5) with Max Color Distance, and Cycling uses the Patterns list, default &#123; 1, 2, 2, 3 &#125;.
+
+Update UI Range refreshes the Low and High limits from the gradient. Connect the output to the color input of a render node. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="color-points-by-distance" label="Color points by distance" default>
+
+```
+vArrayPointsOnGrid.Output -> vArrayColor.ArrayPoint
+vArrayColor.OutputShapeData -> vArrayShapeRender.ArrayShape
+```
+
+</TabItem>
+<TabItem value="color-after-projection" label="Color after projection">
+
+```
+vArrayCameraProjection.Output -> vArrayColor.ArrayPoint
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayCircuitPattern">vArrayCircuitPattern</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
-  <a className="node-chip" href="./vArrayRenderAssetSVG">vArrayRenderAssetSVG</a>
+  <a className="node-chip" href="./vArrayShapeRender">vArrayShapeRender</a>
+  <a className="node-chip" href="../Shapes/vArrayCustom2DShapes">vArrayCustom2DShapes</a>
+  <a className="node-chip" href="../Create/vArrayPointsOnGrid">vArrayPointsOnGrid</a>
 </div>
 
 {/*
-Generated page — node: vArrayColor (Array/ShapeRender).
-Source: fuse vArrayColor.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

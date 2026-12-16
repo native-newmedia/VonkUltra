@@ -5,15 +5,48 @@ tools:
   JSON: vJSONTaperedShape
 legacy_names: []
 curated:
-  tagline: Draw a tapered path.
+  tagline: Draws a path as a tapered shape with caps and optional gradient color.
   overview: >-
-    Draws a path as a ribbon whose width changes from a start width to an end width, with solid or
-    gradient color.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Draws a ribbon along a list of points whose radius runs from Start Width to End Width between
+    Taper Start and Taper End.
+  description:
+    - >-
+      TaperedShape builds one shape segment between each pair of path points. The taper factor is 0
+      before Taper Start (default 0), 1 after Taper End (default 1) and linear between. The radius
+      is Start Width (default 0.05) at factor 0 and End Width (default 0.01) at factor 1.
+    - >-
+      Caps adds circles with Circle Segments sides (default 16): None, Start/End Only, All Points
+      (default) or Middle Only. Color Select uses one solid color (default) or a Gradient between
+      Low and High (default 1 and 5). The path is drawn into a copy of the Input image.
+    - >-
+      The Image output holds the drawing. The Shape output exists on the node, but the code does not
+      write to it. The ScriptVal and JSON versions give the same results; only the socket data type
+      differs.
+  features:
+    - title: Taper range
+      desc: Taper Start and Taper End set where the radius changes.
+    - title: Four cap modes
+      desc: None, start and end, all points or middle only.
+    - title: Gradient or solid
+      desc: Color Select chooses.
+    - title: Image output
+      desc: The Shape output is not written.
+  connections:
+    - label: Tapered line from a spline
+      lines:
+        - vArrayFromSpline.Output -> vArrayTaperedShape.ArrayA
+        - vArrayTaperedShape.Image -> MediaOut1.Input
+    - label: Draw over a background
+      lines:
+        - Background.Output -> vArrayTaperedShape.Input
+  difficulty: Intermediate
+  related:
+    - name: vArraySubDividePath
+      desc: Smooths the path first.
+    - name: vArrayTangentVectorItem
+      desc: Another path shape tool.
+    - name: vArrayRenderSweepProfile
+      desc: Sweeps a profile along a path.
   params:
     TaperStart: Path position where the taper starts.
     TaperEnd: Path position where the taper ends.
@@ -26,7 +59,12 @@ curated:
     Green: Color for the solid.
     Blue: Color for the solid.
     Alpha: Color for the solid.
+    Caps: None, Start/End Only, All Points (default) or Middle Only.
+    Low: First gradient color used. Default 1.
+    High: Last gradient color used. Default 5.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: The Shape output is never set in Process.

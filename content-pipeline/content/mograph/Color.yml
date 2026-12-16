@@ -5,15 +5,50 @@ tools:
   JSON: vJSONColor
 legacy_names: []
 curated:
-  tagline: Color shape elements by index, range or position.
+  tagline: Assigns a color to every point from a gradient, by index, position, distance or pattern.
   overview: >-
-    Colors the elements of a shape table with a default or custom color mapping, based on the
-    element index, a value range, spatial position, or a custom function.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Reads a point list and outputs one color per point as a ScriptVal table. Default uses one solid
+    color; Custom colors from the gradient with one of five Color By modes.
+  description:
+    - >-
+      Color outputs a table with one {R, G, B, A} entry per input point. With Color set to Default
+      (the default), every point gets the solid color of the Red, Green, Blue and Alpha controls.
+      With Custom, the colors come from the Gradient.
+    - >-
+      The Gradient range Low to High (default 0 to 50) is split into steps, Subdiv Color Range steps
+      each. Color By picks the entry: Index cycles through the colors, Color mapping by range uses
+      Repetitions, Offset, Scale, Power and Blend, spatial position maps X, Distance-Based maps the
+      distance from ReferenceCenter (default 0.5, 0.5) with Max Color Distance, and Cycling uses the
+      Patterns list, default { 1, 2, 2, 3 }.
+    - >-
+      Update UI Range refreshes the Low and High limits from the gradient. Connect the output to the
+      color input of a render node. The ScriptVal and JSON versions give the same results; only the
+      socket data type differs.
+  features:
+    - title: Five Color By modes
+      desc: Index, range mapping, position, distance and pattern.
+    - title: Gradient source
+      desc: Low to High range with subdivisions.
+    - title: Solid fallback
+      desc: Default mode uses one color.
+    - title: One color per point
+      desc: Output length matches the input.
+  connections:
+    - label: Color points by distance
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayColor.ArrayPoint
+        - vArrayColor.OutputShapeData -> vArrayShapeRender.ArrayShape
+    - label: Color after projection
+      lines:
+        - vArrayCameraProjection.Output -> vArrayColor.ArrayPoint
+  difficulty: Intermediate
+  related:
+    - name: vArrayShapeRender
+      desc: Draws shapes at points.
+    - name: vArrayCustom2DShapes
+      desc: Shapes to color.
+    - name: vArrayPointsOnGrid
+      desc: A common point source.
   params:
     color: Default or Custom coloring.
     colorby: Index, range mapping, spatial position, or a custom function.
@@ -31,8 +66,18 @@ curated:
     Green_Shape: Color for the custom.
     Blue_Shape: Color for the custom.
     Alph_Shape: Color for the custom.
+    Low: First gradient color used. Default 0.
+    High: Last gradient color used. Default 50.
+    UpdateRange: Button that refreshes Low and High from the gradient.
+    ArrayPoint: Points to color.
+    ScriptValPoint: Points to color.
+    JSONPoint: Points to color.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Color mapping by range with Blend above 0 reads colors by index [1], [2], [3] while the colors
+    are stored as R, G, B, so that path may fail; check in Fusion.
 legacy_text: Dynamically color 2D Shape elements

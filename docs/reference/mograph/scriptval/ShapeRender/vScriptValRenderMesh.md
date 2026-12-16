@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: vScriptValRenderMesh
-description: "Render a sweep mesh packet (vertices + faces) from vScriptValRenderSweepProfile as a shaded 2D image."
+description: "Renders sweep mesh data as a shaded 2D image with optional wireframe."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vScriptValRenderMesh
 
-Render a sweep mesh packet (vertices + faces) from vScriptValRenderSweepProfile as a shaded 2D image.
+Renders sweep mesh data as a shaded 2D image with optional wireframe.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / ScriptVal</span>
   <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
@@ -21,6 +22,8 @@ Render a sweep mesh packet (vertices + faces) from vScriptValRenderSweepProfile 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/scriptval/vScriptValRenderMesh.png" alt="vScriptValRenderMesh node" />
 </div>
+
+Takes the vertices and faces from RenderSweepProfile, rotates and projects them, and draws filled faces and edges onto an image.
 
 ## Parameters
 
@@ -61,21 +64,51 @@ Render a sweep mesh packet (vertices + faces) from vScriptValRenderSweepProfile 
 | Green | Float | `1.0` | Color for the fill. |
 | Blue | Float | `1.0` | Color for the fill. |
 | Alpha | Float | `1.0` | Color for the fill. |
-| Background | Image | `—` | — |
-| Mesh Packet | INPUT_DATATYPE | `—` | — |
+| Background | Image | `—` | Image drawn behind the mesh. |
+| Mesh Packet | INPUT_DATATYPE | `—` | Vertices and faces from RenderSweepProfile. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+RenderMesh reads a mesh packet of vertices and faces. It rotates the mesh with X, Y and Z Rotation (defaults 20, 30 and 0 degrees), scales and moves it, and projects it with Field of View (default 90) and Aspect Ratio (default 16:9). Z Offset defaults to 1.
+
+Show Fill (default on) paints the faces. Flat Shading (default on) lights each face from the Light X, Y and Z direction with an Ambient level of 0.15, quantized into Shade Steps (default 24). Show Wireframe (default on) draws the unique edges with Wire Width (default 0.0015) and its own color.
+
+The image is drawn on the Background input and output as Image. Rotate Around Center (default on) turns the mesh about its own center. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="render-a-swept-tube" label="Render a swept tube" default>
+
+```
+vScriptValRenderSweepProfile.Output -> vScriptValRenderMesh.MeshPacket
+Background.Output -> vScriptValRenderMesh.Background
+vScriptValRenderMesh.Image -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="preview-a-sweep" label="Preview a sweep">
+
+```
+vScriptValRenderMesh.Image -> MediaOut1.Input
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vScriptValCircuitAbstract">vScriptValCircuitAbstract</a>
-  <a className="node-chip" href="./vScriptValCircuitPattern">vScriptValCircuitPattern</a>
-  <a className="node-chip" href="./vScriptValColor">vScriptValColor</a>
-  <a className="node-chip" href="./vScriptValRenderAsset">vScriptValRenderAsset</a>
+  <a className="node-chip" href="./vScriptValRenderSweepProfile">vScriptValRenderSweepProfile</a>
+  <a className="node-chip" href="./vScriptValRenderPathSweep">vScriptValRenderPathSweep</a>
+  <a className="node-chip" href="./vScriptValShapeRender">vScriptValShapeRender</a>
 </div>
 
 {/*
-Generated page — node: vScriptValRenderMesh (ScriptVal/ShapeRender).
-Source: fuse vScriptValRenderMesh.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

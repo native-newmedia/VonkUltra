@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: vArrayCircuitPattern
-description: "Generates a pattern circuit board with lines and components"
+description: "Draws a circuit-board pattern of angled lines, nodes and optional pulses."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayCircuitPattern
 
-Generates a pattern circuit board with lines and components
+Draws a circuit-board pattern of angled lines, nodes and optional pulses.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--intermediate">Intermediate</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -21,6 +22,8 @@ Generates a pattern circuit board with lines and components
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/array/vArrayCircuitPattern.png" alt="vArrayCircuitPattern node" />
 </div>
+
+Generates a grid of points, connects them with orthogonal or 45 degree lines, and draws nodes and moving pulses. Can output a shape.
 
 ## Parameters
 
@@ -51,8 +54,8 @@ Generates a pattern circuit board with lines and components
 | Red | Float | `0.25` | Color for the node. |
 | Green | Float | `0.57` | Color for the node. |
 | Blue | Float | `0.96` | Color for the node. |
-| Filter | Dropdown | `Gaussian` | — |
-| Soft Edge | Float | `0` | — |
+| Filter | Dropdown | `Gaussian` | Filter used when the shape is drawn: Box, Bartlett, Multi-box or Gaussian (default). |
+| Soft Edge | Float | `0` | Softness of the edge. Default 0. |
 | Line Type | Dropdown | `Solid` | Solid, Dash, Dot, Dash Dot, or Dash Dot Dot. |
 | Join Type | Dropdown | `2.0` | Bevel or Round corners. |
 | Show Pulse | Float | `0` | Draws a moving pulse along the lines. |
@@ -63,20 +66,49 @@ Generates a pattern circuit board with lines and components
 | Green | Float | `0.0` | Color for the node. |
 | Blue | Float | `0.75` | Color for the node. |
 | Input | Image | `—` | Image that the result is drawn onto. |
-| Custom Shape | ScriptVal | `—` | — |
+| Custom Shape | ScriptVal | `—` | Shape used when Input Source is Custom. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+CircuitPattern builds a Grid Rows by Grid Cols grid (default 5 by 5) and connects its points with lines. Line Angle Mode is Orthogonal (default), 45 Degree or Both. The Random Seed (default 42) makes the layout repeatable, and Scroll Grid moves it.
+
+Thickness (default 0.003), Line Type (Solid, Dash, Dot, Dash Dot, Dash Dot Dot) and Join Type (Bevel or Round) style the lines. Show Nodes adds markers with Nodes Shape, Size, Thickness and Count (default 10). Show Pulse adds moving highlights with Pulse Thickness, Speed (default 0) and Length (default 0.1).
+
+Input Source is Default, Custom or Random. Custom reads a shape from the Custom Shape input. Output draws on the Input image, Shape outputs the pattern as a shape, and ScriptVal outputs it as a table. The ScriptVal and JSON versions give the same results; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="circuit-pattern-over-a-background" label="Circuit pattern over a background" default>
+
+```
+Background.Output -> vArrayCircuitPattern.Input
+vArrayCircuitPattern.Output -> MediaOut1.Input
+```
+
+</TabItem>
+<TabItem value="use-the-shape" label="Use the shape">
+
+```
+vArrayCircuitPattern.Shape -> vArrayShapeRender.ArrayShape
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
   <a className="node-chip" href="./vArrayCircuitAbstract">vArrayCircuitAbstract</a>
-  <a className="node-chip" href="./vArrayColor">vArrayColor</a>
-  <a className="node-chip" href="./vArrayRenderAsset">vArrayRenderAsset</a>
-  <a className="node-chip" href="./vArrayRenderAssetSVG">vArrayRenderAssetSVG</a>
+  <a className="node-chip" href="./vArrayRenderGrid">vArrayRenderGrid</a>
+  <a className="node-chip" href="./vArrayRenderFlowField">vArrayRenderFlowField</a>
 </div>
 
 {/*
-Generated page — node: vArrayCircuitPattern (Array/ShapeRender).
-Source: fuse vArrayCircuitPattern.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

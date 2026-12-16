@@ -5,15 +5,50 @@ tools:
   JSON: vJSONCircuitPattern
 legacy_names: []
 curated:
-  tagline: Draw a circuit-board grid pattern with pulses.
+  tagline: Draws a circuit-board pattern of angled lines, nodes and optional pulses.
   overview: >-
-    Builds a grid of nodes joined by orthogonal or 45 degree lines, with optional nodes and an
-    animated pulse that runs along the lines.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Generates a grid of points, connects them with orthogonal or 45 degree lines, and draws nodes
+    and moving pulses. Can output a shape.
+  description:
+    - >-
+      CircuitPattern builds a Grid Rows by Grid Cols grid (default 5 by 5) and connects its points
+      with lines. Line Angle Mode is Orthogonal (default), 45 Degree or Both. The Random Seed
+      (default 42) makes the layout repeatable, and Scroll Grid moves it.
+    - >-
+      Thickness (default 0.003), Line Type (Solid, Dash, Dot, Dash Dot, Dash Dot Dot) and Join Type
+      (Bevel or Round) style the lines. Show Nodes adds markers with Nodes Shape, Size, Thickness
+      and Count (default 10). Show Pulse adds moving highlights with Pulse Thickness, Speed (default
+      0) and Length (default 0.1).
+    - >-
+      Input Source is Default, Custom or Random. Custom reads a shape from the Custom Shape input.
+      Output draws on the Input image, Shape outputs the pattern as a shape, and ScriptVal outputs
+      it as a table. The ScriptVal and JSON versions give the same results; only the socket data
+      type differs.
+  features:
+    - title: Angled lines
+      desc: Orthogonal, 45 degree or both.
+    - title: Nodes and pulses
+      desc: Optional markers and moving highlights.
+    - title: Seeded layout
+      desc: Same seed gives the same pattern.
+    - title: Three outputs
+      desc: Image, shape and ScriptVal.
+  connections:
+    - label: Circuit pattern over a background
+      lines:
+        - Background.Output -> vArrayCircuitPattern.Input
+        - vArrayCircuitPattern.Output -> MediaOut1.Input
+    - label: Use the shape
+      lines:
+        - vArrayCircuitPattern.Shape -> vArrayShapeRender.ArrayShape
+  difficulty: Intermediate
+  related:
+    - name: vArrayCircuitAbstract
+      desc: A different circuit-style pattern.
+    - name: vArrayRenderGrid
+      desc: Draws a reference grid.
+    - name: vArrayRenderFlowField
+      desc: Draws a noise line field.
   params:
     Seed: Seed of the random generator.
     AngleMode: Orthogonal, 45 Degree, or Both.
@@ -43,7 +78,14 @@ curated:
     Red: Color for the node.
     Green: Color for the node.
     Blue: Color for the node.
+    Filter: 'Filter used when the shape is drawn: Box, Bartlett, Multi-box or Gaussian (default).'
+    SoftEdge: Softness of the edge. Default 0.
+    JSONCustomShape: Shape used when Input Source is Custom.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    Pattern logic (how points are joined and which lines get pulses) was not traced in detail; text
+    is based on the controls and the render function comments.
