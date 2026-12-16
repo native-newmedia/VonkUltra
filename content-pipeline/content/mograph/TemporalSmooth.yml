@@ -5,18 +5,57 @@ tools:
   JSON: vJSONTemporalSmooth
 legacy_names: []
 curated:
-  tagline: Smooth values over time using the previous frame.
-  overview: Blends each value with the same value from an earlier frame to reduce jitter.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Smooths an animated array over time by blending toward the previous frame.
+  overview: Output is the previous frame moved toward the current one by Smooth Factor.
+  description:
+    - >-
+      TemporalSmooth reads the input at the current frame and at the current frame minus Frame Step.
+      The result is previous + (current - previous) x Smooth Factor, applied to every number in the
+      array.
+    - >-
+      Smooth Factor runs from 0 to 1, default 0.2. At 1 the output equals the current frame; at 0 it
+      equals the previous frame. The previous frame is the raw input, not an earlier smoothed
+      result, so the filter has a one-frame memory.
+    - >-
+      When the earlier frame has no value, Fallback To Current (default on) uses the current value,
+      so the first frame passes unchanged. The ScriptVal and JSON versions give the same values;
+      only the socket data type differs.
+  features:
+    - title: One-frame blend
+      desc: Moves the previous raw value toward the current one.
+    - title: Smooth Factor
+      desc: 0 to 1, default 0.2.
+    - title: Frame Step
+      desc: Chooses how far back the previous value is read.
+    - title: Fallback To Current
+      desc: First frame passes through.
+  connections:
+    - label: Smooth animated points
+      lines:
+        - vArrayDisplaceValues.Output -> vArrayTemporalSmooth.Input
+        - vArrayTemporalSmooth.Output -> vArrayShapeRender.ArrayPoint
+    - label: Smooth then project
+      lines:
+        - vArrayTemporalSmooth.Output -> vArrayCameraProjection.ArrayA
+  difficulty: Beginner
+  related:
+    - name: vArrayTemporalSolverStep
+      desc: A feedback blend with more operations.
+    - name: vArrayTemporalDelta
+      desc: Returns the change instead of a blend.
+    - name: vArrayTemporalTimeShift
+      desc: Reads another frame without blending.
   params:
-    SmoothFactor: Weight of the current frame. 1 passes it through, 0 repeats the earlier frame.
-    FrameStep: Frames back to blend with.
-    FallbackCurrent: Uses the current frame when no earlier frame exists.
+    SmoothFactor: Share of the change that is applied. Range 0 to 1, default 0.2.
+    FrameStep: How many frames back the previous value is read. Minimum 1, default 1.
+    FallbackCurrent: Uses the current value when the earlier frame has none. Default on.
+    Input: Animated array to smooth.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
+  note: >-
+    The registered description says "low-pass filter using previous frame data". The previous value
+    is the raw input at the earlier frame, not the previous output, so only one frame of history is
+    used.

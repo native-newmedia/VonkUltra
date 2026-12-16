@@ -5,18 +5,55 @@ tools:
   JSON: vJSONTemporalTrails
 legacy_names: []
 curated:
-  tagline: Build trails by collecting points from recent frames.
-  overview: Collects the points from the last History Length frames into one array.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+  tagline: Collects the points of the last frames into one array.
+  overview: >-
+    Reads the input at the current frame and the History Length minus 1 frames before it, and joins
+    the points in one array.
+  description:
+    - >-
+      TemporalTrails samples the input at the current frame and at earlier frames spaced by Frame
+      Step. History Length (default 12) sets how many frames are sampled, so the output holds up to
+      that many copies of the input.
+    - >-
+      Oldest First (default on) orders the samples from the oldest frame to the current one. With it
+      off the current frame comes first. Frames that return no value are skipped.
+    - >-
+      The points are appended without a transform. Use AccumulatorXform instead when each sample
+      should be offset or rotated. The ScriptVal and JSON versions give the same values; only the
+      socket data type differs.
+  features:
+    - title: History Length
+      desc: Number of frames collected, default 12.
+    - title: Frame Step
+      desc: Spacing of the sampled frames, default 1.
+    - title: Order
+      desc: Oldest first or newest first.
+    - title: No transform
+      desc: Samples are appended as they are.
+  connections:
+    - label: Trail behind a moving point set
+      lines:
+        - vArrayPointsOnCircle.Output -> vArrayTemporalTrails.Input
+        - vArrayTemporalTrails.Output -> vArrayCameraProjection.ArrayA
+        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
+    - label: Sparse trail
+      lines:
+        - vArrayTemporalTrails.Output -> vArrayLogicCount.Input
+  difficulty: Intermediate
+  related:
+    - name: vArrayAccumulatorXform
+      desc: Accumulates frames with a growing transform.
+    - name: vArrayTemporalTimeShift
+      desc: Reads one other frame.
+    - name: vArrayTemporalSmooth
+      desc: Blends with the previous frame.
   params:
-    HistoryLength: Number of frames to collect, including the current one.
-    FrameStep: Spacing between collected frames.
-    OldestFirst: Orders the points from the oldest frame to the newest. Off puts the newest first.
+    HistoryLength: Number of frames collected. Minimum 1, default 12.
+    FrameStep: Spacing between sampled frames. Minimum 1, default 1.
+    OldestFirst: Orders the samples from the oldest frame to the current one. Default on.
+    Input: Animated array.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

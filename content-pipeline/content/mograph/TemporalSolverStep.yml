@@ -5,25 +5,60 @@ tools:
   JSON: vJSONTemporalSolverStep
 legacy_names: []
 curated:
-  tagline: One feedback step that combines the current frame with an earlier frame.
+  tagline: Mixes the current frame with the previous frame using add, multiply or lerp.
   overview: >-
-    Combines each value with the earlier frame using Add, Multiply or Lerp, optionally limits how
-    far it may move, then mixes the result with the current value by Feedback Blend. Reset ignores
-    the earlier frame.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Combines the input at the current frame with the input at the previous frame, then blends the
+    result back with the current frame by Feedback Blend.
+  description:
+    - >-
+      TemporalSolverStep combines the current and previous frame with Operation: Add (default),
+      Multiply or Lerp. Lerp moves from previous toward current by Lerp Amount (default 0.5). The
+      combined result is then blended with the current frame by Feedback Blend, default 0.5.
+    - >-
+      Clamp Displacement limits how far the combined result may move from the current value to Max
+      Displacement per number, default 0.1, when it is on. The default is off.
+    - >-
+      Reset (default off) ignores the previous frame, so the output equals the input. With no
+      previous frame the input passes through unchanged. The previous frame is read from the input
+      at the earlier frame, not from this node's last output. The ScriptVal and JSON versions give
+      the same values; only the socket data type differs.
+  features:
+    - title: Three operations
+      desc: Add, Multiply and Lerp.
+    - title: Feedback Blend
+      desc: Mixes the combined value with the current frame.
+    - title: Clamp Displacement
+      desc: Limits the move away from the current value.
+    - title: Reset
+      desc: Ignores the previous frame.
+  connections:
+    - label: Echo of the previous frame
+      lines:
+        - vArrayDisplaceValues.Output -> vArrayTemporalSolverStep.Input
+        - vArrayTemporalSolverStep.Output -> vArrayShapeRender.ArrayPoint
+    - label: Limited drift
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayTemporalSolverStep.Input
+        - vArrayTemporalSolverStep.Output -> vArrayCameraProjection.ArrayA
+  difficulty: Advanced
+  related:
+    - name: vArrayTemporalSmooth
+      desc: A simple blend with the previous frame.
+    - name: vArrayTemporalDelta
+      desc: Returns the change between frames.
+    - name: vArrayTemporalTrails
+      desc: Collects several frames.
   params:
-    Operation: Add, Multiply or Lerp.
-    FeedbackBlend: 0 returns the current value, 1 returns the combined result.
-    LerpAmount: Mix used when Operation is Lerp.
-    ClampDisplacement: Limits how far the combined value may move from the current value.
-    MaxDisplacement: Largest allowed change per value. Used when Clamp Displacement is on.
-    FrameStep: Frames back to combine with.
-    Reset: Ignores the earlier frame.
+    Operation: Add (default), Multiply or Lerp.
+    FeedbackBlend: Mix between the current frame (0) and the combined result (1). Range 0 to 1, default 0.5.
+    LerpAmount: Used by Lerp. 0 gives the previous frame, 1 the current. Default 0.5.
+    ClampDisplacement: Limits the combined result to Max Displacement from the current value. Default off.
+    MaxDisplacement: Largest move allowed when Clamp Displacement is on. Default 0.1.
+    FrameStep: How many frames back the previous value is read. Minimum 1, default 1.
+    Reset: Ignores the previous frame when on. Default off.
+    Input: Animated array.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

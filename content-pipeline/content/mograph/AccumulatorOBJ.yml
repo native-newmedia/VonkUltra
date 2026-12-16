@@ -5,35 +5,59 @@ tools:
   JSON: vJSONAccumulatorOBJ
 legacy_names: []
 curated:
-  tagline: Concatenate mesh points and edges over a frame range.
+  tagline: Joins the points and edges of an OBJ over a frame range into one mesh.
   overview: >-
-    Reads the mesh points and edges inputs at each frame from Start Frame to End Frame and merges
-    them into one mesh. Edge indices are shifted so they still point at the right points. Start and
-    End Frame both default to 0, so only one frame is read until you set a range.
-  description: []
-  features: []
+    Samples Points 1 and Edges 1 at each frame from Start Frame to End Frame and concatenates them.
+    Edge indices are shifted so they still point at the right vertices.
+  description:
+    - >-
+      AccumulatorOBJ evaluates its inputs at every frame from Start Frame to End Frame in steps of
+      Step, and appends the points and the edge lists of each frame to one output. Defaults are 0, 0
+      and 1, so it outputs a single frame until the range is widened.
+    - >-
+      Edge indices of each frame are increased by the number of points already added, so the edges
+      of the later frames connect their own copies of the vertices.
+    - >-
+      The inputs are read at the sample frames, not at the current frame, so an animated OBJ source
+      gives a trail of meshes. Show Input hides or shows the range controls. The ScriptVal and JSON
+      versions give the same values; only the socket data type differs.
+  features:
+    - title: Frame range
+      desc: Start Frame, End Frame and Step choose which frames are sampled.
+    - title: Edge index shift
+      desc: Edges of later frames follow their own points.
+    - title: Points and edges
+      desc: Two inputs and two outputs.
+    - title: Animated source
+      desc: Reads the input at each sampled frame.
   connections:
-    - label: Example 1
+    - label: Mesh trail of an animated OBJ
       lines:
+        - vArrayFromOBJ.Points -> vArrayAccumulatorOBJ.Points1
         - vArrayFromOBJ.Edges -> vArrayAccumulatorOBJ.Edges1
-        - vArrayFromOBJ.Points -> vArrayMath.ArrayA
-        - vMatrixCreateTRS1.Output -> vArrayMath.ArrayB
-        - vArrayMath.Operation = "Matrix Multiply"
-        - vArrayMath.Output -> vArrayAccumulatorOBJ.Points1
-        - vArrayAccumulatorOBJ.OutputEdges -> vArrayShapeRender.ArrayEdge
-        - vArrayAccumulatorOBJ.OutputPoints -> -> vArrayCameraProjection.ArrayA
-        - vArrayCameraProjection.Output -> vArrayShapeRender.ArrayPoint
-        - Background.Output -> vArrayShapeRender.Input
-  difficulty: null
-  related: []
+        - vArrayAccumulatorOBJ.OutputPoints -> vArrayCameraProjection.ArrayA
+    - label: Feed a mesh tool
+      lines:
+        - vArrayAccumulatorOBJ.OutputPoints -> vArrayMergeOBJ.Points1
+  difficulty: Intermediate
+  related:
+    - name: vArrayAccumulatorXform
+      desc: Accumulates any array with an offset and rotation per sample.
+    - name: vArrayTemporalTrails
+      desc: Collects the last frames before the current one.
+    - name: vArrayFromOBJ
+      desc: Supplies the points and edges.
   params:
-    StartFrame: First frame to read.
-    EndFrame: Last frame to read.
-    Step: Frame increment between samples.
-    ShowInput: Shows the frame range controls.
+    StartFrame: First frame sampled. Minimum 0, default 0.
+    EndFrame: Last frame sampled. Minimum 0, default 0.
+    Step: Frame step between samples. Minimum 1, default 1.
+    ShowInput: Shows or hides the range controls. Default off.
+    Points1: Points to sample at each frame.
+    Edges1: Edge index lists to sample at each frame.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
   connections_source: docsify
+  prompt_version: '1'
 legacy_text: Temporally concatenate Wavefront OBJ geometry with edge and point array elements

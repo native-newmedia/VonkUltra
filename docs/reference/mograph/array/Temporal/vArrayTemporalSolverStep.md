@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: vArrayTemporalSolverStep
-description: "Temporal feedback solver step for Array text payloads."
+description: "Mixes the current frame with the previous frame using add, multiply or lerp."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayTemporalSolverStep
 
-Temporal feedback solver step for Array text payloads.
+Mixes the current frame with the previous frame using add, multiply or lerp.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--advanced">Advanced</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,37 +23,69 @@ Temporal feedback solver step for Array text payloads.
   <img src="/VonkUltra/img/reference/mograph/array/vArrayTemporalSolverStep.png" alt="vArrayTemporalSolverStep node" />
 </div>
 
+Combines the input at the current frame with the input at the previous frame, then blends the result back with the current frame by Feedback Blend.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Operation | Dropdown | `Add` | Add, Multiply or Lerp. |
-| Feedback Blend | Float | `0.5` | 0 returns the current value, 1 returns the combined result. |
-| Lerp Amount | Float | `0.5` | Mix used when Operation is Lerp. |
-| Clamp Displacement | Integer | `0` | Limits how far the combined value may move from the current value. |
-| Max Displacement | Float | `0.1` | Largest allowed change per value. Used when Clamp Displacement is on. |
+| Operation | Dropdown | `Add` | Add (default), Multiply or Lerp. |
+| Feedback Blend | Float | `0.5` | Mix between the current frame (0) and the combined result (1). Range 0 to 1, default 0.5. |
+| Lerp Amount | Float | `0.5` | Used by Lerp. 0 gives the previous frame, 1 the current. Default 0.5. |
+| Clamp Displacement | Integer | `0` | Limits the combined result to Max Displacement from the current value. Default off. |
+| Max Displacement | Float | `0.1` | Largest move allowed when Clamp Displacement is on. Default 0.1. |
 
 <details>
 <summary>+3 more parameters</summary>
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Frame Step | Integer | `1` | Frames back to combine with. |
-| Reset | Integer | `0` | Ignores the earlier frame. |
-| Input | DATATYPE | `—` | Data to process. |
+| Frame Step | Integer | `1` | How many frames back the previous value is read. Minimum 1, default 1. |
+| Reset | Integer | `0` | Ignores the previous frame when on. Default off. |
+| Input | DATATYPE | `—` | Animated array. |
 
 </details>
+
+<details>
+<summary>Read the full description</summary>
+
+TemporalSolverStep combines the current and previous frame with Operation: Add (default), Multiply or Lerp. Lerp moves from previous toward current by Lerp Amount (default 0.5). The combined result is then blended with the current frame by Feedback Blend, default 0.5.
+
+Clamp Displacement limits how far the combined result may move from the current value to Max Displacement per number, default 0.1, when it is on. The default is off.
+
+Reset (default off) ignores the previous frame, so the output equals the input. With no previous frame the input passes through unchanged. The previous frame is read from the input at the earlier frame, not from this node's last output. The ScriptVal and JSON versions give the same values; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="echo-of-the-previous-frame" label="Echo of the previous frame" default>
+
+```
+vArrayDisplaceValues.Output -> vArrayTemporalSolverStep.Input
+vArrayTemporalSolverStep.Output -> vArrayShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="limited-drift" label="Limited drift">
+
+```
+vArrayPointsOnGrid.Output -> vArrayTemporalSolverStep.Input
+vArrayTemporalSolverStep.Output -> vArrayCameraProjection.ArrayA
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayAccumulatorXform">vArrayAccumulatorXform</a>
-  <a className="node-chip" href="./vArrayAccumulatorOBJ">vArrayAccumulatorOBJ</a>
-  <a className="node-chip" href="./vArrayTemporalDelta">vArrayTemporalDelta</a>
   <a className="node-chip" href="./vArrayTemporalSmooth">vArrayTemporalSmooth</a>
+  <a className="node-chip" href="./vArrayTemporalDelta">vArrayTemporalDelta</a>
+  <a className="node-chip" href="./vArrayTemporalTrails">vArrayTemporalTrails</a>
 </div>
 
 {/*
-Generated page — node: vArrayTemporalSolverStep (Array/Temporal).
-Source: fuse vArrayTemporalSolverStep.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

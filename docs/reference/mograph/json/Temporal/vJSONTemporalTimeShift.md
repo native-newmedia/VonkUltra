@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: vJSONTemporalTimeShift
-description: "Time-shift JSON arrays by frame offset."
+description: "Outputs the input as it was at another frame."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,37 +9,69 @@ import TabItem from '@theme/TabItem';
 
 # vJSONTemporalTimeShift
 
-Time-shift JSON arrays by frame offset.
+Outputs the input as it was at another frame.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / JSON</span>
   <span className="node-badge">JSON</span>
-  <span className="node-badge">ScriptVal</span>
   <span className="node-badge">Array</span>
+  <span className="node-badge">ScriptVal</span>
 </div>
 
 <div className="node-screenshot">
   <img src="/VonkUltra/img/reference/mograph/json/vJSONTemporalTimeShift.png" alt="vJSONTemporalTimeShift node" />
 </div>
 
+Reads the input at the current frame plus Frame Offset. The default offset of -1 gives the previous frame.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Frame Offset | Integer | `-1` | Frames to shift. Negative reads the past. |
-| Fallback To Current | Integer | `1` | Uses the current frame when the shifted frame has no data. |
-| Input | DATATYPE | `—` | Data to process. |
+| Frame Offset | Integer | `-1` | Frames to move from the current frame. Default -1. |
+| Fallback To Current | Integer | `1` | Uses the current frame when the target has no value. Default on. |
+| Input | DATATYPE | `—` | Animated array. |
+
+<details>
+<summary>Read the full description</summary>
+
+TemporalTimeShift evaluates the input at the current frame plus Frame Offset and outputs that array. A negative offset reads the past and a positive offset reads the future. The default is -1.
+
+When the target frame has no value, Fallback To Current (default on) outputs the current frame instead. With it off, or when the current frame is also empty, the output is an empty array.
+
+The slider runs from -120 to 120, but any whole number can be typed. The ScriptVal and JSON versions give the same values; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="delay-a-source-by-5-frames" label="Delay a source by 5 frames" default>
+
+```
+vJSONPointsOnGrid.Output -> vJSONTemporalTimeShift.Input
+vJSONTemporalTimeShift.Output -> vJSONShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="compare-now-and-then" label="Compare now and then">
+
+```
+vJSONTemporalTimeShift.Output -> vJSONLogicCompare.ArrayB
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vJSONAccumulatorXform">vJSONAccumulatorXform</a>
-  <a className="node-chip" href="./vJSONAccumulatorOBJ">vJSONAccumulatorOBJ</a>
   <a className="node-chip" href="./vJSONTemporalDelta">vJSONTemporalDelta</a>
+  <a className="node-chip" href="./vJSONTemporalTrails">vJSONTemporalTrails</a>
   <a className="node-chip" href="./vJSONTemporalSmooth">vJSONTemporalSmooth</a>
 </div>
 
 {/*
-Generated page — node: vJSONTemporalTimeShift (JSON/Temporal).
-Source: fuse vJSONTemporalTimeShift.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

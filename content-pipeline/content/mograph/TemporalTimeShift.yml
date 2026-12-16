@@ -5,19 +5,52 @@ tools:
   JSON: vJSONTemporalTimeShift
 legacy_names: []
 curated:
-  tagline: Read the input from another frame.
+  tagline: Outputs the input as it was at another frame.
   overview: >-
-    Outputs the input as it was at the current frame plus Frame Offset. Negative offsets read
-    earlier frames.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Reads the input at the current frame plus Frame Offset. The default offset of -1 gives the
+    previous frame.
+  description:
+    - >-
+      TemporalTimeShift evaluates the input at the current frame plus Frame Offset and outputs that
+      array. A negative offset reads the past and a positive offset reads the future. The default is
+      -1.
+    - >-
+      When the target frame has no value, Fallback To Current (default on) outputs the current frame
+      instead. With it off, or when the current frame is also empty, the output is an empty array.
+    - >-
+      The slider runs from -120 to 120, but any whole number can be typed. The ScriptVal and JSON
+      versions give the same values; only the socket data type differs.
+  features:
+    - title: Past or future
+      desc: A negative offset reads earlier frames, a positive one later frames.
+    - title: Whole frames
+      desc: The offset is rounded down to a whole number.
+    - title: Fallback To Current
+      desc: Uses the current frame when the target has no value.
+    - title: Empty result
+      desc: Gives an empty array when nothing is found.
+  connections:
+    - label: Delay a source by 5 frames
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayTemporalTimeShift.Input
+        - vArrayTemporalTimeShift.Output -> vArrayShapeRender.ArrayPoint
+    - label: Compare now and then
+      lines:
+        - vArrayTemporalTimeShift.Output -> vArrayLogicCompare.ArrayB
+  difficulty: Beginner
+  related:
+    - name: vArrayTemporalDelta
+      desc: Returns the change since another frame.
+    - name: vArrayTemporalTrails
+      desc: Collects several earlier frames.
+    - name: vArrayTemporalSmooth
+      desc: Blends with the previous frame.
   params:
-    FrameOffset: Frames to shift. Negative reads the past.
-    FallbackCurrent: Uses the current frame when the shifted frame has no data.
+    FrameOffset: Frames to move from the current frame. Default -1.
+    FallbackCurrent: Uses the current frame when the target has no value. Default on.
+    Input: Animated array.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'

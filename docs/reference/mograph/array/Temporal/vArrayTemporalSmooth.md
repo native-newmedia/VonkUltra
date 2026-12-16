@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: vArrayTemporalSmooth
-description: "Temporal low-pass smoothing for Array text payloads."
+description: "Smooths an animated array over time by blending toward the previous frame."
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,9 +9,10 @@ import TabItem from '@theme/TabItem';
 
 # vArrayTemporalSmooth
 
-Temporal low-pass smoothing for Array text payloads.
+Smooths an animated array over time by blending toward the previous frame.
 
 <div className="node-badge-row">
+  <span className="node-badge node-badge--beginner">Beginner</span>
   <span className="node-badge">Mograph / Array</span>
   <span className="node-badge">Array</span>
   <span className="node-badge">ScriptVal</span>
@@ -22,25 +23,56 @@ Temporal low-pass smoothing for Array text payloads.
   <img src="/VonkUltra/img/reference/mograph/array/vArrayTemporalSmooth.png" alt="vArrayTemporalSmooth node" />
 </div>
 
+Output is the previous frame moved toward the current one by Smooth Factor.
+
 ## Parameters
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| Smooth Factor | Float | `0.2` | Weight of the current frame. 1 passes it through, 0 repeats the earlier frame. |
-| Frame Step | Integer | `1` | Frames back to blend with. |
-| Fallback To Current | Integer | `1` | Uses the current frame when no earlier frame exists. |
-| Input | DATATYPE | `—` | Data to process. |
+| Smooth Factor | Float | `0.2` | Share of the change that is applied. Range 0 to 1, default 0.2. |
+| Frame Step | Integer | `1` | How many frames back the previous value is read. Minimum 1, default 1. |
+| Fallback To Current | Integer | `1` | Uses the current value when the earlier frame has none. Default on. |
+| Input | DATATYPE | `—` | Animated array to smooth. |
+
+<details>
+<summary>Read the full description</summary>
+
+TemporalSmooth reads the input at the current frame and at the current frame minus Frame Step. The result is previous + (current - previous) x Smooth Factor, applied to every number in the array.
+
+Smooth Factor runs from 0 to 1, default 0.2. At 1 the output equals the current frame; at 0 it equals the previous frame. The previous frame is the raw input, not an earlier smoothed result, so the filter has a one-frame memory.
+
+When the earlier frame has no value, Fallback To Current (default on) uses the current value, so the first frame passes unchanged. The ScriptVal and JSON versions give the same values; only the socket data type differs.
+
+</details>
+
+## Example Connections
+
+<Tabs>
+<TabItem value="smooth-animated-points" label="Smooth animated points" default>
+
+```
+vArrayDisplaceValues.Output -> vArrayTemporalSmooth.Input
+vArrayTemporalSmooth.Output -> vArrayShapeRender.ArrayPoint
+```
+
+</TabItem>
+<TabItem value="smooth-then-project" label="Smooth then project">
+
+```
+vArrayTemporalSmooth.Output -> vArrayCameraProjection.ArrayA
+```
+
+</TabItem>
+</Tabs>
 
 ## Related Nodes
 
 <div className="node-chip-row">
-  <a className="node-chip" href="./vArrayAccumulatorXform">vArrayAccumulatorXform</a>
-  <a className="node-chip" href="./vArrayAccumulatorOBJ">vArrayAccumulatorOBJ</a>
-  <a className="node-chip" href="./vArrayTemporalDelta">vArrayTemporalDelta</a>
   <a className="node-chip" href="./vArrayTemporalSolverStep">vArrayTemporalSolverStep</a>
+  <a className="node-chip" href="./vArrayTemporalDelta">vArrayTemporalDelta</a>
+  <a className="node-chip" href="./vArrayTemporalTimeShift">vArrayTemporalTimeShift</a>
 </div>
 
 {/*
-Generated page — node: vArrayTemporalSmooth (Array/Temporal).
-Source: fuse vArrayTemporalSmooth.fuse + Docsify mega-page. Param descriptions pending the content pass (content-plan.md §6).
+Rendered from content-pipeline record (ai).
 */}

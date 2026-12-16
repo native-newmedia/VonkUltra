@@ -5,23 +5,59 @@ tools:
   JSON: vJSONTemporalDelta
 legacy_names: []
 curated:
-  tagline: Per-element change between the current and an earlier frame.
+  tagline: Outputs how much each element changed since an earlier frame.
   overview: >-
-    Compares each element with the same element from an earlier frame and outputs the difference as
-    XYZ points. Output Mode can return the change alone or the current position plus the change.
-  description: []
-  features: []
-  connections: []
-  difficulty: null
-  related: []
+    Subtracts the input at the previous frame from the input at the current frame, element by
+    element, and returns points.
+  description:
+    - >-
+      TemporalDelta reads the input at the current frame and at the current frame minus Frame Step
+      (default 1). Output Mode "Delta" returns current minus previous. "Position + Delta" returns
+      the current points plus that change.
+    - >-
+      When the earlier frame has no value, Fallback To Current (default on) uses the current value
+      as the previous one, giving a delta of 0. With it off the previous values count as missing and
+      the delta equals the current value.
+    - >-
+      Offset X, Y and Z (default 0) are added to every output point. The result is always returned
+      as X, Y, Z points. The ScriptVal and JSON versions give the same values; only the socket data
+      type differs.
+  features:
+    - title: Velocity per frame
+      desc: Current minus previous.
+    - title: Position + Delta
+      desc: Adds the change to the current position.
+    - title: Frame Step
+      desc: Compares against an earlier frame by more than one.
+    - title: Fallback To Current
+      desc: Gives 0 change on the first frame.
+  connections:
+    - label: Motion vectors
+      lines:
+        - vArrayPointsOnGrid.Output -> vArrayTemporalDelta.Input
+        - vArrayTemporalDelta.Output -> vArrayShapeRender.ArrayPoint
+    - label: Overshoot by the motion
+      lines:
+        - vArrayDisplaceValues.Output -> vArrayTemporalDelta.Input
+        - vArrayTemporalDelta.Output -> vArrayTranslate.ArrayA
+  difficulty: Intermediate
+  related:
+    - name: vArrayTemporalSmooth
+      desc: Blends with the previous frame.
+    - name: vArrayTemporalTimeShift
+      desc: Reads the input at another frame.
+    - name: vArrayTemporalSolverStep
+      desc: Feeds the previous frame back.
   params:
-    FrameStep: Frames back to compare with.
-    OutputMode: Delta, or Position + Delta.
-    FallbackCurrent: Uses the current frame when no earlier frame exists, so the first change is zero.
-    OffsetX: Added to every output point.
-    OffsetY: Added to every output point.
-    OffsetZ: Added to every output point.
+    FrameStep: How many frames back to compare. Minimum 1, default 1.
+    OutputMode: Delta (default) or Position + Delta.
+    FallbackCurrent: Uses the current value when the earlier frame has none. Default on.
+    OffsetX: Added to X of every output point. Default 0.
+    OffsetY: Added to Y of every output point. Default 0.
+    OffsetZ: Added to Z of every output point. Default 0.
+    Input: Animated array to compare.
 status:
-  source: summary
-  state: imported
+  source: ai
+  state: ai
   reviewed_hash: null
+  prompt_version: '1'
