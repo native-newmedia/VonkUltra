@@ -78,8 +78,8 @@ curated:
     JSONCustomShape: Shape used when Node Shape is Custom.
 status:
   source: ai
-  state: ai
-  reviewed_hash: null
+  state: reviewed
+  reviewed_hash: ca49058b4f4d
   prompt_version: '1'
   note: >-
     Pattern and connection details are based on the function comments and the controls; the geometry
